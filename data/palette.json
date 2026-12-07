@@ -1,0 +1,15 @@
+[
+  {
+    "id": "placeholder-cozy-24",
+    "name": "Placeholder palette (replace with the in-game colours)",
+    "verified": false,
+    "colors": [
+      {"id":"c01","hex":"#ffffff"},{"id":"c02","hex":"#2b2b2b"},{"id":"c03","hex":"#8a8a8a"},{"id":"c04","hex":"#d9d9d9"},
+      {"id":"c05","hex":"#ff6b6b"},{"id":"c06","hex":"#ff9e9e"},{"id":"c07","hex":"#ff9f43"},{"id":"c08","hex":"#ffd166"},
+      {"id":"c09","hex":"#fff1a8"},{"id":"c10","hex":"#b5e48c"},{"id":"c11","hex":"#52b788"},{"id":"c12","hex":"#2d6a4f"},
+      {"id":"c13","hex":"#a8e6e0"},{"id":"c14","hex":"#4cc9f0"},{"id":"c15","hex":"#4361ee"},{"id":"c16","hex":"#1d3557"},
+      {"id":"c17","hex":"#cdb4db"},{"id":"c18","hex":"#9b5de5"},{"id":"c19","hex":"#ffc8dd"},{"id":"c20","hex":"#f15bb5"},
+      {"id":"c21","hex":"#f2d7b6"},{"id":"c22","hex":"#c08552"},{"id":"c23","hex":"#7f5539"},{"id":"c24","hex":"#3d2b1f"}
+    ]
+  }
+]

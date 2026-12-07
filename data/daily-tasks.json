@@ -1,0 +1,15 @@
+{
+  "resetHour": 6,
+  "weeklyResetWeekday": 6,
+  "verified": false,
+  "daily": [
+    {"id":"d-mail","names":{"en":"Check the mailbox","ko":"우편함 확인하기","zh":"查看邮箱","ja":"メールボックスを確認"}},
+    {"id":"d-login","names":{"en":"Claim the daily sign-in reward","ko":"일일 출석 보상 받기","zh":"领取每日签到奖励","ja":"デイリーログイン報酬を受け取る"}},
+    {"id":"d-requests","names":{"en":"Finish resident requests (5)","ko":"주민 의뢰 완료하기 (5개)","zh":"完成居民委托（5个）","ja":"住民のおねがいを完了（5件）"}},
+    {"id":"d-gather","names":{"en":"Gather resources","ko":"자원 채집하기","zh":"采集资源","ja":"素材を集める"}},
+    {"id":"d-cook","names":{"en":"Cook something yummy","ko":"맛있는 요리 만들기","zh":"做点好吃的","ja":"おいしい料理を作る"}}
+  ],
+  "weekly": [
+    {"id":"w-events","names":{"en":"Check this week's events","ko":"이번 주 이벤트 확인하기","zh":"查看本周活动","ja":"今週のイベントを確認"}}
+  ]
+}

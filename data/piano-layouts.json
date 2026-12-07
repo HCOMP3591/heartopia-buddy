@@ -1,0 +1,12 @@
+[
+  {
+    "id": "three-row-21",
+    "name": "3 rows x 7 white keys (best guess)",
+    "verified": false,
+    "keys": [
+      {"midi":60,"key":"z"},{"midi":62,"key":"x"},{"midi":64,"key":"c"},{"midi":65,"key":"v"},{"midi":67,"key":"b"},{"midi":69,"key":"n"},{"midi":71,"key":"m"},
+      {"midi":72,"key":"a"},{"midi":74,"key":"s"},{"midi":76,"key":"d"},{"midi":77,"key":"f"},{"midi":79,"key":"g"},{"midi":81,"key":"h"},{"midi":83,"key":"j"},
+      {"midi":84,"key":"q"},{"midi":86,"key":"w"},{"midi":88,"key":"e"},{"midi":89,"key":"r"},{"midi":91,"key":"t"},{"midi":93,"key":"y"},{"midi":95,"key":"u"}
+    ]
+  }
+]
