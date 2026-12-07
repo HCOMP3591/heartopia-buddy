@@ -1,5 +1,6 @@
 'use strict';
 // Runs timed items. Clock is injectable so it can be tested without real time.
+const SLICE_MS = 40;
 function createSequencer({ now, sleep, exec, cleanup }) {
   let stopped = false;
   return {
@@ -12,8 +13,9 @@ function createSequencer({ now, sleep, exec, cleanup }) {
         for (let i = 0; i < items.length; i++) {
           if (stopped) break;
           const due = items[i].atMs / speed;
-          const wait = due - (now() - t0);
-          if (wait > 0) await sleep(wait);
+          // wait in short slices so stop() takes effect within ~SLICE ms, not at the next item
+          let wait = due - (now() - t0);
+          while (wait > 0 && !stopped) { await sleep(Math.min(wait, SLICE_MS)); wait = due - (now() - t0); }
           if (stopped) break;
           exec(items[i]);
           if (onProgress && (i % 8 === 0 || i === items.length - 1)) onProgress(i + 1, items.length);

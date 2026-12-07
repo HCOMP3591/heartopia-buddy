@@ -61,3 +61,16 @@ test('scanCode maps letters, digits, and rejects unknown', () => {
   assert.strictEqual(scanCode('space'), 0x39);
   assert.strictEqual(scanCode('???'), null);
 });
+
+test('stop() during a long wait ends the run quickly and still cleans up', async () => {
+  const { preciseSleep } = require('../src/core/sleep');
+  let cleaned = false;
+  const seq = createSequencer({ now: () => performance.now(), sleep: preciseSleep, exec: () => {}, cleanup: () => { cleaned = true; } });
+  const t0 = performance.now();
+  const p = seq.run([{ atMs: 0 }, { atMs: 5000 }]);
+  setTimeout(() => seq.stop(), 100);
+  const res = await p;
+  assert.strictEqual(res.stopped, true);
+  assert.ok(performance.now() - t0 < 400, 'returned within 400ms');
+  assert.ok(cleaned);
+});

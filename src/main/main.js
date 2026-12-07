@@ -7,12 +7,14 @@ const { createInput } = require('./input');
 const { loadData } = require('./dataUpdater');
 const { createSequencer } = require('../core/sequencer');
 const { isNewer } = require('../core/version');
+const { preciseSleep } = require('../core/sleep');
 
 const CFG = pkg.heartopia || {};
 const SMOKE = process.argv.includes('--smoke-test');
 const isPlaceholder = (s) => !s || /OWNER/.test(s);
 
-if (!app.requestSingleInstanceLock()) app.quit();
+if (process.env.HB_USER_DATA) app.setPath('userData', process.env.HB_USER_DATA);
+if (!process.env.HB_E2E_SCRIPT && !app.requestSingleInstanceLock()) app.quit();
 
 let win = null, guideWin = null, tray = null, store = null, input = null;
 let sequencer = null, collapsedPrev = null, clickThrough = false;
@@ -38,6 +40,8 @@ function createWindow() {
     },
   });
   win.setAlwaysOnTop(true, 'screen-saver');
+  win.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
+  win.webContents.on('will-navigate', (e) => e.preventDefault());
   win.setOpacity(store.get('opacity', 0.96));
   win.loadFile(path.join(__dirname, '..', 'renderer', 'index.html'));
   win.once('ready-to-show', () => { win.show(); });
@@ -67,14 +71,9 @@ function registerShortcuts(keys) {
   tryReg(k.click, () => setClickThrough(!clickThrough));
 }
 
-function preciseSleep(ms) {
-  return new Promise((resolve) => {
-    const target = performance.now() + ms;
-    const coarse = ms - 2;
-    const finish = () => { while (performance.now() < target) { /* spin the last ~2ms */ } resolve(); };
-    if (coarse > 1) setTimeout(finish, coarse); else finish();
-  });
-}
+// dip<->physical conversion exists on Windows only; elsewhere (dev/test) treat as identity.
+const toPhysical = (p) => { try { return screen.dipToScreenPoint(p) || p; } catch { return p; } };
+const toDip = (p) => { try { return screen.screenToDipPoint(p) || p; } catch { return p; } };
 
 function pickPoint(hint) {
   return new Promise((resolve) => {
@@ -95,7 +94,7 @@ function pickPoint(hint) {
     w.webContents.on('page-title-updated', (_e, title) => {
       if (title.startsWith('PICK:')) {
         const [x, y] = title.slice(5).split(',').map(Number);
-        finish(screen.dipToScreenPoint({ x, y }));
+        finish(toPhysical({ x, y }));
       } else if (title === 'CANCEL') finish(null);
     });
     w.on('closed', () => finish(null));
@@ -106,8 +105,8 @@ function pickPoint(hint) {
 
 function showGuide({ rect, dataUrl, opacity = 0.55 }) {
   hideGuide();
-  const tl = screen.screenToDipPoint({ x: rect.x0, y: rect.y0 });
-  const br = screen.screenToDipPoint({ x: rect.x1, y: rect.y1 });
+  const tl = toDip({ x: rect.x0, y: rect.y0 });
+  const br = toDip({ x: rect.x1, y: rect.y1 });
   guideWin = new BrowserWindow({
     x: tl.x, y: tl.y, width: br.x - tl.x, height: br.y - tl.y,
     frame: false, transparent: true, alwaysOnTop: true, skipTaskbar: true, focusable: false,
@@ -125,7 +124,7 @@ function wireIpc() {
   ipcMain.handle('store:get', (_e, k, d) => store.get(k, d));
   ipcMain.handle('store:set', (_e, k, v) => { store.set(k, v); });
   ipcMain.handle('data:get', async () => {
-    const baseUrl = isPlaceholder(CFG.dataBaseUrl) ? null : CFG.dataBaseUrl;
+    const baseUrl = process.env.HB_DATA_URL || (isPlaceholder(CFG.dataBaseUrl) ? null : CFG.dataBaseUrl);
     const r = await loadData({
       bundledDir: path.join(__dirname, '..', '..', 'data'),
       cacheDir: path.join(app.getPath('userData'), 'data-cache'),
@@ -134,9 +133,9 @@ function wireIpc() {
     return { bundle: r.bundle, source: r.source, needsAppUpdate: !!r.needsAppUpdate, appVersion: app.getVersion() };
   });
   ipcMain.handle('app:checkUpdate', async () => {
-    if (isPlaceholder(CFG.repo)) return null;
+    if (!process.env.HB_RELEASE_API && isPlaceholder(CFG.repo)) return null;
     try {
-      const res = await fetch(`https://api.github.com/repos/${CFG.repo}/releases/latest`, { headers: { Accept: 'application/vnd.github+json' } });
+      const res = await fetch(process.env.HB_RELEASE_API || `https://api.github.com/repos/${CFG.repo}/releases/latest`, { headers: { Accept: 'application/vnd.github+json' } });
       if (!res.ok) return null;
       const j = await res.json();
       return isNewer(j.tag_name, app.getVersion()) ? { version: j.tag_name.replace(/^v/, ''), url: j.html_url } : null;
@@ -171,7 +170,16 @@ function wireIpc() {
 
 app.whenReady().then(() => {
   store = createStore(path.join(app.getPath('userData'), 'userdata.json'));
-  input = createInput();
+  if (process.env.HB_E2E_SCRIPT) {
+    globalThis.__hbInputLog = [];
+    input = createInput({
+      key: (sc, up) => globalThis.__hbInputLog.push({ t: 'key', sc, up }),
+      mouseMove: (x, y) => globalThis.__hbInputLog.push({ t: 'move', x, y }),
+      mouseButton: (up) => globalThis.__hbInputLog.push({ t: 'btn', up }),
+    });
+  } else {
+    input = createInput();
+  }
   wireIpc();
   createWindow();
   registerShortcuts(store.get('shortcuts', DEFAULT_KEYS));
@@ -187,6 +195,19 @@ app.whenReady().then(() => {
   } catch { /* tray is optional */ }
   if (SMOKE) setTimeout(() => app.exit(2), 20000);
   if (process.env.HB_SHOT_DIR) win.webContents.once('did-finish-load', () => runShots(process.env.HB_SHOT_DIR));
+  if (process.env.HB_E2E_SCRIPT) {
+    win.webContents.once('did-finish-load', async () => {
+      let code = 0;
+      try {
+        await require(process.env.HB_E2E_SCRIPT)({
+          win, store, app, setClickThrough,
+          inputLog: () => globalThis.__hbInputLog,
+          reload: () => new Promise((r) => { win.webContents.once('did-finish-load', () => setTimeout(r, 400)); win.webContents.reload(); }),
+        });
+      } catch (e) { console.log('E2E FAILED:', e && e.stack ? e.stack : e); code = 1; }
+      store.flush(); app.exit(code);
+    });
+  }
 });
 
 
@@ -195,7 +216,7 @@ async function runShots(dir) {
   const fs = require('fs');
   fs.mkdirSync(dir, { recursive: true });
   const wc = win.webContents;
-  wc.on('console-message', (_e, level, msg, line, src) => { if (level >= 2) console.log('[renderer]', msg, src + ':' + line); });
+  wc.on('console-message', (e, level, msg) => { const m = e.message || msg; const lv = e.level ?? level; if (lv === 'error' || lv === 'warning' || lv >= 2) console.log('[renderer]', m); });
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   const reload = () => new Promise((r) => { wc.once('did-finish-load', () => setTimeout(r, 500)); wc.reload(); });
   const langs = (process.env.HB_SHOT_LANGS || 'en').split(',');

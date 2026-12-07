@@ -7,7 +7,8 @@ HBUI.views.pixel = async function pixel(el, ctx) {
   let cols = await ctx.get('pixelCols', 32), rows = await ctx.get('pixelRows', 32);
   let dither = await ctx.get('pixelDither', true), stepMs = await ctx.get('pixelStep', 80);
   let calib = await ctx.get('calib', { rect: null, colors: {} });
-  let src = null, result = null, guideOn = false, drawing = false, timer = 0;
+  let src = null, result = null, guideOn = false, drawing = false, timer = 0, guideColor = null;
+  let dragMode = await ctx.get('pixelDrag', false);
 
   const pal = () => palettes.find((p) => p.id === palId);
   const rgb = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
@@ -51,12 +52,14 @@ HBUI.views.pixel = async function pixel(el, ctx) {
     drawPreview(); drawSwatches();
   }
 
-  function paint(canvas, cell, grid) {
+  function paint(canvas, cell, grid, only) {
     canvas.width = cols * cell; canvas.height = rows * cell;
     const g = canvas.getContext('2d'); g.clearRect(0, 0, canvas.width, canvas.height);
     for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) {
       const i = result.indices[y * cols + x]; if (i < 0) continue;
+      g.globalAlpha = only == null || only === i ? 1 : 0.12;
       g.fillStyle = pal().colors[i].hex; g.fillRect(x * cell, y * cell, cell, cell);
+      g.globalAlpha = 1;
     }
     if (grid) {
       g.strokeStyle = 'rgba(80,50,40,.35)'; g.lineWidth = 1; g.beginPath();
@@ -73,6 +76,9 @@ HBUI.views.pixel = async function pixel(el, ctx) {
     if (!result) return;
     const used = result.counts.map((n, i) => [i, n]).filter(([, n]) => n > 0);
     status.textContent = t('pixel.colorsUsed', { n: used.length });
+    if (guideSel) {
+      clear(guideSel).append(h('option', { value: '' }, t('pixel.guideAll')), ...used.map(([i]) => h('option', { value: i, selected: guideColor === i }, pal().colors[i].hex)));
+    }
     for (const [i, n] of used) {
       const c = pal().colors[i];
       swatchBox.append(h('div', { class: 'swatch' + (colorPos()[c.id] ? ' set' : ''), title: c.hex, onclick: () => setColor(c) },
@@ -92,27 +98,32 @@ HBUI.views.pixel = async function pixel(el, ctx) {
     ctx.set('calib', calib); ctx.toast('✓');
   }
 
+  async function calibrateAll() {
+    if (!result) { ctx.toast(t('pixel.needCalib')); return; }
+    const used = result.counts.map((n, i) => [i, n]).filter(([, n]) => n > 0).map(([i]) => pal().colors[i]);
+    for (const c of used) {
+      if (colorPos()[c.id]) continue;
+      const p = await hb.pickPoint(t('pixel.calibColors', { color: c.hex }));
+      if (!p) break;
+      colorPos()[c.id] = p; ctx.set('calib', calib); drawSwatches();
+    }
+  }
+
+  function refreshGuide() { if (guideOn) { toggleGuide(); toggleGuide(); } }
+
   function toggleGuide() {
     if (guideOn) { hb.hideGuide(); guideOn = false; guideBtn.textContent = t('pixel.guide'); return; }
     if (!result || !calib.rect) { ctx.toast(t('pixel.needCalib')); return; }
-    const c = document.createElement('canvas'); paint(c, 12, true);
+    const c = document.createElement('canvas'); paint(c, 12, true, guideColor);
     hb.showGuide({ rect: calib.rect, dataUrl: c.toDataURL('image/png') });
     guideOn = true; guideBtn.textContent = t('pixel.hideGuide');
   }
 
   function buildItems() {
-    const rect = { ...calib.rect, cols, rows }; const items = []; let T = 0;
-    const move = (x, y) => items.push({ atMs: T, op: 'mouse', action: 'move', x, y });
-    const click = (dur) => { items.push({ atMs: T + 1, op: 'mouse', action: 'down' }); items.push({ atMs: T + 1 + dur, op: 'mouse', action: 'up' }); };
-    for (const grp of HB.drawOrder(result.indices, cols, rows)) {
-      const p = colorPos()[pal().colors[grp.color].id];
-      move(p.x, p.y); click(40); T += 200;
-      for (const cell of grp.cells) {
-        const c = HB.cellCenter(rect, cell.col, cell.row);
-        move(c.x, c.y); click(Math.max(10, stepMs * 0.3)); T += stepMs;
-      }
-    }
-    return items;
+    const rect = { ...calib.rect, cols, rows };
+    const pos = {};
+    pal().colors.forEach((c, i) => { if (colorPos()[c.id]) pos[i] = colorPos()[c.id]; });
+    return HB.buildDrawSequence(HB.drawOrder(result.indices, cols, rows), rect, pos, { stepMs, drag: dragMode });
   }
 
   function autoDraw() {
@@ -129,6 +140,7 @@ HBUI.views.pixel = async function pixel(el, ctx) {
     }, 1000);
   }
 
+  let guideSel = null;
   const guideBtn = h('button', { class: 'btn sky', onclick: toggleGuide }, t('pixel.guide'));
   const drawBtn = h('button', { class: 'btn primary', onclick: autoDraw }, t('pixel.autodraw'));
 
@@ -145,7 +157,11 @@ HBUI.views.pixel = async function pixel(el, ctx) {
           palettes.map((p) => h('option', { value: p.id, selected: p.id === palId }, p.name + (p.verified === false ? ' ⚠' : '')))))),
     h('div', { class: 'card' }, h('div', { style: 'text-align:center' }, preview), h('div', { style: 'margin-top:8px' }, swatchBox)),
     h('div', { class: 'card' },
-      h('div', { class: 'row' }, h('button', { class: 'btn mint', onclick: calibrate }, t('pixel.calibrate')), guideBtn),
+      h('div', { class: 'row' }, h('button', { class: 'btn mint', onclick: calibrate }, t('pixel.calibrate')),
+        h('button', { class: 'btn mint', onclick: calibrateAll }, t('pixel.calibAll')), guideBtn),
+      h('div', { class: 'row', style: 'margin-top:8px' }, h('span', { class: 'muted' }, t('pixel.guideColor')),
+        (guideSel = h('select', { class: 'grow', onchange: (e) => { guideColor = e.target.value === '' ? null : +e.target.value; refreshGuide(); } }, h('option', { value: '' }, t('pixel.guideAll'))))),
+      h('label', { class: 'row', style: 'margin-top:8px' }, h('input', { type: 'checkbox', checked: dragMode, onchange: (e) => { dragMode = e.target.checked; ctx.set('pixelDrag', dragMode); } }), t('pixel.drag')),
       h('div', { class: 'row', style: 'margin-top:10px' }, h('span', { class: 'muted' }, t('pixel.speed')),
         h('input', { type: 'range', min: 30, max: 400, step: 10, value: stepMs, class: 'grow', oninput: (e) => { stepMs = +e.target.value; ctx.set('pixelStep', stepMs); } })),
       h('div', { class: 'row between', style: 'margin-top:10px' }, status, drawBtn),

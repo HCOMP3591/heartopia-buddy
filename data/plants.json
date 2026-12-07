@@ -1,1 +1,164 @@
-[]
+[
+ {
+  "id": "plant-avocado",
+  "names": {
+   "en": "Avocado"
+  },
+  "how": {
+   "en": "Fruit · Long"
+  }
+ },
+ {
+  "id": "plant-cacao-bean",
+  "names": {
+   "en": "Cacao Bean"
+  },
+  "how": {
+   "en": "Specialty · Medium"
+  }
+ },
+ {
+  "id": "plant-carrot",
+  "names": {
+   "en": "Carrot"
+  },
+  "how": {
+   "en": "Vegetable · Medium"
+  }
+ },
+ {
+  "id": "plant-corn",
+  "names": {
+   "en": "Corn"
+  },
+  "how": {
+   "en": "Grain · Long"
+  }
+ },
+ {
+  "id": "plant-eggplant",
+  "names": {
+   "en": "Eggplant"
+  },
+  "how": {
+   "en": "Vegetable · Medium"
+  }
+ },
+ {
+  "id": "plant-grape",
+  "names": {
+   "en": "Grape"
+  },
+  "how": {
+   "en": "Fruit · Long"
+  }
+ },
+ {
+  "id": "plant-lemon-verbena",
+  "names": {
+   "en": "Lemon Verbena"
+  },
+  "how": {
+   "en": "Herb · Quick"
+  }
+ },
+ {
+  "id": "plant-lettuce",
+  "names": {
+   "en": "Lettuce"
+  },
+  "how": {
+   "en": "Vegetable · Long"
+  }
+ },
+ {
+  "id": "plant-paddy",
+  "names": {
+   "en": "Paddy"
+  },
+  "how": {
+   "en": "Grain · Quick"
+  }
+ },
+ {
+  "id": "plant-pineapple",
+  "names": {
+   "en": "Pineapple"
+  },
+  "how": {
+   "en": "Fruit · Quick"
+  }
+ },
+ {
+  "id": "plant-potatoes",
+  "names": {
+   "en": "Potatoes"
+  },
+  "how": {
+   "en": "Vegetable · Quick"
+  }
+ },
+ {
+  "id": "plant-romaine-lettuce",
+  "names": {
+   "en": "Romaine Lettuce"
+  },
+  "how": {
+   "en": "Vegetable · Quick"
+  }
+ },
+ {
+  "id": "plant-starfruit",
+  "names": {
+   "en": "Starfruit"
+  },
+  "how": {
+   "en": "Call of Whales · Quick"
+  }
+ },
+ {
+  "id": "plant-strawberry",
+  "names": {
+   "en": "Strawberry"
+  },
+  "how": {
+   "en": "Fruit · Medium"
+  }
+ },
+ {
+  "id": "plant-tea-leaf",
+  "names": {
+   "en": "Tea Leaf"
+  },
+  "how": {
+   "en": "Herb · Quick"
+  }
+ },
+ {
+  "id": "plant-tomato",
+  "names": {
+   "en": "Tomato"
+  },
+  "how": {
+   "en": "Vegetable · Quick"
+  }
+ },
+ {
+  "id": "plant-wheat",
+  "names": {
+   "en": "Wheat"
+  },
+  "how": {
+   "en": "Grain · Medium"
+  }
+ },
+ {
+  "id": "plant-white-radish",
+  "names": {
+   "en": "White Radish"
+  },
+  "how": {
+   "en": "Vegetable · Quick"
+  }
+ }
+]

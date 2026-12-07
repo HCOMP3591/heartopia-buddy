@@ -1,1 +1,1118 @@
-[]
+[
+ {
+  "id": "fish-barbel",
+  "names": {
+   "en": "Barbel"
+  },
+  "how": {
+   "en": "Shallow River · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-european-perch",
+  "names": {
+   "en": "European Perch"
+  },
+  "how": {
+   "en": "River · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-minnow",
+  "names": {
+   "en": "Minnow"
+  },
+  "how": {
+   "en": "Tranquil River · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-oriental-shrimp",
+  "names": {
+   "en": "Oriental Shrimp"
+  },
+  "how": {
+   "en": "River · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-spined-loach",
+  "names": {
+   "en": "Spined Loach"
+  },
+  "how": {
+   "en": "Giantwood River · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-streber",
+  "names": {
+   "en": "Streber"
+  },
+  "how": {
+   "en": "Rosy River · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-tilapia",
+  "names": {
+   "en": "Tilapia"
+  },
+  "how": {
+   "en": "River · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-zander",
+  "names": {
+   "en": "Zander"
+  },
+  "how": {
+   "en": "Giantwood River · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-burbot",
+  "names": {
+   "en": "Burbot"
+  },
+  "how": {
+   "en": "Tranquil River · Lv.4 · Day, Dusk"
+  }
+ },
+ {
+  "id": "fish-common-carp",
+  "names": {
+   "en": "Common Carp"
+  },
+  "how": {
+   "en": "Rosy River · Lv.4 · Day, Dusk"
+  }
+ },
+ {
+  "id": "fish-red-bellied-piranha",
+  "names": {
+   "en": "Red-Bellied Piranha"
+  },
+  "how": {
+   "en": "Giantwood River · Lv.4 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-freshwater-blenny",
+  "names": {
+   "en": "Freshwater Blenny"
+  },
+  "how": {
+   "en": "Rosy River · Lv.5 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-chum-salmon",
+  "names": {
+   "en": "Chum Salmon"
+  },
+  "how": {
+   "en": "Tranquil River · Lv.6 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-three-spined-stickleback",
+  "names": {
+   "en": "Three-Spined Stickleback"
+  },
+  "how": {
+   "en": "Shallow River · Lv.7 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-huchen",
+  "names": {
+   "en": "Huchen"
+  },
+  "how": {
+   "en": "Giantwood River · Lv.9 · Day, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-common-bleak",
+  "names": {
+   "en": "Common Bleak"
+  },
+  "how": {
+   "en": "Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-common-chub",
+  "names": {
+   "en": "Common Chub"
+  },
+  "how": {
+   "en": "Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-common-whitefish",
+  "names": {
+   "en": "Common Whitefish"
+  },
+  "how": {
+   "en": "Onsen Mountain Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-crucian-carp",
+  "names": {
+   "en": "Crucian Carp"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-schneider",
+  "names": {
+   "en": "Schneider"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-tench",
+  "names": {
+   "en": "Tench"
+  },
+  "how": {
+   "en": "Forest Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-european-smelt",
+  "names": {
+   "en": "European Smelt"
+  },
+  "how": {
+   "en": "Meadow Lake · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-largemouth-bass",
+  "names": {
+   "en": "Largemouth Bass"
+  },
+  "how": {
+   "en": "Forest Lake · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-stone-loach",
+  "names": {
+   "en": "Stone Loach"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-edible-frog",
+  "names": {
+   "en": "Edible Frog"
+  },
+  "how": {
+   "en": "Lake · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-european-crayfish",
+  "names": {
+   "en": "European Crayfish"
+  },
+  "how": {
+   "en": "Forest Lake · Lv.3 · Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-mud-sunfish",
+  "names": {
+   "en": "Mud Sunfish"
+  },
+  "how": {
+   "en": "Forest Lake · Lv.3 · Day, Dawn, Dusk"
+  }
+ },
+ {
+  "id": "fish-ruffe",
+  "names": {
+   "en": "Ruffe"
+  },
+  "how": {
+   "en": "Onsen Mountain Lake · Lv.3 · Day, Dusk"
+  }
+ },
+ {
+  "id": "fish-butterfly-koi",
+  "names": {
+   "en": "Butterfly Koi"
+  },
+  "how": {
+   "en": "Meadow Lake · Lv.4 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-mussel",
+  "names": {
+   "en": "Mussel"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.4 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-river-crab",
+  "names": {
+   "en": "River Crab"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.4 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-tadpole",
+  "names": {
+   "en": "Tadpole"
+  },
+  "how": {
+   "en": "Onsen Mountain Lake · Lv.4 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-common-rudd",
+  "names": {
+   "en": "Common Rudd"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.5 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-trout",
+  "names": {
+   "en": "Trout"
+  },
+  "how": {
+   "en": "Meadow Lake · Lv.5 · Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-grayling",
+  "names": {
+   "en": "Grayling"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.6 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-large-pearl-mussel",
+  "names": {
+   "en": "Large Pearl Mussel"
+  },
+  "how": {
+   "en": "Forest Lake · Lv.6 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-mediterranean-killifish",
+  "names": {
+   "en": "Mediterranean Killifish"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.7 · Day, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-mottled-sculpin",
+  "names": {
+   "en": "Mottled Sculpin"
+  },
+  "how": {
+   "en": "Onsen Mountain Lake · Lv.7 · Day, Dawn, Dusk"
+  }
+ },
+ {
+  "id": "fish-blue-european-crayfish",
+  "names": {
+   "en": "Blue European Crayfish"
+  },
+  "how": {
+   "en": "Forest Lake · Lv.8 · Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-european-mudminnow",
+  "names": {
+   "en": "European Mudminnow"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.8 · Dawn, Night"
+  }
+ },
+ {
+  "id": "fish-goldfish",
+  "names": {
+   "en": "Goldfish"
+  },
+  "how": {
+   "en": "Meadow Lake · Lv.8 · Day, Dawn, Dusk"
+  }
+ },
+ {
+  "id": "fish-northern-pike",
+  "names": {
+   "en": "Northern Pike"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.9 · Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-pumpkinseed",
+  "names": {
+   "en": "Pumpkinseed"
+  },
+  "how": {
+   "en": "Onsen Mountain Lake · Lv.9 · Day, Dawn, Dusk"
+  }
+ },
+ {
+  "id": "fish-arctic-char",
+  "names": {
+   "en": "Arctic Char"
+  },
+  "how": {
+   "en": "Forest Lake · Lv.10 · Day, Dusk"
+  }
+ },
+ {
+  "id": "fish-bluegill",
+  "names": {
+   "en": "Bluegill"
+  },
+  "how": {
+   "en": "Onsen Mountain Lake · Lv.10 · Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-wels-catfish",
+  "names": {
+   "en": "Wels Catfish"
+  },
+  "how": {
+   "en": "Meadow Lake · Lv.10 · Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-asian-arowana",
+  "names": {
+   "en": "Asian Arowana"
+  },
+  "how": {
+   "en": "Meadow Lake · Lv.11 · Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-lionhead",
+  "names": {
+   "en": "Lionhead"
+  },
+  "how": {
+   "en": "Onsen Mountain Lake · Lv.11 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-angelfish",
+  "names": {
+   "en": "Angelfish"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.12 · Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-pink-betta",
+  "names": {
+   "en": "Pink Betta"
+  },
+  "how": {
+   "en": "Forest Lake · Lv.12 · Day, Dusk"
+  }
+ },
+ {
+  "id": "fish-beltfish",
+  "names": {
+   "en": "Beltfish"
+  },
+  "how": {
+   "en": "Zephyr Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-common-prawn",
+  "names": {
+   "en": "Common Prawn"
+  },
+  "how": {
+   "en": "East Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-sardine",
+  "names": {
+   "en": "Sardine"
+  },
+  "how": {
+   "en": "Ocean · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-scad",
+  "names": {
+   "en": "Scad"
+  },
+  "how": {
+   "en": "Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-sea-bass",
+  "names": {
+   "en": "Sea Bass"
+  },
+  "how": {
+   "en": "Ocean · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-sea-stickleback",
+  "names": {
+   "en": "Sea Stickleback"
+  },
+  "how": {
+   "en": "Old Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-skipjack-tuna",
+  "names": {
+   "en": "Skipjack Tuna"
+  },
+  "how": {
+   "en": "Ocean · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-atlantic-pygmy-octopus",
+  "names": {
+   "en": "Atlantic Pygmy Octopus"
+  },
+  "how": {
+   "en": "Zephyr Sea · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-false-scad",
+  "names": {
+   "en": "False Scad"
+  },
+  "how": {
+   "en": "Zephyr Sea · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-seahorse",
+  "names": {
+   "en": "Seahorse"
+  },
+  "how": {
+   "en": "Whale Sea · Lv.2 · Day, Dawn, Night"
+  }
+ },
+ {
+  "id": "fish-atlantic-salmon",
+  "names": {
+   "en": "Atlantic Salmon"
+  },
+  "how": {
+   "en": "Whale Sea · Lv.3 · Day, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-clownfish",
+  "names": {
+   "en": "Clownfish"
+  },
+  "how": {
+   "en": "Old Sea · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-hermit-crab",
+  "names": {
+   "en": "Hermit Crab"
+  },
+  "how": {
+   "en": "East Sea · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-european-plaice",
+  "names": {
+   "en": "European Plaice"
+  },
+  "how": {
+   "en": "Old Sea · Lv.4 · Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-goby",
+  "names": {
+   "en": "Goby"
+  },
+  "how": {
+   "en": "East Sea · Lv.4 · Day, Dawn"
+  }
+ },
+ {
+  "id": "fish-rabbit-fish",
+  "names": {
+   "en": "Rabbit Fish"
+  },
+  "how": {
+   "en": "Ocean · Lv.4 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-atlantic-mackerel",
+  "names": {
+   "en": "Atlantic Mackerel"
+  },
+  "how": {
+   "en": "Whale Sea · Lv.5 · Day, Dusk"
+  }
+ },
+ {
+  "id": "fish-european-lobster",
+  "names": {
+   "en": "European Lobster"
+  },
+  "how": {
+   "en": "Zephyr Sea · Lv.5 · Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-puffer-fish",
+  "names": {
+   "en": "Puffer Fish"
+  },
+  "how": {
+   "en": "Old Sea · Lv.6 · Day, Dusk"
+  }
+ },
+ {
+  "id": "fish-tub-gurnard",
+  "names": {
+   "en": "Tub Gurnard"
+  },
+  "how": {
+   "en": "East Sea · Lv.6 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-blackspot-seabream",
+  "names": {
+   "en": "Blackspot Seabream"
+  },
+  "how": {
+   "en": "Zephyr Sea · Lv.7 · Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-european-eel",
+  "names": {
+   "en": "European Eel"
+  },
+  "how": {
+   "en": "Old Sea · Lv.7 · Day, Dawn, Dusk"
+  }
+ },
+ {
+  "id": "fish-haddock",
+  "names": {
+   "en": "Haddock"
+  },
+  "how": {
+   "en": "East Sea · Lv.8 · Day, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-king-crab",
+  "names": {
+   "en": "King Crab"
+  },
+  "how": {
+   "en": "Whale Sea · Lv.8 · Day, Dawn, Dusk"
+  }
+ },
+ {
+  "id": "fish-bluefin-tuna",
+  "names": {
+   "en": "Bluefin Tuna"
+  },
+  "how": {
+   "en": "Zephyr Sea · Lv.9 · Day, Dawn"
+  }
+ },
+ {
+  "id": "fish-ocean-sunfish",
+  "names": {
+   "en": "Ocean Sunfish"
+  },
+  "how": {
+   "en": "East Sea · Lv.9 · Dawn, Night"
+  }
+ },
+ {
+  "id": "fish-smooth-hammerhead",
+  "names": {
+   "en": "Smooth Hammerhead"
+  },
+  "how": {
+   "en": "Old Sea · Lv.10 · Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-swordfish",
+  "names": {
+   "en": "Swordfish"
+  },
+  "how": {
+   "en": "Whale Sea · Lv.10 · Day, Dawn"
+  }
+ },
+ {
+  "id": "fish-blackspot-sergeant",
+  "names": {
+   "en": "Blackspot Sergeant"
+  },
+  "how": {
+   "en": "Zephyr Sea · Lv.11 · Day, Dusk"
+  }
+ },
+ {
+  "id": "fish-green-sea-turtle",
+  "names": {
+   "en": "Green Sea Turtle"
+  },
+  "how": {
+   "en": "Whale Sea · Lv.12 · Day, Dusk"
+  }
+ },
+ {
+  "id": "fish-mahi-mahi",
+  "names": {
+   "en": "Mahi-Mahi"
+  },
+  "how": {
+   "en": "Old Sea · Lv.12 · Day, Dawn"
+  }
+ },
+ {
+  "id": "fish-lionfish",
+  "names": {
+   "en": "Lionfish"
+  },
+  "how": {
+   "en": "Whale Sea · Lv.13 · Dawn, Night"
+  }
+ },
+ {
+  "id": "fish-white-faced-surgeonfish",
+  "names": {
+   "en": "White-Faced Surgeonfish"
+  },
+  "how": {
+   "en": "Old Sea · Lv.13 · Day, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-azure-demoiselle",
+  "names": {
+   "en": "Azure Demoiselle"
+  },
+  "how": {
+   "en": "Zephyr Sea · Lv.14 · Day, Dusk"
+  }
+ },
+ {
+  "id": "fish-blue-and-yellow-wrasse",
+  "names": {
+   "en": "Blue-and-Yellow Wrasse"
+  },
+  "how": {
+   "en": "East Sea · Lv.14 · Day, Dawn, Dusk"
+  }
+ },
+ {
+  "id": "fish-frostspore-king-crab",
+  "names": {
+   "en": "Frostspore King Crab"
+  },
+  "how": {
+   "en": "[EVENT] Frostspore Fish, Old Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-frostspore-ocean-sunfish",
+  "names": {
+   "en": "Frostspore Ocean Sunfish"
+  },
+  "how": {
+   "en": "[EVENT] Frostspore Fish, Old Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-frostspore-puffer-fish",
+  "names": {
+   "en": "Frostspore Puffer Fish"
+  },
+  "how": {
+   "en": "[EVENT] Frostspore Fish, Old Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-frostspore-seahorse",
+  "names": {
+   "en": "Frostspore Seahorse"
+  },
+  "how": {
+   "en": "[EVENT] Frostspore Fish, Old Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-frostspore-whale-shark",
+  "names": {
+   "en": "Frostspore Whale Shark"
+  },
+  "how": {
+   "en": "[EVENT] Frostspore Fish · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-striped-red-mullet",
+  "names": {
+   "en": "Striped Red Mullet"
+  },
+  "how": {
+   "en": "[EVENT] Sea Fishing · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-anglerfish",
+  "names": {
+   "en": "Anglerfish"
+  },
+  "how": {
+   "en": "[EVENT] Sea Fishing · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-common-octopus",
+  "names": {
+   "en": "Common Octopus"
+  },
+  "how": {
+   "en": "[EVENT] Sea Fishing · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-turbot",
+  "names": {
+   "en": "Turbot"
+  },
+  "how": {
+   "en": "[EVENT] Sea Fishing · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-european-flying-squid",
+  "names": {
+   "en": "European Flying Squid"
+  },
+  "how": {
+   "en": "[EVENT] Sea Fishing · Lv.5 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-nursehound",
+  "names": {
+   "en": "Nursehound"
+  },
+  "how": {
+   "en": "[EVENT] Sea Fishing · Lv.6 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-giant-oarfish",
+  "names": {
+   "en": "Giant Oarfish"
+  },
+  "how": {
+   "en": "[EVENT] Sea Fishing · Lv.7 · Day, Dawn"
+  }
+ },
+ {
+  "id": "fish-golden-king-crab",
+  "names": {
+   "en": "Golden King Crab"
+  },
+  "how": {
+   "en": "[EVENT] Sea Fishing · Lv.8 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-moonfish",
+  "names": {
+   "en": "Moonfish"
+  },
+  "how": {
+   "en": "[EVENT] Sea Fishing · Lv.9 · Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-shortfin-mako-shark",
+  "names": {
+   "en": "Shortfin Mako Shark"
+  },
+  "how": {
+   "en": "[EVENT] Sea Fishing · Lv.10 · Day, Dawn"
+  }
+ },
+ {
+  "id": "fish-whale-shark",
+  "names": {
+   "en": "Whale Shark"
+  },
+  "how": {
+   "en": "[EVENT] Sea Fishing · Lv.11 · Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-moon-jelly",
+  "names": {
+   "en": "Moon Jelly"
+  },
+  "how": {
+   "en": "[EVENT] Sea Fishing · Lv.12 · Day, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-japanese-flying-squid",
+  "names": {
+   "en": "Japanese Flying Squid"
+  },
+  "how": {
+   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-firefly-squid",
+  "names": {
+   "en": "Firefly Squid"
+  },
+  "how": {
+   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-sea-slug",
+  "names": {
+   "en": "Sea Slug"
+  },
+  "how": {
+   "en": "[EVENT] Call of Whales, Neritic Shoal Event · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-mandarin-fish",
+  "names": {
+   "en": "Mandarin Fish"
+  },
+  "how": {
+   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-oliver-ridley-turtle",
+  "names": {
+   "en": "Oliver Ridley Turtle"
+  },
+  "how": {
+   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-flatback-turtle",
+  "names": {
+   "en": "Flatback Turtle"
+  },
+  "how": {
+   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-scallop",
+  "names": {
+   "en": "Scallop"
+  },
+  "how": {
+   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-black-garfish",
+  "names": {
+   "en": "Black Garfish"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "fish-brown-garfish",
+  "names": {
+   "en": "Brown Garfish"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "fish-golden-garfish",
+  "names": {
+   "en": "Golden Garfish"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "fish-pale-gold-garfish",
+  "names": {
+   "en": "Pale Gold Garfish"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "fish-silver-garfish",
+  "names": {
+   "en": "Silver Garfish"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "fish-blue-brick-clownfish",
+  "names": {
+   "en": "Blue Brick Clownfish"
+  },
+  "how": {
+   "en": "East Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-colorful-brick-clownfish",
+  "names": {
+   "en": "Colorful Brick Clownfish"
+  },
+  "how": {
+   "en": "Special Brick Fish Event · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-director-common-octopus-w-cinnamon-hat",
+  "names": {
+   "en": "Director Common Octopus w/ Cinnamon Hat"
+  },
+  "how": {
+   "en": "Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-director-common-octopus-w-patterned-hat",
+  "names": {
+   "en": "Director Common Octopus w/ Patterned Hat"
+  },
+  "how": {
+   "en": "[EVENT] Octo Entertainment · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-director-pygmy-octopus-w-brown-hat",
+  "names": {
+   "en": "Director Pygmy Octopus w/ Brown Hat"
+  },
+  "how": {
+   "en": "Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-director-pygmy-octopus-w-cyan-hat",
+  "names": {
+   "en": "Director Pygmy Octopus w/ Cyan Hat"
+  },
+  "how": {
+   "en": "Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-director-pygmy-octopus-w-navy-hat",
+  "names": {
+   "en": "Director Pygmy Octopus w/ Navy Hat"
+  },
+  "how": {
+   "en": "Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-green-brick-clownfish",
+  "names": {
+   "en": "Green Brick Clownfish"
+  },
+  "how": {
+   "en": "East Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-purple-brick-clownfish",
+  "names": {
+   "en": "Purple Brick Clownfish"
+  },
+  "how": {
+   "en": "East Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "fish-red-brick-clownfish",
+  "names": {
+   "en": "Red Brick Clownfish"
+  },
+  "how": {
+   "en": "East Sea · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ }
+]

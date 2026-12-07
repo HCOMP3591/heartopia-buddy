@@ -13,6 +13,7 @@ const newer = () => {
   const b = JSON.parse(JSON.stringify(base));
   b.manifest.dataVersion = base.manifest.dataVersion + 1;
   b.plants = [{ id: 'p-new', names: { en: 'New Plant' } }];
+  b.recipes = []; b.items = []; b.collections = {};
   return b;
 };
 const respond = (map) => async (url) => {

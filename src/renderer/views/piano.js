@@ -23,18 +23,40 @@ HBUI.views.piano = async function piano(el, ctx) {
   const drop = h('div', { class: 'drop', onclick: () => fileIn.click() }, t('piano.drop'));
   const playBtn = h('button', { class: 'btn primary', onclick: () => (playing ? stop() : start()) }, t('piano.play'));
   const editor = h('div', { class: 'row' });
+  let songs = await ctx.get('songs', []), current = null;
+  const libBox = h('div');
+  const toB64 = (bytes) => { let s2 = ''; for (let i = 0; i < bytes.length; i += 0x8000) s2 += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000)); return btoa(s2); };
+  const fromB64 = (b) => Uint8Array.from(atob(b), (c) => c.charCodeAt(0));
+  function drawLibrary() {
+    clear(libBox);
+    if (!songs.length) { libBox.append(h('div', { class: 'muted' }, t('common.empty'))); return; }
+    for (const sg of songs) {
+      libBox.append(h('div', { class: 'item' }, h('div', { class: 'grow' }, h('b', null, sg.name)),
+        h('button', { class: 'btn small mint', onclick: () => openBytes(fromB64(sg.b64), sg.name) }, t('piano.open')),
+        h('button', { class: 'btn small', onclick: () => { songs = songs.filter((x) => x.id !== sg.id); ctx.set('songs', songs); drawLibrary(); } }, '×')));
+    }
+  }
+  function saveCurrent() {
+    if (!current) return;
+    if (songs.some((x) => x.name === current.name)) { ctx.toast(t('piano.saved')); return; }
+    if (songs.length >= 30) songs.shift();
+    songs.push({ id: 's-' + Date.now(), name: current.name, b64: toB64(current.bytes) });
+    ctx.set('songs', songs); drawLibrary(); ctx.toast(t('piano.saved'));
+  }
 
   ['dragover', 'dragleave', 'drop'].forEach((ev) => drop.addEventListener(ev, (e) => {
     e.preventDefault(); drop.classList.toggle('over', ev === 'dragover');
     if (ev === 'drop' && e.dataTransfer.files[0]) load(e.dataTransfer.files[0]);
   }));
 
-  async function load(file) {
+  async function load(file) { openBytes(new Uint8Array(await file.arrayBuffer()), file.name); }
+  function openBytes(bytes, name) {
+    const file = { name };
     try {
-      song = HB.parseMidi(new Uint8Array(await file.arrayBuffer()));
+      song = HB.parseMidi(bytes); current = { name, bytes };
       clear(trackSel).append(h('option', { value: -1 }, t('piano.allTracks')),
         ...song.tracks.map((tr, i) => tr.notes.length ? h('option', { value: i }, `${tr.name || t('piano.track') + ' ' + (i + 1)} (${tr.notes.length})`) : null));
-      trackIdx = -1; drop.textContent = file.name; status.textContent = '';
+      trackIdx = -1; drop.textContent = name; status.textContent = '';
     } catch { song = null; status.textContent = t('piano.error'); }
   }
 
@@ -103,7 +125,9 @@ HBUI.views.piano = async function piano(el, ctx) {
   const tv = h('b', null, String(transpose)), sv = h('b', null, '1.00×');
   el.append(
     h('div', { class: 'card' }, h('h3', null, t('piano.title')), drop, fileIn,
-      h('div', { class: 'row', style: 'margin-top:8px' }, h('span', { class: 'muted' }, t('piano.track')), trackSel)),
+      h('div', { class: 'row', style: 'margin-top:8px' }, h('span', { class: 'muted' }, t('piano.track')), trackSel),
+      h('div', { class: 'row', style: 'margin-top:8px' }, h('button', { class: 'btn small sky', onclick: saveCurrent }, t('piano.save')))),
+    h('div', { class: 'card' }, h('h3', null, t('piano.library')), libBox),
     h('div', { class: 'card' },
       h('div', { class: 'row' }, h('span', { class: 'muted' }, t('piano.layout')),
         h('select', { class: 'grow', onchange: (e) => { layoutId = e.target.value; ctx.set('pianoLayout', layoutId); drawKeyboard(); } },
@@ -122,6 +146,6 @@ HBUI.views.piano = async function piano(el, ctx) {
       h('div', { class: 'progress' }, bar),
       h('div', { class: 'row between', style: 'margin-top:10px' }, status, playBtn),
       h('div', { class: 'hint', style: 'margin-top:8px' }, t('piano.hint'))));
-  drawKeyboard();
+  drawKeyboard(); drawLibrary();
   return () => { if (playing) stop(); };
 };

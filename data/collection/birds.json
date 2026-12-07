@@ -1,1 +1,1037 @@
-[]
+[
+ {
+  "id": "bird-mallard",
+  "names": {
+   "en": "Mallard"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-winter-mallard",
+  "names": {
+   "en": "Winter Mallard"
+  },
+  "how": {
+   "en": "[EVENT] Winter Birdwatching, Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-bearded-reedling",
+  "names": {
+   "en": "Bearded Reedling"
+  },
+  "how": {
+   "en": "Stone Cliff, Onsen, Crater Lake, Ruins · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-eurasian-bullfinch",
+  "names": {
+   "en": "Eurasian Bullfinch"
+  },
+  "how": {
+   "en": "Suburbs · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-eurasian-wren",
+  "names": {
+   "en": "Eurasian Wren"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest, Forest Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-pied-imperial-pigeon",
+  "names": {
+   "en": "Pied Imperial Pigeon"
+  },
+  "how": {
+   "en": "East Pier of Fishing Village, Fishing Village Square, Wharf · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-greater-flamingo",
+  "names": {
+   "en": "Greater Flamingo"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-winter-greater-flamingo",
+  "names": {
+   "en": "Winter Greater Flamingo"
+  },
+  "how": {
+   "en": "[EVENT] Winter Birdwatching, Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-blue-brick-sparrow",
+  "names": {
+   "en": "Blue Brick Sparrow"
+  },
+  "how": {
+   "en": "Onsen · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-purple-brick-sparrow",
+  "names": {
+   "en": "Purple Brick Sparrow"
+  },
+  "how": {
+   "en": "Ruins · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-colorful-brick-sparrow",
+  "names": {
+   "en": "Colorful Brick Sparrow"
+  },
+  "how": {
+   "en": "Evento especial de aves de bloques · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-pink-brick-sparrow",
+  "names": {
+   "en": "Pink Brick Sparrow"
+  },
+  "how": {
+   "en": "Stone Cliff · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-green-brick-sparrow",
+  "names": {
+   "en": "Green Brick Sparrow"
+  },
+  "how": {
+   "en": "Crater Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-blue-and-yellow-macaw",
+  "names": {
+   "en": "Blue-and-Yellow Macaw"
+  },
+  "how": {
+   "en": "[EVENT] Nest of Hundreds  · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-long-tailed-tit",
+  "names": {
+   "en": "Long-Tailed Tit"
+  },
+  "how": {
+   "en": "Blanc's Head · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-blue-suit-dove",
+  "names": {
+   "en": "Blue Suit Dove"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest, [EVENT] Actor Dove · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-gray-suit-dove",
+  "names": {
+   "en": "Gray Suit Dove"
+  },
+  "how": {
+   "en": "Deer Tower, [EVENT] Actor Dove · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-striped-suit-dove",
+  "names": {
+   "en": "Striped Suit Dove"
+  },
+  "how": {
+   "en": "[EVENT] Actor Dove · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-red-suit-dove",
+  "names": {
+   "en": "Red Suit Dove"
+  },
+  "how": {
+   "en": "Forest Island, [EVENT] Actor Dove · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-green-suit-dove",
+  "names": {
+   "en": "Green Suit Dove"
+  },
+  "how": {
+   "en": "Forest Jump Puzzle, [EVENT] Actor Dove · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-wonga-pigeon",
+  "names": {
+   "en": "Wonga Pigeon"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest, Deer Tower, Forest Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-winter-mandarin-duck",
+  "names": {
+   "en": "Winter Mandarin Duck"
+  },
+  "how": {
+   "en": "[EVENT] Winter Birdwatching · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-blue-peafowl",
+  "names": {
+   "en": "Blue Peafowl"
+  },
+  "how": {
+   "en": "[EVENT] Nest of Hundreds  · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-european-robin",
+  "names": {
+   "en": "European Robin"
+  },
+  "how": {
+   "en": "Central Square · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-winter-smew",
+  "names": {
+   "en": "Winter Smew"
+  },
+  "how": {
+   "en": "[EVENT] Winter Birdwatching, Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-winter-eurasian-wigeon",
+  "names": {
+   "en": "Winter Eurasian Wigeon"
+  },
+  "how": {
+   "en": "[EVENT] Winter Birdwatching, Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-eurasian-collared-dove",
+  "names": {
+   "en": "Eurasian Collared Dove"
+  },
+  "how": {
+   "en": "Residential Area · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-pink-necked-green-pigeon",
+  "names": {
+   "en": "Pink-Necked Green Pigeon"
+  },
+  "how": {
+   "en": "Windmill Flower Field · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-woodchat-shrike",
+  "names": {
+   "en": "Woodchat Shrike"
+  },
+  "how": {
+   "en": "Suburbs · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-great-tit",
+  "names": {
+   "en": "Great Tit"
+  },
+  "how": {
+   "en": "Crater Lake, Ruins · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-seagull",
+  "names": {
+   "en": "Seagull"
+  },
+  "how": {
+   "en": "Seaside · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-eurasian-nuthatch",
+  "names": {
+   "en": "Eurasian Nuthatch"
+  },
+  "how": {
+   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-stock-dove",
+  "names": {
+   "en": "Stock Dove"
+  },
+  "how": {
+   "en": "Central Square · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-eurasian-chaffinch",
+  "names": {
+   "en": "Eurasian Chaffinch"
+  },
+  "how": {
+   "en": "Windmill Flower Field · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-eurasian-wigeon",
+  "names": {
+   "en": "Eurasian Wigeon"
+  },
+  "how": {
+   "en": "River · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-european-shag",
+  "names": {
+   "en": "European Shag"
+  },
+  "how": {
+   "en": "Forest Island · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-double-barred-finch",
+  "names": {
+   "en": "Double-Barred Finch"
+  },
+  "how": {
+   "en": "Lighthouse · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-king-eider",
+  "names": {
+   "en": "King Eider"
+  },
+  "how": {
+   "en": "River · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-audouin-s-gull",
+  "names": {
+   "en": "Audouin’s Gull"
+  },
+  "how": {
+   "en": "Whale Sea · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-red-and-green-macaw",
+  "names": {
+   "en": "Red-and-Green Macaw"
+  },
+  "how": {
+   "en": "[EVENT] Nest of Hundreds  · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-silver-throated-tit",
+  "names": {
+   "en": "Silver-Throated Tit"
+  },
+  "how": {
+   "en": "Forest Jump Puzzle · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-eurasian-golden-oriole",
+  "names": {
+   "en": "Eurasian Golden Oriole"
+  },
+  "how": {
+   "en": "Residential Area · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-ruddy-shelduck",
+  "names": {
+   "en": "Ruddy Shelduck"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-pine-grosbeak",
+  "names": {
+   "en": "Pine Grosbeak"
+  },
+  "how": {
+   "en": "Forest Island · Lv.4 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-lady-amherst-pheasant",
+  "names": {
+   "en": "Lady Amherst Pheasant"
+  },
+  "how": {
+   "en": "Ruins · Lv.4 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-white-wagtail",
+  "names": {
+   "en": "White Wagtail"
+  },
+  "how": {
+   "en": "Amethyst Beach · Lv.4 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-regent-bowerbird",
+  "names": {
+   "en": "Regent Bowerbird"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest · Lv.4 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-przevalski-s-parrotbill",
+  "names": {
+   "en": "Przevalski's Parrotbill"
+  },
+  "how": {
+   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.4 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-smew",
+  "names": {
+   "en": "Smew"
+  },
+  "how": {
+   "en": "Forest Lake · Lv.4 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-wallace-s-fruit-dove",
+  "names": {
+   "en": "Wallace's Fruit Dove"
+  },
+  "how": {
+   "en": "Windmill Flower Field · Lv.4 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-european-bee-eater",
+  "names": {
+   "en": "European Bee-Eater"
+  },
+  "how": {
+   "en": "Onsen Mountain Lake · Lv.5 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-brown-noddy",
+  "names": {
+   "en": "Brown Noddy"
+  },
+  "how": {
+   "en": "Old Sea · Lv.5 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-lesser-flamingo",
+  "names": {
+   "en": "Lesser Flamingo"
+  },
+  "how": {
+   "en": "Forest Lake · Lv.5 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-great-green-macaw",
+  "names": {
+   "en": "Great Green Macaw"
+  },
+  "how": {
+   "en": "[EVENT] Nest of Hundreds  · Lv.5 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-african-olive-pigeon",
+  "names": {
+   "en": "African Olive Pigeon"
+  },
+  "how": {
+   "en": "Onsen, Onsen Mountain Lake · Lv.5 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-yellow-bellied-flycatcher",
+  "names": {
+   "en": "Yellow Bellied Flycatcher"
+  },
+  "how": {
+   "en": "Fishing Village Square, Wharf · Lv.5 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-long-eared-owl",
+  "names": {
+   "en": "Long Eared Owl"
+  },
+  "how": {
+   "en": "Stone Cliff, Onsen Mountain Lake · Lv.6 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-red-faced-cormorant",
+  "names": {
+   "en": "Red Faced Cormorant"
+  },
+  "how": {
+   "en": "Old Sea, Whale Sea · Lv.6 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-cinnamon-ground-dove",
+  "names": {
+   "en": "Cinnamon Ground Dove"
+  },
+  "how": {
+   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.6 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-hawfinch",
+  "names": {
+   "en": "Hawfinch"
+  },
+  "how": {
+   "en": "Onsen Mountain Lake, Crater Lake · Lv.6 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-common-kestrel",
+  "names": {
+   "en": "Common Kestrel"
+  },
+  "how": {
+   "en": "Deer Tower · Lv.7 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-tern",
+  "names": {
+   "en": "Tern"
+  },
+  "how": {
+   "en": "East Sea, Seaside · Lv.7 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-lear-s-macaw",
+  "names": {
+   "en": "Lear's Macaw"
+  },
+  "how": {
+   "en": "[EVENT] Nest of Hundreds  · Lv.7 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-azure-tit",
+  "names": {
+   "en": "Azure Tit"
+  },
+  "how": {
+   "en": "Windmill Flower Field, Meadow Lake · Lv.7 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-jambu-fruit-dove",
+  "names": {
+   "en": "Jambu Fruit Dove"
+  },
+  "how": {
+   "en": "Suburbs · Lv.7 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-peregrine-falcon",
+  "names": {
+   "en": "Peregrine Falcon"
+  },
+  "how": {
+   "en": "Stone Cliff, Onsen · Lv.8 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-eastern-bluebird",
+  "names": {
+   "en": "Eastern Bluebird"
+  },
+  "how": {
+   "en": "Suburbs · Lv.8 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-pink-pigeon",
+  "names": {
+   "en": "Pink Pigeon"
+  },
+  "how": {
+   "en": "Whale Mountain, Windmill Flower Field · Lv.8 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-redpoll",
+  "names": {
+   "en": "Redpoll"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest · Lv.8 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-imperial-shag",
+  "names": {
+   "en": "Imperial Shag"
+  },
+  "how": {
+   "en": "East Sea, Zephyr Sea · Lv.9 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-american-flamingo",
+  "names": {
+   "en": "American Flamingo"
+  },
+  "how": {
+   "en": "Amethyst Beach · Lv.9 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-white-headed-duck",
+  "names": {
+   "en": "White-Headed Duck"
+  },
+  "how": {
+   "en": "Onsen Mountain Lake · Lv.9 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-green-peafowl",
+  "names": {
+   "en": "Green Peafowl"
+  },
+  "how": {
+   "en": "[EVENT] Nest of Hundreds  · Lv.9 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-paradise-tanager",
+  "names": {
+   "en": "Paradise Tanager"
+  },
+  "how": {
+   "en": "Suburbs · Lv.9 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-eagle-owl",
+  "names": {
+   "en": "Eagle-Owl"
+  },
+  "how": {
+   "en": "Deer Tower · Lv.10 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-azores-bullfinch",
+  "names": {
+   "en": "Azores Bullfinch"
+  },
+  "how": {
+   "en": "Lighthouse · Lv.10 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-amur-falcon",
+  "names": {
+   "en": "Amur Falcon"
+  },
+  "how": {
+   "en": "Crater Lake, Ruins · Lv.10 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-verditer-flycatcher",
+  "names": {
+   "en": "Verditer Flycatcher"
+  },
+  "how": {
+   "en": "Forest Jump Puzzle · Lv.10 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-baikal-teal",
+  "names": {
+   "en": "Baikal Teal"
+  },
+  "how": {
+   "en": "Onsen Mountain Lake · Lv.11 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-inca-tern",
+  "names": {
+   "en": "Inca Tern"
+  },
+  "how": {
+   "en": "Old Sea · Lv.11 · Day, Dawn, Dusk"
+  }
+ },
+ {
+  "id": "bird-chestnut-cheeked-starling",
+  "names": {
+   "en": "Chestnut-Cheeked Starling"
+  },
+  "how": {
+   "en": "Windmill Flower Field · Lv.11 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-blue-headed-quail-dove",
+  "names": {
+   "en": "Blue-Headed Quail-Dove"
+  },
+  "how": {
+   "en": "Suburbs · Lv.11 · Day, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-white-peafowl",
+  "names": {
+   "en": "White Peafowl"
+  },
+  "how": {
+   "en": "[EVENT] Nest of Hundreds  · Lv.11 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-snowy-owl",
+  "names": {
+   "en": "Snowy Owl"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest · Lv.12 · Day, Dusk"
+  }
+ },
+ {
+  "id": "bird-red-browed-finch",
+  "names": {
+   "en": "Red-Browed Finch"
+  },
+  "how": {
+   "en": "Crater Lake · Lv.12 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-atlantic-puffin",
+  "names": {
+   "en": "Atlantic Puffin"
+  },
+  "how": {
+   "en": "Whale Sea · Lv.12 · Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-blue-footed-booby",
+  "names": {
+   "en": "Blue-Footed Booby"
+  },
+  "how": {
+   "en": "Zephyr Sea · Lv.12 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-whooper-swan",
+  "names": {
+   "en": "Whooper Swan"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.13 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-black-swan",
+  "names": {
+   "en": "Black Swan"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.13 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-black-peafowl",
+  "names": {
+   "en": "Black Peafowl"
+  },
+  "how": {
+   "en": "[EVENT] Nest of Hundreds  · Lv.13 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-black-stork",
+  "names": {
+   "en": "Black Stork"
+  },
+  "how": {
+   "en": "Meadow Lake · Lv.14 · Day, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-spectacled-owl",
+  "names": {
+   "en": "Spectacled Owl"
+  },
+  "how": {
+   "en": "Forest Jump Puzzle · Lv.14 · Dawn, Night"
+  }
+ },
+ {
+  "id": "bird-wandering-albatross",
+  "names": {
+   "en": "Wandering Albatross"
+  },
+  "how": {
+   "en": "[EVENT] Call of Whales, Amethyst Beach · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-grey-mantled-albatross",
+  "names": {
+   "en": "Grey-Mantled Albatross"
+  },
+  "how": {
+   "en": "[EVENT] Call of Whales, Stone Cliff · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-white-spoonbill",
+  "names": {
+   "en": "White Spoonbill"
+  },
+  "how": {
+   "en": "[EVENT] Call of Whales, Onsen Mountain Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-white-winged-tern",
+  "names": {
+   "en": "White-Winged Tern"
+  },
+  "how": {
+   "en": "[EVENT] Call of Whales, Whale Mountain · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-pomarine-skua",
+  "names": {
+   "en": "Pomarine Skua"
+  },
+  "how": {
+   "en": "[EVENT] Call of Whales, Whale Mountain, Windmill Flower Field, Amethyst Beach · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bird-roseate-spoonbill",
+  "names": {
+   "en": "Roseate Spoonbill"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-blue-hoopoe",
+  "names": {
+   "en": "Blue Hoopoe"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-colorful-hoopoe",
+  "names": {
+   "en": "Colorful Hoopoe"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-green-hoopoe",
+  "names": {
+   "en": "Green Hoopoe"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-orange-hoopoe",
+  "names": {
+   "en": "Orange Hoopoe"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-red-hoopoe",
+  "names": {
+   "en": "Red Hoopoe"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-violet-backed-starling",
+  "names": {
+   "en": "Violet-Backed Starling"
+  },
+  "how": {
+   "en": "Lv.11"
+  }
+ },
+ {
+  "id": "bird-apple-raven",
+  "names": {
+   "en": "Apple Raven"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-eastern-screech-owl",
+  "names": {
+   "en": "Eastern Screech Owl"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-honduran-white-bat",
+  "names": {
+   "en": "Honduran White Bat"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-long-toothed-fruit-bat",
+  "names": {
+   "en": "Long‑toothed Fruit Bat"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-mandarin-raven",
+  "names": {
+   "en": "Mandarin Raven"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-northern-white-faced-owl",
+  "names": {
+   "en": "Northern White-Faced Owl"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-palau-scops-owl",
+  "names": {
+   "en": "Palau Scops Owl"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-pumpkin-raven",
+  "names": {
+   "en": "Pumpkin Raven"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-strawberry-raven",
+  "names": {
+   "en": "Strawberry Raven"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-tanzanian-woolly-bat",
+  "names": {
+   "en": "Tanzanian Woolly Bat"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bird-truffle-raven",
+  "names": {
+   "en": "Truffle Raven"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ }
+]

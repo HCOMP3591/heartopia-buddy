@@ -87,5 +87,14 @@
   "cat.recipes": "レシピ",
   "collection.emptyHint": "このリストはまだ集めている途中です。データファイルに項目を追加するとここに表示されます。",
   "piano.guideMode": "ガイドのみ（自分で弾く）",
-  "pixel.calibHint": "ヒント：ガイドをゲーム内のキャンバスに合わせ、色は一度だけ設定します。停止ショートカットでいつでも止められます。"
+  "pixel.calibHint": "ヒント：ガイドをゲーム内のキャンバスに合わせ、色は一度だけ設定します。停止ショートカットでいつでも止められます。",
+  "pixel.drag": "ドラッグモード（高速：マウスを押したまま一列を移動）",
+  "pixel.calibAll": "すべての色を設定",
+  "pixel.guideColor": "ハイライトする色",
+  "pixel.guideAll": "すべての色",
+  "piano.library": "マイソング",
+  "piano.save": "マイソングに保存",
+  "piano.saved": "保存しました！",
+  "piano.open": "開く",
+  "collection.communityNote": "名前・レベル・場所はコミュニティの攻略情報をまとめたもので、不足や古い情報があるかもしれません。ゲーム内でご確認ください。"
 }

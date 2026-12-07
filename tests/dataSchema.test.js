@@ -34,3 +34,10 @@ test('rejects recipe with unknown ingredient item', () => {
   d.recipes[0].ingredients[0].item = 'ghost';
   assert.strictEqual(validateData(d).ok, false);
 });
+
+test('recipe ingredients may reference items.json entries', () => {
+  const d = good();
+  d.items = [{ id: 'i1', names: { en: 'Egg' } }];
+  d.recipes[0].ingredients.push({ item: 'i1', qty: 1 });
+  assert.strictEqual(validateData(d).ok, true);
+});

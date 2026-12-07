@@ -87,5 +87,14 @@
   "cat.recipes": "食谱",
   "collection.emptyHint": "这个列表还在整理中。在数据文件里添加条目后就会显示在这里。",
   "piano.guideMode": "仅提示（我自己按键）",
-  "pixel.calibHint": "提示：把参考图对准游戏内画布，每种颜色只需设置一次。随时可按停止快捷键。"
+  "pixel.calibHint": "提示：把参考图对准游戏内画布，每种颜色只需设置一次。随时可按停止快捷键。",
+  "pixel.drag": "拖动模式（更快：按住鼠标沿一行拖动）",
+  "pixel.calibAll": "设置全部颜色",
+  "pixel.guideColor": "高亮颜色",
+  "pixel.guideAll": "全部颜色",
+  "piano.library": "我的曲目",
+  "piano.save": "保存到我的曲目",
+  "piano.saved": "已保存！",
+  "piano.open": "打开",
+  "collection.communityNote": "名称、等级和地点整理自社区攻略，可能不完整或已过时，请以游戏内为准。"
 }

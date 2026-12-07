@@ -10,6 +10,7 @@ function readBundleFromDir(dir) {
     manifest: readJson(path.join(dir, 'manifest.json')),
     plants: readJson(path.join(dir, 'plants.json')),
     recipes: readJson(path.join(dir, 'recipes.json')),
+    items: fs.existsSync(path.join(dir, 'items.json')) ? readJson(path.join(dir, 'items.json')) : [],
     pianoLayouts: readJson(path.join(dir, 'piano-layouts.json')),
     palettes: readJson(path.join(dir, 'palette.json')),
     dailyTasks: readJson(path.join(dir, 'daily-tasks.json')),

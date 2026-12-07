@@ -23,6 +23,7 @@ function validateData(bundle) {
   }
   const ids = new Set();
   checkEntries(bundle && bundle.plants, 'plants', ids, errors);
+  if (bundle && bundle.items) checkEntries(bundle.items, 'items', ids, errors);
   for (const [cat, list] of Object.entries((bundle && bundle.collections) || {})) {
     checkEntries(list, `collections.${cat}`, ids, errors);
   }

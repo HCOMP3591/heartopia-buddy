@@ -1,0 +1,260 @@
+[
+ {
+  "id": "item-frosted",
+  "names": {
+   "en": "Frosted"
+  }
+ },
+ {
+  "id": "item-apple",
+  "names": {
+   "en": "Apple"
+  }
+ },
+ {
+  "id": "item-milk",
+  "names": {
+   "en": "Milk"
+  }
+ },
+ {
+  "id": "item-egg",
+  "names": {
+   "en": "Egg"
+  }
+ },
+ {
+  "id": "item-butter",
+  "names": {
+   "en": "Butter"
+  }
+ },
+ {
+  "id": "item-meat",
+  "names": {
+   "en": "Meat"
+  }
+ },
+ {
+  "id": "item-cooking-oil",
+  "names": {
+   "en": "Cooking Oil"
+  }
+ },
+ {
+  "id": "item-black-truffle",
+  "names": {
+   "en": "Black Truffle"
+  }
+ },
+ {
+  "id": "item-blue-sugar",
+  "names": {
+   "en": "Blue Sugar"
+  }
+ },
+ {
+  "id": "item-blueberry",
+  "names": {
+   "en": "Blueberry"
+  }
+ },
+ {
+  "id": "item-brick-meat-patty",
+  "names": {
+   "en": "Brick Meat Patty"
+  }
+ },
+ {
+  "id": "item-condensed-milk",
+  "names": {
+   "en": "Condensed Milk"
+  }
+ },
+ {
+  "id": "item-brick-ice",
+  "names": {
+   "en": "Brick Ice"
+  }
+ },
+ {
+  "id": "item-mandarin",
+  "names": {
+   "en": "Mandarin"
+  }
+ },
+ {
+  "id": "item-raspberry",
+  "names": {
+   "en": "Raspberry"
+  }
+ },
+ {
+  "id": "item-button-mushroom",
+  "names": {
+   "en": "Button Mushroom"
+  }
+ },
+ {
+  "id": "item-oyster-mushroom",
+  "names": {
+   "en": "Oyster Mushroom"
+  }
+ },
+ {
+  "id": "item-penny-bun",
+  "names": {
+   "en": "Penny Bun"
+  }
+ },
+ {
+  "id": "item-shiitake",
+  "names": {
+   "en": "Shiitake"
+  }
+ },
+ {
+  "id": "item-springday-brown-sugar",
+  "names": {
+   "en": "Springday Brown Sugar"
+  }
+ },
+ {
+  "id": "item-cheese",
+  "names": {
+   "en": "Cheese"
+  }
+ },
+ {
+  "id": "item-coffee-beans",
+  "names": {
+   "en": "Coffee Beans"
+  }
+ },
+ {
+  "id": "item-tea-leaves",
+  "names": {
+   "en": "Tea Leaves"
+  }
+ },
+ {
+  "id": "item-glasswort",
+  "names": {
+   "en": "Glasswort"
+  }
+ },
+ {
+  "id": "item-weed",
+  "names": {
+   "en": "Weed"
+  }
+ },
+ {
+  "id": "item-matcha-powder",
+  "names": {
+   "en": "Matcha Powder"
+  }
+ },
+ {
+  "id": "item-green-sugar",
+  "names": {
+   "en": "Green Sugar"
+  }
+ },
+ {
+  "id": "item-wakame",
+  "names": {
+   "en": "Wakame"
+  }
+ },
+ {
+  "id": "item-sea-grape",
+  "names": {
+   "en": "Sea Grape"
+  }
+ },
+ {
+  "id": "item-indigo-sugar",
+  "names": {
+   "en": "Indigo Sugar"
+  }
+ },
+ {
+  "id": "item-spirulina-powder",
+  "names": {
+   "en": "Spirulina Powder"
+  }
+ },
+ {
+  "id": "item-pasteurized-egg",
+  "names": {
+   "en": "Pasteurized Egg"
+  }
+ },
+ {
+  "id": "item-orange-sugar",
+  "names": {
+   "en": "Orange Sugar"
+  }
+ },
+ {
+  "id": "item-bamboo-leaf",
+  "names": {
+   "en": "Bamboo Leaf"
+  }
+ },
+ {
+  "id": "item-red-bean",
+  "names": {
+   "en": "Red Bean"
+  }
+ },
+ {
+  "id": "item-red-sugar",
+  "names": {
+   "en": "Red Sugar"
+  }
+ },
+ {
+  "id": "item-salsa-sauce",
+  "names": {
+   "en": "Salsa Sauce"
+  }
+ },
+ {
+  "id": "item-violet-sugar",
+  "names": {
+   "en": "Violet Sugar"
+  }
+ },
+ {
+  "id": "item-fiddlehead",
+  "names": {
+   "en": "Fiddlehead"
+  }
+ },
+ {
+  "id": "item-burdock",
+  "names": {
+   "en": "Burdock"
+  }
+ },
+ {
+  "id": "item-tall-mustard",
+  "names": {
+   "en": "Tall Mustard"
+  }
+ },
+ {
+  "id": "item-mustard-greens",
+  "names": {
+   "en": "Mustard Greens"
+  }
+ },
+ {
+  "id": "item-yellow-sugar",
+  "names": {
+   "en": "Yellow Sugar"
+  }
+ }
+]

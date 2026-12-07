@@ -1,1 +1,956 @@
-[]
+[
+ {
+  "id": "bug-agrias-butterfly",
+  "names": {
+   "en": "Agrias Butterfly"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bug-apollo",
+  "names": {
+   "en": "Apollo"
+  },
+  "how": {
+   "en": "[EVENT] Bait the Insects · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-asparagus-beetle",
+  "names": {
+   "en": "Asparagus Beetle"
+  },
+  "how": {
+   "en": "Windmill Flower Field · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-blue-brick-large-red-damselfly",
+  "names": {
+   "en": "Blue Brick Large Red Damselfly"
+  },
+  "how": {
+   "en": "Deer Tower · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-blue-milkweed-beetle",
+  "names": {
+   "en": "Blue Milkweed Beetle"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bug-brown-rhinoceros-beetle",
+  "names": {
+   "en": "Brown Rhinoceros Beetle"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bug-cabbage-white",
+  "names": {
+   "en": "Cabbage White"
+  },
+  "how": {
+   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-colorful-brick-large-red-damselfly",
+  "names": {
+   "en": "Colorful Brick Large Red Damselfly"
+  },
+  "how": {
+   "en": "Special Brick Insect Event · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-common-brimstone",
+  "names": {
+   "en": "Common Brimstone"
+  },
+  "how": {
+   "en": "Suburbs · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-european-firebug",
+  "names": {
+   "en": "European Firebug"
+  },
+  "how": {
+   "en": "Residential Area · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-frostspore-mother-of-pearl",
+  "names": {
+   "en": "Frostspore Mother-of-Pearl"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest, [EVENT] Frostspore Butterfly, Forest Jump Puzzle · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-frostspore-postman-butterfly",
+  "names": {
+   "en": "Frostspore Postman Butterfly"
+  },
+  "how": {
+   "en": "[EVENT] Frostspore Butterfly · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-frostspore-purple-spotted-swallowtail",
+  "names": {
+   "en": "Frostspore Purple Spotted Swallowtail"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest, [EVENT] Frostspore Butterfly · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-frostspore-queen-alexandra-s-birdwing",
+  "names": {
+   "en": "Frostspore Queen Alexandra's Birdwing"
+  },
+  "how": {
+   "en": "[EVENT] Frostspore Butterfly, Deer Tower · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-frostspore-sulkowsky-s-morpho",
+  "names": {
+   "en": "Frostspore Sulkowsky's Morpho"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest, [EVENT] Frostspore Butterfly, Deer Tower, Forest Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-gold-grasshopper",
+  "names": {
+   "en": "Gold Grasshopper"
+  },
+  "how": {
+   "en": "Onsen Mountain Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-golden-script-supervisor-bumblebee",
+  "names": {
+   "en": "Golden Script Supervisor Bumblebee"
+  },
+  "how": {
+   "en": "[EVENT] Script Supervisor Bee · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-green-flower-chafer",
+  "names": {
+   "en": "Green Flower Chafer"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bug-green-script-supervisor-bumblebee",
+  "names": {
+   "en": "Green Script Supervisor Bumblebee"
+  },
+  "how": {
+   "en": "Amethyst Beach · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-grey-horned-firefly",
+  "names": {
+   "en": "Grey-horned Firefly"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bug-iridescent-rhinoceros-beetle",
+  "names": {
+   "en": "Iridescent Rhinoceros Beetle"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bug-large-red-damselfly",
+  "names": {
+   "en": "Large Red Damselfly"
+  },
+  "how": {
+   "en": "Lake, River · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-mandarin-dung-beetle",
+  "names": {
+   "en": "Mandarin Dung Beetle"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bug-morpho-luna",
+  "names": {
+   "en": "Morpho Luna"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bug-old-world-swallowtail",
+  "names": {
+   "en": "Old World Swallowtail"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest, Forest Lake · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-orange-tip",
+  "names": {
+   "en": "Orange-Tip"
+  },
+  "how": {
+   "en": "Central Square · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-pink-brick-large-red-damselfly",
+  "names": {
+   "en": "Pink Brick Large Red Damselfly"
+  },
+  "how": {
+   "en": "Forest Jump Puzzle · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-pink-script-supervisor-bumblebee",
+  "names": {
+   "en": "Pink Script Supervisor Bumblebee"
+  },
+  "how": {
+   "en": "Windmill Flower Field · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-pink-horned-firefly",
+  "names": {
+   "en": "Pink-horned Firefly"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bug-postman-butterfly",
+  "names": {
+   "en": "Postman Butterfly"
+  },
+  "how": {
+   "en": "[EVENT] Bait the Insects · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-pumpkin-dung-beetle",
+  "names": {
+   "en": "Pumpkin Dung Beetle"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bug-purple-brick-large-red-damselfly",
+  "names": {
+   "en": "Purple Brick Large Red Damselfly"
+  },
+  "how": {
+   "en": "Forest Island · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-purple-script-supervisor-bumblebee",
+  "names": {
+   "en": "Purple Script Supervisor Bumblebee"
+  },
+  "how": {
+   "en": "Windmill Flower Field · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-purple-horned-firefly",
+  "names": {
+   "en": "Purple-horned Firefly"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bug-red-script-supervisor-bumblebee",
+  "names": {
+   "en": "Red Script Supervisor Bumblebee"
+  },
+  "how": {
+   "en": "Whale Mountain · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-shiitake-dung-beetle",
+  "names": {
+   "en": "Shiitake Dung Beetle"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bug-strawberry-dung-beetle",
+  "names": {
+   "en": "Strawberry Dung Beetle"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bug-sulkowsky-s-morpho",
+  "names": {
+   "en": "Sulkowsky’s Morpho"
+  },
+  "how": {
+   "en": "Inflatable Insect Attractor · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-truffle-dung-beetle",
+  "names": {
+   "en": "Truffle Dung Beetle"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bug-white-banded-erebus-moth",
+  "names": {
+   "en": "White-banded Erebus Moth"
+  },
+  "how": {
+   "en": "Lv.1"
+  }
+ },
+ {
+  "id": "bug-yellow-brick-large-red-damselfly",
+  "names": {
+   "en": "Yellow Brick Large Red Damselfly"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest · Lv.1 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-amethyst-flower-beetle",
+  "names": {
+   "en": "Amethyst Flower Beetle"
+  },
+  "how": {
+   "en": "Residential Area · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-bumblebee",
+  "names": {
+   "en": "Bumblebee"
+  },
+  "how": {
+   "en": "Windmill Flower Field · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-common-blue-butterfly",
+  "names": {
+   "en": "Common Blue Butterfly"
+  },
+  "how": {
+   "en": "Central Square, Art Street, Garden Street, Residential Street · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-four-spotted-skimmer",
+  "names": {
+   "en": "Four-Spotted Skimmer"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-green-tiger-beetle",
+  "names": {
+   "en": "Green Tiger Beetle"
+  },
+  "how": {
+   "en": "Onsen, Onsen Mountain Lake, Crater Lake, Ruins · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-seven-spotted-ladybug",
+  "names": {
+   "en": "Seven-Spotted Ladybug"
+  },
+  "how": {
+   "en": "Suburbs · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-siberian-grasshopper",
+  "names": {
+   "en": "Siberian Grasshopper"
+  },
+  "how": {
+   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-wasp-beetle",
+  "names": {
+   "en": "Wasp Beetle"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest, Forest Lake · Lv.2 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-ant",
+  "names": {
+   "en": "Ant"
+  },
+  "how": {
+   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-fire-colored-beetle",
+  "names": {
+   "en": "Fire-Colored Beetle"
+  },
+  "how": {
+   "en": "Onsen, Onsen Mountain Lake, Crater Lake, Ruins · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-katydid",
+  "names": {
+   "en": "Katydid"
+  },
+  "how": {
+   "en": "Amethyst Beach · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-mini-moon-moth",
+  "names": {
+   "en": "Mini Moon Moth"
+  },
+  "how": {
+   "en": "Suburbs · Lv.3 · Day, Dawn, Dusk"
+  }
+ },
+ {
+  "id": "bug-pink-katydid",
+  "names": {
+   "en": "Pink Katydid"
+  },
+  "how": {
+   "en": "[EVENT] Bait the Insects · Lv.3 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-purple-emperor",
+  "names": {
+   "en": "Purple Emperor"
+  },
+  "how": {
+   "en": "Whale Mountain · Lv.3 · Day, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-rajah-brooke-s-birdwing",
+  "names": {
+   "en": "Rajah Brooke’s Birdwing"
+  },
+  "how": {
+   "en": "Residential Area · Lv.3 · Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-waroona-cuckoo-bee",
+  "names": {
+   "en": "Waroona Cuckoo Bee"
+  },
+  "how": {
+   "en": "Deer Tower · Lv.3 · Day, Dawn, Dusk"
+  }
+ },
+ {
+  "id": "bug-beautiful-leopard",
+  "names": {
+   "en": "Beautiful Leopard"
+  },
+  "how": {
+   "en": "Wharf · Lv.4 · Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-cicada",
+  "names": {
+   "en": "Cicada"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest · Lv.4 · Day, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-common-whitetail",
+  "names": {
+   "en": "Common Whitetail"
+  },
+  "how": {
+   "en": "River · Lv.4 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-four-spotted-ladybug",
+  "names": {
+   "en": "Four-Spotted Ladybug"
+  },
+  "how": {
+   "en": "Crater Lake · Lv.4 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-large-banded-grasshopper",
+  "names": {
+   "en": "Large Banded Grasshopper"
+  },
+  "how": {
+   "en": "Suburbs · Lv.4 · Day, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-mediterranean-mantis",
+  "names": {
+   "en": "Mediterranean Mantis"
+  },
+  "how": {
+   "en": "Stone Cliff · Lv.4 · Day, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-alpine-longhorn-beetle",
+  "names": {
+   "en": "Alpine Longhorn Beetle"
+  },
+  "how": {
+   "en": "Forest Island · Lv.5 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-asian-lady-beetle",
+  "names": {
+   "en": "Asian Lady Beetle"
+  },
+  "how": {
+   "en": "Deer Tower, Forest Lake · Lv.5 · Day, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-giant-asian-mantis",
+  "names": {
+   "en": "Giant Asian Mantis"
+  },
+  "how": {
+   "en": "Ruins · Lv.5 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-mourning-cloak",
+  "names": {
+   "en": "Mourning Cloak"
+  },
+  "how": {
+   "en": "Onsen · Lv.5 · Day, Dawn, Night"
+  }
+ },
+ {
+  "id": "bug-peacock-butterfly",
+  "names": {
+   "en": "Peacock Butterfly"
+  },
+  "how": {
+   "en": "Windmill Flower Field · Lv.5 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-splay-footed-carpenter",
+  "names": {
+   "en": "Splay-Footed Carpenter"
+  },
+  "how": {
+   "en": "Whale Mountain · Lv.5 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-white-witch",
+  "names": {
+   "en": "White Witch"
+  },
+  "how": {
+   "en": "[EVENT] Bait the Insects · Lv.5 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-beautiful-demoiselle",
+  "names": {
+   "en": "Beautiful Demoiselle"
+  },
+  "how": {
+   "en": "Forest Lake · Lv.6 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-blue-shieldbug",
+  "names": {
+   "en": "Blue Shieldbug"
+  },
+  "how": {
+   "en": "Lighthouse · Lv.6 · Day, Dawn"
+  }
+ },
+ {
+  "id": "bug-green-birdwing",
+  "names": {
+   "en": "Green Birdwing"
+  },
+  "how": {
+   "en": "Suburbs · Lv.6 · Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-silver-jewel-scarab",
+  "names": {
+   "en": "Silver Jewel Scarab"
+  },
+  "how": {
+   "en": "Stone Cliff · Lv.6 · Day, Dawn, Night"
+  }
+ },
+ {
+  "id": "bug-stag-beetle",
+  "names": {
+   "en": "Stag Beetle"
+  },
+  "how": {
+   "en": "Forest Jump Puzzle · Lv.6 · Day, Dawn, Dusk"
+  }
+ },
+ {
+  "id": "bug-blue-morpho",
+  "names": {
+   "en": "Blue Morpho"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest · Lv.7 · Day, Dawn, Dusk"
+  }
+ },
+ {
+  "id": "bug-chestnut-tiger",
+  "names": {
+   "en": "Chestnut Tiger"
+  },
+  "how": {
+   "en": "[EVENT] Bait the Insects · Lv.7 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-crimson-marsh-glider",
+  "names": {
+   "en": "Crimson Marsh Glider"
+  },
+  "how": {
+   "en": "Onsen Mountain Lake · Lv.7 · Day, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-elegant-flower-beetle",
+  "names": {
+   "en": "Elegant Flower Beetle"
+  },
+  "how": {
+   "en": "Whale Mountain · Lv.7 · Day, Dawn"
+  }
+ },
+ {
+  "id": "bug-golden-jewel-scarab",
+  "names": {
+   "en": "Golden Jewel Scarab"
+  },
+  "how": {
+   "en": "Forest Jump Puzzle · Lv.7 · Day, Dusk"
+  }
+ },
+ {
+  "id": "bug-minotaur-beetle",
+  "names": {
+   "en": "Minotaur Beetle"
+  },
+  "how": {
+   "en": "Ruins · Lv.7 · Day, Dawn, Night"
+  }
+ },
+ {
+  "id": "bug-comet-moth",
+  "names": {
+   "en": "Comet Moth"
+  },
+  "how": {
+   "en": "Suburbs · Lv.8 · Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-horned-beetle",
+  "names": {
+   "en": "Horned Beetle"
+  },
+  "how": {
+   "en": "East Pier of Fishing Village · Lv.8 · Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-picasso-bug",
+  "names": {
+   "en": "Picasso Bug"
+  },
+  "how": {
+   "en": "Amethyst Beach · Lv.8 · Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-spanish-moon-moth",
+  "names": {
+   "en": "Spanish Moon Moth"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest · Lv.8 · Day, Dusk"
+  }
+ },
+ {
+  "id": "bug-cerulean-carpenter",
+  "names": {
+   "en": "Cerulean Carpenter"
+  },
+  "how": {
+   "en": "Fishing Village Square · Lv.9 · Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-conehead-mantis",
+  "names": {
+   "en": "Conehead Mantis"
+  },
+  "how": {
+   "en": "Ruins · Lv.9 · Day, Dusk"
+  }
+ },
+ {
+  "id": "bug-golden-stag-beetle",
+  "names": {
+   "en": "Golden Stag Beetle"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest · Lv.9 · Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-mother-of-pearl",
+  "names": {
+   "en": "Mother-Of-Pearl"
+  },
+  "how": {
+   "en": "Windmill Flower Field · Lv.9 · Dawn, Night"
+  }
+ },
+ {
+  "id": "bug-rainbow-stag-beetle",
+  "names": {
+   "en": "Rainbow Stag Beetle"
+  },
+  "how": {
+   "en": "[EVENT] Bait the Insects, Ruins · Lv.9 · Day, Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-bagworm-moth",
+  "names": {
+   "en": "Bagworm Moth"
+  },
+  "how": {
+   "en": "Deer Tower · Lv.10 · Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-hercules-beetle",
+  "names": {
+   "en": "Hercules Beetle"
+  },
+  "how": {
+   "en": "Onsen Mountain Lake, Crater Lake · Lv.10 · Day, Dusk"
+  }
+ },
+ {
+  "id": "bug-morpho-helena",
+  "names": {
+   "en": "Morpho Helena"
+  },
+  "how": {
+   "en": "Amethyst Beach · Lv.10 · Day, Dawn"
+  }
+ },
+ {
+  "id": "bug-sunset-morpho",
+  "names": {
+   "en": "Sunset Morpho"
+  },
+  "how": {
+   "en": "Deer Tower · Lv.10 · Day, Dawn"
+  }
+ },
+ {
+  "id": "bug-atlas-beetle",
+  "names": {
+   "en": "Atlas Beetle"
+  },
+  "how": {
+   "en": "Spirit-Oak Pine Forest · Lv.11 · Day, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-greater-asian-lady-beetle",
+  "names": {
+   "en": "Greater Asian Lady Beetle"
+  },
+  "how": {
+   "en": "Whale Mountain · Lv.11 · Day, Dusk"
+  }
+ },
+ {
+  "id": "bug-orchid-mantis",
+  "names": {
+   "en": "Orchid Mantis"
+  },
+  "how": {
+   "en": "Ruins · Lv.11 · Day, Dawn"
+  }
+ },
+ {
+  "id": "bug-queen-alexandra-s-birdwing",
+  "names": {
+   "en": "Queen Alexandra's Birdwing"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.11 · Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-flamer-skimmer",
+  "names": {
+   "en": "Flamer Skimmer"
+  },
+  "how": {
+   "en": "Meadow Lake · Lv.12 · Day, Dawn"
+  }
+ },
+ {
+  "id": "bug-goliath-beetle",
+  "names": {
+   "en": "Goliath Beetle"
+  },
+  "how": {
+   "en": "Deer Tower · Lv.12 · Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-purple-spotted-swallowtail",
+  "names": {
+   "en": "Purple Spotted Swallowtail"
+  },
+  "how": {
+   "en": "Windmill Flower Field · Lv.12 · Dawn, Dusk, Night"
+  }
+ },
+ {
+  "id": "bug-red-milkweed-locust",
+  "names": {
+   "en": "Red Milkweed Locust"
+  },
+  "how": {
+   "en": "Onsen Mountain Lake · Lv.12 · Day, Dawn"
+  }
+ },
+ {
+  "id": "bug-green-metalwing",
+  "names": {
+   "en": "Green Metalwing"
+  },
+  "how": {
+   "en": "Suburban Lake · Lv.13 · Day, Dusk"
+  }
+ },
+ {
+  "id": "bug-scarce-morpho",
+  "names": {
+   "en": "Scarce Morpho"
+  },
+  "how": {
+   "en": "Crater Lake · Lv.13 · Day, Dusk"
+  }
+ },
+ {
+  "id": "bug-glasswing-butterfly",
+  "names": {
+   "en": "Glasswing Butterfly"
+  },
+  "how": {
+   "en": "Whale Mountain · Lv.14 · Day, Dusk"
+  }
+ },
+ {
+  "id": "bug-green-snail",
+  "names": {
+   "en": "Green Snail"
+  },
+  "how": {
+   "en": "Forest Island · Lv.14 · Day, Dawn, Dusk, Night"
+  }
+ }
+]

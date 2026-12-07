@@ -87,5 +87,14 @@
   "cat.recipes": "레시피",
   "collection.emptyHint": "이 목록은 아직 모으는 중이에요. 데이터 파일에 항목을 추가하면 여기에 나타나요.",
   "piano.guideMode": "가이드만 (내가 직접 연주할래요)",
-  "pixel.calibHint": "팁: 도안을 게임 캔버스에 맞추고, 색상은 한 번만 지정하면 돼요. 정지 단축키로 언제든 멈출 수 있어요."
+  "pixel.calibHint": "팁: 도안을 게임 캔버스에 맞추고, 색상은 한 번만 지정하면 돼요. 정지 단축키로 언제든 멈출 수 있어요.",
+  "pixel.drag": "드래그 모드 (더 빠름: 한 줄을 마우스를 누른 채 이동)",
+  "pixel.calibAll": "모든 색상 설정",
+  "pixel.guideColor": "강조할 색상",
+  "pixel.guideAll": "모든 색상",
+  "piano.library": "내 곡",
+  "piano.save": "내 곡에 저장",
+  "piano.saved": "저장했어요!",
+  "piano.open": "열기",
+  "collection.communityNote": "이름, 레벨, 장소는 커뮤니티 공략 자료를 모은 것이라 빠졌거나 틀릴 수 있어요. 게임에서 꼭 확인해 주세요."
 }

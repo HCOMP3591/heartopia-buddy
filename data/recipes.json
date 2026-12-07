@@ -1,1 +1,3263 @@
-[]
+[
+ {
+  "id": "recipe-afternoon-tea",
+  "names": {
+   "en": "Afternoon Tea"
+  },
+  "level": 7,
+  "collection": "Base Game",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-apple-frosted-pancake",
+  "names": {
+   "en": "Apple Frosted Pancake"
+  },
+  "level": 1,
+  "collection": "Winter Frost Season",
+  "ingredients": [
+   {
+    "item": "item-frosted",
+    "qty": 1
+   },
+   {
+    "item": "item-apple",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-apple-jam",
+  "names": {
+   "en": "Apple Jam"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-apple",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-apple-milkshake",
+  "names": {
+   "en": "Apple Milkshake"
+  },
+  "level": 11,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "item-apple",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-apple-pearl-cake",
+  "names": {
+   "en": "Apple Pearl Cake"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": [
+   {
+    "item": "fish-scallop",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-apple",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-apple-pie",
+  "names": {
+   "en": "Apple Pie"
+  },
+  "level": 5,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-apple",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-apple-verbena-pie",
+  "names": {
+   "en": "Apple Verbena Pie"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   },
+   {
+    "item": "item-apple",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-aurora-banquet",
+  "names": {
+   "en": "Aurora Banquet"
+  },
+  "level": 1,
+  "collection": "Winter Frost Season",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-baked-eggplant-w-meat",
+  "names": {
+   "en": "Baked Eggplant w/ Meat"
+  },
+  "level": 9,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-meat",
+    "qty": 1
+   },
+   {
+    "item": "plant-eggplant",
+    "qty": 1
+   },
+   {
+    "item": "item-cooking-oil",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-bizarre-food",
+  "names": {
+   "en": "Bizarre Food"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-bizzare-drink",
+  "names": {
+   "en": "Bizzare Drink"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-black-truffle-cream-pasta",
+  "names": {
+   "en": "Black Truffle Cream Pasta"
+  },
+  "level": 3,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-black-truffle",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-black-truffle-pie",
+  "names": {
+   "en": "Black Truffle Pie"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-black-truffle",
+    "qty": 2
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-blue-european-crayfish-sashimi",
+  "names": {
+   "en": "Blue European Crayfish Sashimi"
+  },
+  "level": 8,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "fish-blue-european-crayfish",
+    "qty": 3
+   },
+   {
+    "item": "plant-lettuce",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-blue-roll-cake",
+  "names": {
+   "en": "Blue Roll Cake"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-blue-sugar",
+    "qty": 2
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-blueberry-frosted-pancake",
+  "names": {
+   "en": "Blueberry Frosted Pancake"
+  },
+  "level": 1,
+  "collection": "Winter Frost Season",
+  "ingredients": [
+   {
+    "item": "item-frosted",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-blueberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-blueberry-jam",
+  "names": {
+   "en": "Blueberry Jam"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-blueberry",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-blueberry-milkshake",
+  "names": {
+   "en": "Blueberry Milkshake"
+  },
+  "level": 11,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "item-blueberry",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-blueberry-pearl-cake",
+  "names": {
+   "en": "Blueberry Pearl Cake"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "fish-scallop",
+    "qty": 1
+   },
+   {
+    "item": "item-blueberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-blueberry-verbena-pie",
+  "names": {
+   "en": "Blueberry Verbena Pie"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "item-blueberry",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-black-truffle-patty-burger",
+  "names": {
+   "en": "Brick Black Truffle Patty Burger"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "item-black-truffle",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-meat-patty",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-apple-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Apple Shaved Ice"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-apple",
+    "qty": 2
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-blueberry-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Blueberry Shaved Ice"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-blueberry",
+    "qty": 2
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-fruit-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Fruit Shaved Ice"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-grape-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Grape Shaved Ice"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   },
+   {
+    "item": "plant-grape",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-mandarin-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Mandarin Shaved Ice"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "item-mandarin",
+    "qty": 2
+   },
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-pineapple-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Pineapple Shaved Ice"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "plant-pineapple",
+    "qty": 2
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   },
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-raspberry-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Raspberry Shaved Ice"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-raspberry",
+    "qty": 2
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-strawberry-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Strawberry Shaved Ice"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   },
+   {
+    "item": "plant-strawberry",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-button-mushroom-patty-burger",
+  "names": {
+   "en": "Brick Button Mushroom Patty Burger"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "item-button-mushroom",
+    "qty": 2
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-meat-patty",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-fun-combo-set",
+  "names": {
+   "en": "Brick Fun Combo Set"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-brick-mushroom-patty-burger",
+  "names": {
+   "en": "Brick Mushroom Patty Burger"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-meat-patty",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-oyster-mushroom-patty-burger",
+  "names": {
+   "en": "Brick Oyster Mushroom Patty Burger"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "item-brick-meat-patty",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-oyster-mushroom",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-penny-bun-patty-burger",
+  "names": {
+   "en": "Brick Penny Bun Patty Burger"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "item-penny-bun",
+    "qty": 2
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-meat-patty",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-shiitake-patty-burger",
+  "names": {
+   "en": "Brick Shiitake Patty Burger"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "item-shiitake",
+    "qty": 2
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-meat-patty",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-button-mushroom-pie",
+  "names": {
+   "en": "Button Mushroom Pie"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-button-mushroom",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-candlelight-dinner",
+  "names": {
+   "en": "Candlelight Dinner"
+  },
+  "level": 9,
+  "collection": "Base Game",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-caramel-popcorn-bucket",
+  "names": {
+   "en": "Caramel Popcorn Bucket"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-springday-brown-sugar",
+    "qty": 2
+   },
+   {
+    "item": "plant-corn",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-carrot-cake",
+  "names": {
+   "en": "Carrot Cake"
+  },
+  "level": 5,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-carrot",
+    "qty": 2
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-cheese-cake",
+  "names": {
+   "en": "Cheese Cake"
+  },
+  "level": 2,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-cheese",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-cheese-crayfish-stuffed-crab-claws",
+  "names": {
+   "en": "Cheese Crayfish Stuffed Crab Claws"
+  },
+  "level": 13,
+  "collection": "Base Game",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-chocolate-sauce",
+  "names": {
+   "en": "Chocolate Sauce"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-cacao-bean",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-cinnamoroll-crepe",
+  "names": {
+   "en": "Cinnamoroll Crepe"
+  },
+  "level": 1,
+  "collection": "SANRIO CHARACTERS",
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-coffee-beans",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-cocoa-milk-tea",
+  "names": {
+   "en": "Cocoa Milk Tea"
+  },
+  "level": 11,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 2
+   },
+   {
+    "item": "plant-cacao-bean",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-cocoa-milkshake",
+  "names": {
+   "en": "Cocoa Milkshake"
+  },
+  "level": 11,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "plant-cacao-bean",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-coffee",
+  "names": {
+   "en": "Coffee"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-coffee-beans",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-coffee-latte",
+  "names": {
+   "en": "Coffee Latte"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "item-coffee-beans",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-colorful-egg-feast",
+  "names": {
+   "en": "Colorful Egg Feast"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-colorful-movie-combo",
+  "names": {
+   "en": "Colorful Movie Combo"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-corn-soup",
+  "names": {
+   "en": "Corn Soup"
+  },
+  "level": 5,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "plant-corn",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-crayfish-avocado-cup",
+  "names": {
+   "en": "Crayfish Avocado Cup"
+  },
+  "level": 13,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-avocado",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-crayfish-sashimi",
+  "names": {
+   "en": "Crayfish Sashimi"
+  },
+  "level": 8,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "fish-european-crayfish",
+    "qty": 3
+   },
+   {
+    "item": "plant-lettuce",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-creamy-white-radish-soup",
+  "names": {
+   "en": "Creamy White Radish Soup"
+  },
+  "level": 1,
+  "collection": "Winter Frost Season",
+  "ingredients": [
+   {
+    "item": "plant-white-radish",
+    "qty": 2
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-daisy-tea",
+  "names": {
+   "en": "Daisy Tea"
+  },
+  "level": 12,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-tea-leaf",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-deluxe-seafood-platter",
+  "names": {
+   "en": "Deluxe Seafood Platter"
+  },
+  "level": 6,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "fish-european-crayfish",
+    "qty": 2
+   },
+   {
+    "item": "fish-sea-bass",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-egg",
+  "names": {
+   "en": "Egg"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-exquisite-afternoon-tea",
+  "names": {
+   "en": "Exquisite Afternoon Tea"
+  },
+  "level": 12,
+  "collection": "Base Game",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-fish-and-chips",
+  "names": {
+   "en": "Fish and Chips"
+  },
+  "level": 2,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-potatoes",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-fruit-verbena-pie",
+  "names": {
+   "en": "Fruit Verbena Pie"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-glasswort-shrimp-fried-rice",
+  "names": {
+   "en": "Glasswort & Shrimp Fried Rice"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "fish-common-prawn",
+    "qty": 1
+   },
+   {
+    "item": "plant-paddy",
+    "qty": 1
+   },
+   {
+    "item": "item-glasswort",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-grape-jam",
+  "names": {
+   "en": "Grape Jam"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-grape",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-grape-milkshake",
+  "names": {
+   "en": "Grape Milkshake"
+  },
+  "level": 11,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "plant-grape",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-grape-verbena-pie",
+  "names": {
+   "en": "Grape Verbena Pie"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   },
+   {
+    "item": "plant-grape",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-grass-cake",
+  "names": {
+   "en": "Grass Cake"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-weed",
+    "qty": 1
+   },
+   {
+    "item": "item-matcha-powder",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-green-egg",
+  "names": {
+   "en": "Green Egg"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-lettuce",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-green-milk-tea",
+  "names": {
+   "en": "Green Milk Tea"
+  },
+  "level": 12,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-tea-leaf",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-green-roll-cake",
+  "names": {
+   "en": "Green Roll Cake"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-green-sugar",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-green-tea",
+  "names": {
+   "en": "Green Tea"
+  },
+  "level": 12,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-tea-leaf",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-button-mushroom",
+  "names": {
+   "en": "Grilled Button Mushroom"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-button-mushroom",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-mushrooms",
+  "names": {
+   "en": "Grilled Mushrooms"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-grilled-oyster-mushroom",
+  "names": {
+   "en": "Grilled Oyster Mushroom"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-oyster-mushroom",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-penny-bun",
+  "names": {
+   "en": "Grilled Penny Bun"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-penny-bun",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-shiitake-mushroom",
+  "names": {
+   "en": "Grilled Shiitake Mushroom"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-shiitake",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-squid-w-apple-jam",
+  "names": {
+   "en": "Grilled Squid w/ Apple Jam"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": [
+   {
+    "item": "fish-japanese-flying-squid",
+    "qty": 1
+   },
+   {
+    "item": "item-wakame",
+    "qty": 1
+   },
+   {
+    "item": "item-sea-grape",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-squid-w-blueberry-jam",
+  "names": {
+   "en": "Grilled Squid w/ Blueberry Jam"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": [
+   {
+    "item": "fish-japanese-flying-squid",
+    "qty": 1
+   },
+   {
+    "item": "item-sea-grape",
+    "qty": 1
+   },
+   {
+    "item": "item-wakame",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-squid-w-fruit-jam",
+  "names": {
+   "en": "Grilled Squid w/ Fruit Jam"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": [
+   {
+    "item": "item-wakame",
+    "qty": 1
+   },
+   {
+    "item": "fish-japanese-flying-squid",
+    "qty": 1
+   },
+   {
+    "item": "item-sea-grape",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-squid-w-pineapple-jam",
+  "names": {
+   "en": "Grilled Squid w/ Pineapple Jam"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": [
+   {
+    "item": "item-wakame",
+    "qty": 1
+   },
+   {
+    "item": "item-sea-grape",
+    "qty": 1
+   },
+   {
+    "item": "fish-japanese-flying-squid",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-squid-w-starfruit-jam",
+  "names": {
+   "en": "Grilled Squid w/ Starfruit Jam"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": [
+   {
+    "item": "item-wakame",
+    "qty": 1
+   },
+   {
+    "item": "item-sea-grape",
+    "qty": 1
+   },
+   {
+    "item": "fish-japanese-flying-squid",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-squid-w-strawberry-jam",
+  "names": {
+   "en": "Grilled Squid w/ Strawberry Jam"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": [
+   {
+    "item": "item-wakame",
+    "qty": 1
+   },
+   {
+    "item": "fish-japanese-flying-squid",
+    "qty": 1
+   },
+   {
+    "item": "item-sea-grape",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-heart-puppies-con-panna",
+  "names": {
+   "en": "Heart Puppies Con Panna"
+  },
+  "level": 1,
+  "collection": "Maltese",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-house-salad",
+  "names": {
+   "en": "House Salad"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-iced-cup-coffee",
+  "names": {
+   "en": "Iced-Cup Coffee"
+  },
+  "level": 1,
+  "collection": "Winter Frost Season",
+  "ingredients": [
+   {
+    "item": "item-coffee-beans",
+    "qty": 3
+   },
+   {
+    "item": "item-frosted",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-iced-cup-latte",
+  "names": {
+   "en": "iced-Cup Latte"
+  },
+  "level": 1,
+  "collection": "Winter Frost Season",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "item-coffee-beans",
+    "qty": 1
+   },
+   {
+    "item": "item-frosted",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-indigo-roll-cake",
+  "names": {
+   "en": "Indigo Roll Cake"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-indigo-sugar",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-kuromi-crepe",
+  "names": {
+   "en": "Kuromi Crepe"
+  },
+  "level": 1,
+  "collection": "SANRIO CHARACTERS",
+  "ingredients": [
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-raspberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-maltese-canel",
+  "names": {
+   "en": "Maltese Canelé"
+  },
+  "level": 1,
+  "collection": "Maltese",
+  "ingredients": [
+   {
+    "item": "plant-strawberry",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-maltese-con-panna",
+  "names": {
+   "en": "Maltese Con Panna"
+  },
+  "level": 1,
+  "collection": "Maltese",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 3
+   }
+  ]
+ },
+ {
+  "id": "recipe-mandarin-frosted-pancake",
+  "names": {
+   "en": "Mandarin Frosted Pancake"
+  },
+  "level": 1,
+  "collection": "Winter Frost Season",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-mandarin",
+    "qty": 1
+   },
+   {
+    "item": "item-frosted",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-mandarin-jam",
+  "names": {
+   "en": "Mandarin Jam"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-mandarin",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-mandarin-milkshake",
+  "names": {
+   "en": "Mandarin Milkshake"
+  },
+  "level": 11,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-mandarin",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-mandarin-pearl-cake",
+  "names": {
+   "en": "Mandarin Pearl Cake"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": [
+   {
+    "item": "fish-scallop",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-mandarin",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-mandarin-verbena-pie",
+  "names": {
+   "en": "Mandarin Verbena Pie"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-mandarin",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-matcha-green-milk-tea",
+  "names": {
+   "en": "Matcha Green Milk Tea"
+  },
+  "level": 12,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-tea-leaf",
+    "qty": 2
+   },
+   {
+    "item": "item-matcha-powder",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-matcha-milkshake",
+  "names": {
+   "en": "Matcha Milkshake"
+  },
+  "level": 11,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-matcha-powder",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-meat-burger",
+  "names": {
+   "en": "Meat Burger"
+  },
+  "level": 8,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "plant-lettuce",
+    "qty": 1
+   },
+   {
+    "item": "item-meat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-meat-sauce-pasta",
+  "names": {
+   "en": "Meat Sauce Pasta"
+  },
+  "level": 4,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-meat",
+    "qty": 1
+   },
+   {
+    "item": "plant-tomato",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-cheese",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-mellow-black-tea",
+  "names": {
+   "en": "Mellow Black Tea"
+  },
+  "level": 11,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-mellow-milk-tea",
+  "names": {
+   "en": "Mellow Milk Tea"
+  },
+  "level": 11,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-milkshake",
+  "names": {
+   "en": "Milkshake"
+  },
+  "level": 11,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-mixed-jam",
+  "names": {
+   "en": "Mixed Jam"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-mushroom-pie",
+  "names": {
+   "en": "Mushroom Pie"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-my-melody-crepe",
+  "names": {
+   "en": "My Melody Crepe"
+  },
+  "level": 1,
+  "collection": "SANRIO CHARACTERS",
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-ocean-feast",
+  "names": {
+   "en": "Ocean Feast"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-ocean-iced-drink",
+  "names": {
+   "en": "Ocean Iced Drink"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": [
+   {
+    "item": "item-spirulina-powder",
+    "qty": 2
+   },
+   {
+    "item": "plant-starfruit",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-onsen-egg",
+  "names": {
+   "en": "Onsen Egg"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-pasteurized-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-orange-egg",
+  "names": {
+   "en": "Orange Egg"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-apple",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-orange-roll-cake",
+  "names": {
+   "en": "Orange Roll Cake"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-orange-sugar",
+    "qty": 2
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-original-frosted-pancake",
+  "names": {
+   "en": "Original Frosted Pancake"
+  },
+  "level": 1,
+  "collection": "Winter Frost Season",
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-frosted",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-original-roll-cake",
+  "names": {
+   "en": "Original Roll Cake"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-oyster-mushroom-pie",
+  "names": {
+   "en": "Oyster Mushroom Pie"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-oyster-mushroom",
+    "qty": 2
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-penny-bun-pie",
+  "names": {
+   "en": "Penny Bun Pie"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-penny-bun",
+    "qty": 2
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-picnic-set",
+  "names": {
+   "en": "Picnic Set"
+  },
+  "level": 7,
+  "collection": "Base Game",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-pillow-shaped-egg-yolk-pork-zongzi",
+  "names": {
+   "en": "Pillow-Shaped Egg Yolk & Pork Zongzi"
+  },
+  "level": 1,
+  "collection": "Midsummer Rhyme",
+  "ingredients": [
+   {
+    "item": "plant-paddy",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-bamboo-leaf",
+    "qty": 1
+   },
+   {
+    "item": "item-meat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-pillow-shaped-plain-rice-zongzi",
+  "names": {
+   "en": "Pillow-Shaped Plain Rice Zongzi"
+  },
+  "level": 1,
+  "collection": "Midsummer Rhyme",
+  "ingredients": [
+   {
+    "item": "item-bamboo-leaf",
+    "qty": 1
+   },
+   {
+    "item": "plant-paddy",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-pillow-shaped-red-bean-zongzi",
+  "names": {
+   "en": "Pillow-Shaped Red Bean Zongzi"
+  },
+  "level": 1,
+  "collection": "Midsummer Rhyme",
+  "ingredients": [
+   {
+    "item": "item-bamboo-leaf",
+    "qty": 1
+   },
+   {
+    "item": "item-red-bean",
+    "qty": 2
+   },
+   {
+    "item": "plant-paddy",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-pineapple-jam",
+  "names": {
+   "en": "Pineapple Jam"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-pineapple",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-pineapple-milkshake",
+  "names": {
+   "en": "Pineapple Milkshake"
+  },
+  "level": 11,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-pineapple",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-pineapple-verbena-pie",
+  "names": {
+   "en": "Pineapple Verbena Pie"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "plant-pineapple",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-purple-egg",
+  "names": {
+   "en": "Purple Egg"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-grape",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-rainbow-heart",
+  "names": {
+   "en": "Rainbow Heart"
+  },
+  "level": 1,
+  "collection": "Rainbow Verse",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-rainbow-spark",
+  "names": {
+   "en": "Rainbow Spark"
+  },
+  "level": 1,
+  "collection": "Rainbow Verse",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-raspberry-frosted-pancake",
+  "names": {
+   "en": "Raspberry Frosted Pancake"
+  },
+  "level": 1,
+  "collection": "Winter Frost Season",
+  "ingredients": [
+   {
+    "item": "item-frosted",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-raspberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-raspberry-jam",
+  "names": {
+   "en": "Raspberry Jam"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-raspberry",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-raspberry-milkshake",
+  "names": {
+   "en": "Raspberry Milkshake"
+  },
+  "level": 11,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-raspberry",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-raspberry-pearl-cake",
+  "names": {
+   "en": "Raspberry Pearl Cake"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "fish-scallop",
+    "qty": 1
+   },
+   {
+    "item": "item-raspberry",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-raspberry-verbena-pie",
+  "names": {
+   "en": "Raspberry Verbena Pie"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "item-raspberry",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-red-roll-cake",
+  "names": {
+   "en": "Red Roll Cake"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-red-sugar",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-retriever-canel",
+  "names": {
+   "en": "Retriever Canelé"
+  },
+  "level": 1,
+  "collection": "Maltese",
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-coffee-beans",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-retriever-con-panna",
+  "names": {
+   "en": "Retriever Con Panna"
+  },
+  "level": 1,
+  "collection": "Maltese",
+  "ingredients": [
+   {
+    "item": "item-coffee-beans",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-romaine-lettuce-taco",
+  "names": {
+   "en": "Romaine Lettuce Taco"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "item-salsa-sauce",
+    "qty": 1
+   },
+   {
+    "item": "plant-romaine-lettuce",
+    "qty": 2
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-rose-tea",
+  "names": {
+   "en": "Rose Tea"
+  },
+  "level": 12,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-tea-leaf",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-rustic-ratatouille",
+  "names": {
+   "en": "Rustic Ratatouille"
+  },
+  "level": 3,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-potatoes",
+    "qty": 1
+   },
+   {
+    "item": "plant-lettuce",
+    "qty": 1
+   },
+   {
+    "item": "plant-tomato",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-salsa-wavy-potato-chips",
+  "names": {
+   "en": "Salsa Wavy Potato Chips"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "plant-potatoes",
+    "qty": 2
+   },
+   {
+    "item": "item-salsa-sauce",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-savory-double-combo-bucket",
+  "names": {
+   "en": "Savory Double Combo Bucket"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-savory-popcorn-bucket",
+  "names": {
+   "en": "Savory Popcorn Bucket"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "plant-corn",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-sea-grape-shiitake-chawanmushi",
+  "names": {
+   "en": "Sea Grape & Shiitake Chawanmushi"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-pasteurized-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-shiitake",
+    "qty": 1
+   },
+   {
+    "item": "item-sea-grape",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-seafood-pizza",
+  "names": {
+   "en": "Seafood Pizza"
+  },
+  "level": 4,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-cheese",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-seafood-risotto",
+  "names": {
+   "en": "Seafood Risotto"
+  },
+  "level": 3,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-tomato",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-seashell-pearl-cake",
+  "names": {
+   "en": "Seashell Pearl Cake"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": [
+   {
+    "item": "fish-scallop",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-shiitake-pie",
+  "names": {
+   "en": "Shiitake Pie"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-shiitake",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-smoked-fish-bagel",
+  "names": {
+   "en": "Smoked Fish Bagel"
+  },
+  "level": 2,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-cheese",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-springdag-raspberry-black-tea",
+  "names": {
+   "en": "Springdag Raspberry Black Tea"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 1
+   },
+   {
+    "item": "item-springday-brown-sugar",
+    "qty": 2
+   },
+   {
+    "item": "item-raspberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-springday-apple-black-tea",
+  "names": {
+   "en": "Springday Apple Black Tea"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 1
+   },
+   {
+    "item": "item-springday-brown-sugar",
+    "qty": 2
+   },
+   {
+    "item": "item-apple",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-springday-blueberry-black-tea",
+  "names": {
+   "en": "Springday Blueberry Black Tea"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 1
+   },
+   {
+    "item": "item-springday-brown-sugar",
+    "qty": 2
+   },
+   {
+    "item": "item-blueberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-springday-fruit-black-tea",
+  "names": {
+   "en": "Springday Fruit Black Tea"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 1
+   },
+   {
+    "item": "item-springday-brown-sugar",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-springday-grape-black-tea",
+  "names": {
+   "en": "Springday Grape Black Tea"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 1
+   },
+   {
+    "item": "plant-grape",
+    "qty": 1
+   },
+   {
+    "item": "item-springday-brown-sugar",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-springday-mandarin-black-tea",
+  "names": {
+   "en": "Springday Mandarin Black Tea"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "item-springday-brown-sugar",
+    "qty": 2
+   },
+   {
+    "item": "item-tea-leaves",
+    "qty": 1
+   },
+   {
+    "item": "item-mandarin",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-springday-pineapple-black-tea",
+  "names": {
+   "en": "Springday Pineapple Black Tea"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 1
+   },
+   {
+    "item": "plant-pineapple",
+    "qty": 1
+   },
+   {
+    "item": "item-springday-brown-sugar",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-springday-strawberry-black-tea",
+  "names": {
+   "en": "Springday Strawberry Black Tea"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 1
+   },
+   {
+    "item": "item-springday-brown-sugar",
+    "qty": 2
+   },
+   {
+    "item": "plant-strawberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-starfruit-jam",
+  "names": {
+   "en": "Starfruit Jam"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": [
+   {
+    "item": "plant-starfruit",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-starfruit-pearl-cake",
+  "names": {
+   "en": "Starfruit Pearl Cake"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": [
+   {
+    "item": "fish-scallop",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "plant-starfruit",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-steak-w-mashed-white-radish",
+  "names": {
+   "en": "Steak w/ Mashed White Radish"
+  },
+  "level": 1,
+  "collection": "Winter Frost Season",
+  "ingredients": [
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "plant-white-radish",
+    "qty": 1
+   },
+   {
+    "item": "item-meat",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-steamed-golden-king-crab",
+  "names": {
+   "en": "Steamed Golden King Crab"
+  },
+  "level": 10,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "fish-golden-king-crab",
+    "qty": 3
+   }
+  ]
+ },
+ {
+  "id": "recipe-steamed-king-crab",
+  "names": {
+   "en": "Steamed King Crab"
+  },
+  "level": 10,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "fish-king-crab",
+    "qty": 3
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-strawberry-jam",
+  "names": {
+   "en": "Strawberry Jam"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-strawberry",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-strawberry-milkshake",
+  "names": {
+   "en": "Strawberry Milkshake"
+  },
+  "level": 11,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "plant-strawberry",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-strawberry-verbena-pie",
+  "names": {
+   "en": "Strawberry Verbena Pie"
+  },
+  "level": 1,
+  "collection": "Modular Streets",
+  "ingredients": [
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "plant-strawberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-supreme-movie-meal",
+  "names": {
+   "en": "Supreme Movie Meal"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-sweet-duo-bucket",
+  "names": {
+   "en": "Sweet Duo Bucket"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-tiramisu",
+  "names": {
+   "en": "Tiramisu"
+  },
+  "level": 6,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-coffee-beans",
+    "qty": 1
+   },
+   {
+    "item": "item-cheese",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-tomato-sauce",
+  "names": {
+   "en": "Tomato Sauce"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "plant-tomato",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-tomato-seafood-soup",
+  "names": {
+   "en": "Tomato Seafood Soup"
+  },
+  "level": 1,
+  "collection": "Call of Whales",
+  "ingredients": [
+   {
+    "item": "item-glasswort",
+    "qty": 1
+   },
+   {
+    "item": "fish-common-prawn",
+    "qty": 1
+   },
+   {
+    "item": "plant-tomato",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-triangle-egg-yolk-pork-zongzi",
+  "names": {
+   "en": "Triangle Egg Yolk & Pork Zongzi"
+  },
+  "level": 1,
+  "collection": "Midsummer Rhyme",
+  "ingredients": [
+   {
+    "item": "item-bamboo-leaf",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-paddy",
+    "qty": 1
+   },
+   {
+    "item": "item-meat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-triangle-plain-rice-zongzi",
+  "names": {
+   "en": "Triangle Plain Rice Zongzi"
+  },
+  "level": 1,
+  "collection": "Midsummer Rhyme",
+  "ingredients": [
+   {
+    "item": "item-bamboo-leaf",
+    "qty": 1
+   },
+   {
+    "item": "plant-paddy",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-triangle-red-bean-zongzi",
+  "names": {
+   "en": "Triangle Red Bean Zongzi"
+  },
+  "level": 1,
+  "collection": "Midsummer Rhyme",
+  "ingredients": [
+   {
+    "item": "item-bamboo-leaf",
+    "qty": 1
+   },
+   {
+    "item": "item-red-bean",
+    "qty": 2
+   },
+   {
+    "item": "plant-paddy",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-violet-roll-cake",
+  "names": {
+   "en": "Violet Roll Cake"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-violet-sugar",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-wakame-meatball-soup",
+  "names": {
+   "en": "Wakame Meatball Soup"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-meat",
+    "qty": 2
+   },
+   {
+    "item": "item-wakame",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-wild-bracken-celtuce-taco",
+  "names": {
+   "en": "Wild Bracken Celtuce Taco"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "item-fiddlehead",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-wild-burdock-celtuce-taco",
+  "names": {
+   "en": "Wild Burdock Celtuce Taco"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "item-burdock",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-wild-garlic-mustard-celtuce-taco",
+  "names": {
+   "en": "Wild Garlic Mustard Celtuce Taco"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "item-tall-mustard",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-wild-mustard-greens-celtuce-taco",
+  "names": {
+   "en": "Wild Mustard Greens Celtuce Taco"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": [
+   {
+    "item": "item-mustard-greens",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-wild-vegetable-celtuce-taco",
+  "names": {
+   "en": "Wild Vegetable Celtuce Taco"
+  },
+  "level": 1,
+  "collection": "Dreamlight Cinematics",
+  "ingredients": []
+ },
+ {
+  "id": "recipe-yellow-roll-cake",
+  "names": {
+   "en": "Yellow Roll Cake"
+  },
+  "level": 1,
+  "collection": "Base Game",
+  "ingredients": [
+   {
+    "item": "item-yellow-sugar",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ }
+]

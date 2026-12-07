@@ -48,13 +48,13 @@ HBUI.views.collection = async function collection(el, ctx) {
     if (!shown.length) list.append(h('div', { class: 'muted' }, t('common.empty')));
     const need = HB.shoppingList(data.recipes, sel);
     if (need.length) {
-      const nameOf = (id) => { const all = [...data.plants, ...Object.values(data.collections).flat()]; const f = all.find((x) => x.id === id); return f ? ctx.name(f.names) : id; };
+      const nameOf = (id) => { const all = [...data.plants, ...(data.items || []), ...Object.values(data.collections).flat()]; const f = all.find((x) => x.id === id); return f ? ctx.name(f.names) : id; };
       list.append(h('div', { class: 'hint mint', style: 'margin-top:10px' }, h('b', null, t('recipes.needed')),
         h('div', null, need.map((n) => h('div', null, `${nameOf(n.itemId)} × ${n.qty}`))),
         h('button', { class: 'btn small', style: 'margin-top:6px', onclick: () => { sel = []; ctx.set('recipeSel', sel); draw(); } }, t('recipes.clear'))));
     }
   }
 
-  el.append(h('div', { class: 'card' }, chipsBox, h('div', { class: 'row', style: 'margin-top:8px' }, search), h('div', { style: 'margin-top:8px' }, head), list));
+  el.append(h('div', { class: 'card' }, data.manifest.communityData && h('div', { class: 'hint', style: 'margin-bottom:8px' }, t('collection.communityNote')), chipsBox, h('div', { class: 'row', style: 'margin-top:8px' }, search), h('div', { style: 'margin-top:8px' }, head), list));
   draw();
 };

@@ -87,5 +87,14 @@
   "cat.recipes": "Recipes",
   "collection.emptyHint": "This list is still being collected. Add items in the data files and they will show up here.",
   "piano.guideMode": "Guide only (I will press the keys myself)",
-  "pixel.calibHint": "Tip: line the guide up with the in-game canvas, and set each colour once. Press the stop shortcut any time."
+  "pixel.calibHint": "Tip: line the guide up with the in-game canvas, and set each colour once. Press the stop shortcut any time.",
+  "pixel.drag": "Drag mode (faster: hold the mouse across a row)",
+  "pixel.calibAll": "Set all colours",
+  "pixel.guideColor": "Highlight colour",
+  "pixel.guideAll": "All colours",
+  "piano.library": "My songs",
+  "piano.save": "Save to my songs",
+  "piano.saved": "Saved!",
+  "piano.open": "Open",
+  "collection.communityNote": "Names, levels and places are compiled from community guides and may be incomplete or out of date. Please double-check in game."
 }
