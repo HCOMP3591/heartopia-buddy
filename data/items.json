@@ -1,260 +1,1060 @@
 [
  {
-  "id": "item-frosted",
+  "id": "item-meat",
   "names": {
-   "en": "Frosted"
-  }
- },
- {
-  "id": "item-apple",
-  "names": {
-   "en": "Apple"
-  }
- },
- {
-  "id": "item-milk",
-  "names": {
-   "en": "Milk"
+   "en": "Meat",
+   "ko": "고기"
+  },
+  "how": {
+   "en": "Buy: Massimo's Cooking Store · 200 gold",
+   "ko": "구매: 마시모 요리 상점 · 200골드"
   }
  },
  {
   "id": "item-egg",
   "names": {
-   "en": "Egg"
+   "en": "Egg",
+   "ko": "달걀"
+  },
+  "how": {
+   "en": "Buy: Massimo's Cooking Store · 100 gold",
+   "ko": "구매: 마시모 요리 상점 · 100골드"
   }
  },
  {
-  "id": "item-butter",
+  "id": "item-milk",
   "names": {
-   "en": "Butter"
-  }
- },
- {
-  "id": "item-meat",
-  "names": {
-   "en": "Meat"
-  }
- },
- {
-  "id": "item-cooking-oil",
-  "names": {
-   "en": "Cooking Oil"
-  }
- },
- {
-  "id": "item-black-truffle",
-  "names": {
-   "en": "Black Truffle"
-  }
- },
- {
-  "id": "item-blue-sugar",
-  "names": {
-   "en": "Blue Sugar"
-  }
- },
- {
-  "id": "item-blueberry",
-  "names": {
-   "en": "Blueberry"
-  }
- },
- {
-  "id": "item-brick-meat-patty",
-  "names": {
-   "en": "Brick Meat Patty"
-  }
- },
- {
-  "id": "item-condensed-milk",
-  "names": {
-   "en": "Condensed Milk"
-  }
- },
- {
-  "id": "item-brick-ice",
-  "names": {
-   "en": "Brick Ice"
-  }
- },
- {
-  "id": "item-mandarin",
-  "names": {
-   "en": "Mandarin"
-  }
- },
- {
-  "id": "item-raspberry",
-  "names": {
-   "en": "Raspberry"
-  }
- },
- {
-  "id": "item-button-mushroom",
-  "names": {
-   "en": "Button Mushroom"
-  }
- },
- {
-  "id": "item-oyster-mushroom",
-  "names": {
-   "en": "Oyster Mushroom"
-  }
- },
- {
-  "id": "item-penny-bun",
-  "names": {
-   "en": "Penny Bun"
-  }
- },
- {
-  "id": "item-shiitake",
-  "names": {
-   "en": "Shiitake"
-  }
- },
- {
-  "id": "item-springday-brown-sugar",
-  "names": {
-   "en": "Springday Brown Sugar"
+   "en": "Milk",
+   "ko": "우유"
+  },
+  "how": {
+   "en": "Buy: Massimo's Cooking Store · 50 gold",
+   "ko": "구매: 마시모 요리 상점 · 50골드"
   }
  },
  {
   "id": "item-cheese",
   "names": {
-   "en": "Cheese"
+   "en": "Cheese",
+   "ko": "치즈"
+  },
+  "how": {
+   "en": "Buy: Massimo's Cooking Store · 100 gold",
+   "ko": "구매: 마시모 요리 상점 · 100골드"
+  }
+ },
+ {
+  "id": "item-butter",
+  "names": {
+   "en": "Butter",
+   "ko": "버터"
+  },
+  "how": {
+   "en": "Buy: Massimo's Cooking Store · 150 gold",
+   "ko": "구매: 마시모 요리 상점 · 150골드"
+  }
+ },
+ {
+  "id": "item-cooking-oil",
+  "names": {
+   "en": "Cooking Oil",
+   "ko": "식용유"
+  },
+  "how": {
+   "en": "Buy: Massimo's Cooking Store · 100 gold",
+   "ko": "구매: 마시모 요리 상점 · 100골드"
   }
  },
  {
   "id": "item-coffee-beans",
   "names": {
-   "en": "Coffee Beans"
+   "en": "Coffee Beans",
+   "ko": "커피 원두"
+  },
+  "how": {
+   "en": "Buy: Massimo's Cooking Store · 50 gold",
+   "ko": "구매: 마시모 요리 상점 · 50골드"
   }
  },
  {
   "id": "item-tea-leaves",
   "names": {
-   "en": "Tea Leaves"
-  }
- },
- {
-  "id": "item-glasswort",
-  "names": {
-   "en": "Glasswort"
-  }
- },
- {
-  "id": "item-weed",
-  "names": {
-   "en": "Weed"
+   "en": "Black Tea Leaves",
+   "ko": "홍차"
+  },
+  "how": {
+   "en": "Buy: Massimo's Cooking Store · 250 gold",
+   "ko": "구매: 마시모 요리 상점 · 250골드"
   }
  },
  {
   "id": "item-matcha-powder",
   "names": {
-   "en": "Matcha Powder"
+   "en": "Matcha Powder",
+   "ko": "말차가루"
+  },
+  "how": {
+   "en": "Buy: Massimo's Cooking Store · 250 gold",
+   "ko": "구매: 마시모 요리 상점 · 250골드"
   }
  },
  {
-  "id": "item-green-sugar",
+  "id": "item-rice-flour",
   "names": {
-   "en": "Green Sugar"
-  }
- },
- {
-  "id": "item-wakame",
-  "names": {
-   "en": "Wakame"
-  }
- },
- {
-  "id": "item-sea-grape",
-  "names": {
-   "en": "Sea Grape"
-  }
- },
- {
-  "id": "item-indigo-sugar",
-  "names": {
-   "en": "Indigo Sugar"
-  }
- },
- {
-  "id": "item-spirulina-powder",
-  "names": {
-   "en": "Spirulina Powder"
-  }
- },
- {
-  "id": "item-pasteurized-egg",
-  "names": {
-   "en": "Pasteurized Egg"
-  }
- },
- {
-  "id": "item-orange-sugar",
-  "names": {
-   "en": "Orange Sugar"
-  }
- },
- {
-  "id": "item-bamboo-leaf",
-  "names": {
-   "en": "Bamboo Leaf"
+   "en": "Rice Flour",
+   "ko": "쌀가루"
+  },
+  "how": {
+   "en": "Buy: Massimo's Cooking Store · 50 gold",
+   "ko": "구매: 마시모 요리 상점 · 50골드"
   }
  },
  {
   "id": "item-red-bean",
   "names": {
-   "en": "Red Bean"
+   "en": "Red Bean",
+   "ko": "팥"
+  },
+  "how": {
+   "en": "Buy: Massimo's Cooking Store · 50 gold",
+   "ko": "구매: 마시모 요리 상점 · 50골드"
+  }
+ },
+ {
+  "id": "item-pasteurized-egg",
+  "names": {
+   "en": "Pasteurized Egg",
+   "ko": "멸균란"
+  },
+  "how": {
+   "en": "Buy: Massimo's Cooking Store · 100 gold",
+   "ko": "구매: 마시모 요리 상점 · 100골드"
   }
  },
  {
   "id": "item-red-sugar",
   "names": {
-   "en": "Red Sugar"
+   "en": "Red Sugar",
+   "ko": "빨간 설탕"
+  },
+  "how": {
+   "en": "Buy: Doris (travelling merchant) · 200 gold",
+   "ko": "구매: 도리스(떠돌이 상인) · 200골드"
   }
  },
  {
-  "id": "item-salsa-sauce",
+  "id": "item-orange-sugar",
   "names": {
-   "en": "Salsa Sauce"
-  }
- },
- {
-  "id": "item-violet-sugar",
-  "names": {
-   "en": "Violet Sugar"
-  }
- },
- {
-  "id": "item-fiddlehead",
-  "names": {
-   "en": "Fiddlehead"
-  }
- },
- {
-  "id": "item-burdock",
-  "names": {
-   "en": "Burdock"
-  }
- },
- {
-  "id": "item-tall-mustard",
-  "names": {
-   "en": "Tall Mustard"
-  }
- },
- {
-  "id": "item-mustard-greens",
-  "names": {
-   "en": "Mustard Greens"
+   "en": "Orange Sugar",
+   "ko": "주황 설탕"
+  },
+  "how": {
+   "en": "Buy: Doris (travelling merchant) · 200 gold",
+   "ko": "구매: 도리스(떠돌이 상인) · 200골드"
   }
  },
  {
   "id": "item-yellow-sugar",
   "names": {
-   "en": "Yellow Sugar"
+   "en": "Yellow Sugar",
+   "ko": "노란 설탕"
+  },
+  "how": {
+   "en": "Buy: Doris (travelling merchant) · 200 gold",
+   "ko": "구매: 도리스(떠돌이 상인) · 200골드"
   }
+ },
+ {
+  "id": "item-green-sugar",
+  "names": {
+   "en": "Green Sugar",
+   "ko": "초록 설탕"
+  },
+  "how": {
+   "en": "Buy: Doris (travelling merchant) · 200 gold",
+   "ko": "구매: 도리스(떠돌이 상인) · 200골드"
+  }
+ },
+ {
+  "id": "item-blue-sugar",
+  "names": {
+   "en": "Blue Sugar",
+   "ko": "파란 설탕"
+  },
+  "how": {
+   "en": "Buy: Doris (travelling merchant) · 150 gold",
+   "ko": "구매: 도리스(떠돌이 상인) · 150골드"
+  }
+ },
+ {
+  "id": "item-indigo-sugar",
+  "names": {
+   "en": "Indigo Sugar",
+   "ko": "남색 설탕"
+  },
+  "how": {
+   "en": "Buy: Doris (travelling merchant) · 150 gold",
+   "ko": "구매: 도리스(떠돌이 상인) · 150골드"
+  }
+ },
+ {
+  "id": "item-violet-sugar",
+  "names": {
+   "en": "Violet Sugar",
+   "ko": "보라 설탕"
+  },
+  "how": {
+   "en": "Buy: Doris (travelling merchant) · 150 gold",
+   "ko": "구매: 도리스(떠돌이 상인) · 150골드"
+  }
+ },
+ {
+  "id": "item-apple",
+  "names": {
+   "en": "Apple",
+   "ko": "사과"
+  },
+  "how": {
+   "en": "Forage: apple trees around Home",
+   "ko": "채집: 홈 주변 사과나무"
+  }
+ },
+ {
+  "id": "item-mandarin",
+  "names": {
+   "en": "Mandarin",
+   "ko": "오렌지(귤)"
+  },
+  "how": {
+   "en": "Forage: mandarin trees around Home",
+   "ko": "채집: 홈 주변 귤나무"
+  }
+ },
+ {
+  "id": "item-raspberry",
+  "names": {
+   "en": "Raspberry",
+   "ko": "라즈베리"
+  },
+  "how": {
+   "en": "Forage: raspberry bushes around Home",
+   "ko": "채집: 홈 주변 라즈베리 덤불"
+  }
+ },
+ {
+  "id": "item-blueberry",
+  "names": {
+   "en": "Blueberry",
+   "ko": "블루베리"
+  },
+  "how": {
+   "en": "Forage: blueberry bushes around Home",
+   "ko": "채집: 홈 주변 블루베리 덤불"
+  }
+ },
+ {
+  "id": "item-button-mushroom",
+  "names": {
+   "en": "Button Mushroom",
+   "ko": "양송이버섯"
+  },
+  "how": {
+   "en": "Forage: Flower Field",
+   "ko": "채집: 꽃밭"
+  }
+ },
+ {
+  "id": "item-oyster-mushroom",
+  "names": {
+   "en": "Oyster Mushroom",
+   "ko": "느타리버섯"
+  },
+  "how": {
+   "en": "Forage: Onsen Mountain",
+   "ko": "채집: 온천산"
+  }
+ },
+ {
+  "id": "item-penny-bun",
+  "names": {
+   "en": "Penny Bun",
+   "ko": "그물버섯"
+  },
+  "how": {
+   "en": "Forage: Forest",
+   "ko": "채집: 숲"
+  }
+ },
+ {
+  "id": "item-shiitake",
+  "names": {
+   "en": "Shiitake",
+   "ko": "표고버섯"
+  },
+  "how": {
+   "en": "Forage: Fishing Village",
+   "ko": "채집: 어촌"
+  }
+ },
+ {
+  "id": "item-black-truffle",
+  "names": {
+   "en": "Black Truffle",
+   "ko": "검은 트러플"
+  },
+  "how": {
+   "en": "Forage: Forest (rare)",
+   "ko": "채집: 숲 (희귀)"
+  }
+ },
+ {
+  "id": "item-weed",
+  "names": {
+   "en": "Weed",
+   "ko": "잔디"
+  },
+  "how": {
+   "en": "Forage: pull weeds anywhere",
+   "ko": "채집: 아무 곳의 잡초 뽑기"
+  }
+ },
+ {
+  "id": "item-white-daisy",
+  "names": {
+   "en": "White Daisy",
+   "ko": "흰색 데이지"
+  },
+  "how": {
+   "en": "Grow: Daisy (flower, Lv.3)",
+   "ko": "재배: 데이지 (꽃, Lv.3)"
+  }
+ },
+ {
+  "id": "item-red-rose",
+  "names": {
+   "en": "Red Rose",
+   "ko": "빨간 장미"
+  },
+  "how": {
+   "en": "Grow: Rose (flower, Lv.10)",
+   "ko": "재배: 장미 (꽃, Lv.10)"
+  }
+ },
+ {
+  "id": "item-springday-brown-sugar",
+  "names": {
+   "en": "Springday Brown Sugar",
+   "ko": "봄날 카라멜 슈가"
+  },
+  "how": {
+   "en": "Event \"Dreamlight Cinematics\" · event shop",
+   "ko": "이벤트 「꿈의 명암」 · 이벤트 상점"
+  }
+ },
+ {
+  "id": "item-salsa-sauce",
+  "names": {
+   "en": "Salsa Sauce",
+   "ko": "살사 소스"
+  },
+  "how": {
+   "en": "Event \"Dreamlight Cinematics\" · event shop",
+   "ko": "이벤트 「꿈의 명암」 · 이벤트 상점"
+  }
+ },
+ {
+  "id": "item-fiddlehead",
+  "names": {
+   "en": "Wild Bracken",
+   "ko": "야생 고사리"
+  },
+  "how": {
+   "en": "Event \"Dreamlight Cinematics\" · forage in Forest",
+   "ko": "이벤트 「꿈의 명암」 · 숲에서 채집"
+  }
+ },
+ {
+  "id": "item-tall-mustard",
+  "names": {
+   "en": "Wild Garlic",
+   "ko": "산마늘"
+  },
+  "how": {
+   "en": "Event \"Dreamlight Cinematics\" · forage on Onsen Mountain",
+   "ko": "이벤트 「꿈의 명암」 · 온천산에서 채집"
+  }
+ },
+ {
+  "id": "item-burdock",
+  "names": {
+   "en": "Wild Burdock",
+   "ko": "산우엉"
+  },
+  "how": {
+   "en": "Event \"Dreamlight Cinematics\" · forage in Flower Field",
+   "ko": "이벤트 「꿈의 명암」 · 꽃밭에서 채집"
+  }
+ },
+ {
+  "id": "item-mustard-greens",
+  "names": {
+   "en": "Wild Mustard Greens",
+   "ko": "산겨자"
+  },
+  "how": {
+   "en": "Event \"Dreamlight Cinematics\" · forage in Fishing Village",
+   "ko": "이벤트 「꿈의 명암」 · 어촌에서 채집"
+  }
+ },
+ {
+  "id": "item-condensed-milk",
+  "names": {
+   "en": "Condensed Milk",
+   "ko": "연유"
+  },
+  "how": {
+   "en": "Event \"Modular Streets\" · event shop",
+   "ko": "이벤트 「블록 시가지」 · 이벤트 상점"
+  }
+ },
+ {
+  "id": "item-brick-ice",
+  "names": {
+   "en": "Brick Ice",
+   "ko": "브릭 얼음"
+  },
+  "how": {
+   "en": "Event \"Modular Streets\" · event shop",
+   "ko": "이벤트 「블록 시가지」 · 이벤트 상점"
+  }
+ },
+ {
+  "id": "item-brick-meat-patty",
+  "names": {
+   "en": "Brick Meat Patty",
+   "ko": "브릭 패티"
+  },
+  "how": {
+   "en": "Event \"Modular Streets\" · event shop",
+   "ko": "이벤트 「블록 시가지」 · 이벤트 상점"
+  }
+ },
+ {
+  "id": "item-bamboo-leaf",
+  "names": {
+   "en": "Bamboo Leaf",
+   "ko": "댓잎"
+  },
+  "how": {
+   "en": "Event \"Midsummer Rhyme\" · event shop",
+   "ko": "이벤트 「한여름의 노래」 · 이벤트 상점"
+  }
+ },
+ {
+  "id": "item-wakame",
+  "names": {
+   "en": "Wakame",
+   "ko": "미역"
+  },
+  "how": {
+   "en": "Event \"Call of Whales\" · forage at Whalefall Canyon",
+   "ko": "이벤트 「고래 탐사 시즌」 · 고래낙하 협곡에서 채집"
+  }
+ },
+ {
+  "id": "item-glasswort",
+  "names": {
+   "en": "Glasswort",
+   "ko": "바다 아스파라거스"
+  },
+  "how": {
+   "en": "Event \"Call of Whales\" · forage in the Jellyfish Cave",
+   "ko": "이벤트 「고래 탐사 시즌」 · 해파리 동굴에서 채집"
+  }
+ },
+ {
+  "id": "item-sea-grape",
+  "names": {
+   "en": "Sea Grape",
+   "ko": "바다 포도"
+  },
+  "how": {
+   "en": "Event \"Call of Whales\" · forage on Coral Street",
+   "ko": "이벤트 「고래 탐사 시즌」 · 산호 거리에서 채집"
+  }
+ },
+ {
+  "id": "item-spirulina-powder",
+  "names": {
+   "en": "Spirulina Powder",
+   "ko": "스피룰리나 파우더"
+  },
+  "how": {
+   "en": "Event \"Call of Whales\" · event shop",
+   "ko": "이벤트 「고래 탐사 시즌」 · 이벤트 상점"
+  }
+ },
+ {
+  "id": "item-frosted",
+  "names": {
+   "en": "Powdered Sugar",
+   "ko": "슈가파우더"
+  },
+  "how": {
+   "en": "Event \"Winter Frost Season\" · event shop",
+   "ko": "이벤트 「빙설 시즌」 · 이벤트 상점"
+  }
+ },
+ {
+  "id": "item-fruitwood-charcoal",
+  "names": {
+   "en": "Fruitwood Charcoal",
+   "ko": "과일나무 숯"
+  },
+  "how": {
+   "en": "Event \"Call of the Wild\" · event shop",
+   "ko": "이벤트 「원시의 부름」 · 이벤트 상점"
+  }
+ },
+ {
+  "id": "item-date-syrup",
+  "names": {
+   "en": "Concentrated Date Syrup",
+   "ko": "농축 대추 시럽"
+  },
+  "how": {
+   "en": "Event \"Call of the Wild\" · event shop",
+   "ko": "이벤트 「원시의 부름」 · 이벤트 상점"
+  }
+ },
+ {
+  "id": "item-ace-chicken",
+  "names": {
+   "en": "Ace Chicken",
+   "ko": "에이스급 닭고기"
+  },
+  "how": {
+   "en": "Event \"Burger Temptation\" · event shop",
+   "ko": "이벤트 「버거운맛의 유혹」 · 이벤트 상점"
+  }
+ },
+ {
+  "id": "item-ace-beef",
+  "names": {
+   "en": "Ace Beef",
+   "ko": "에이스급 소고기"
+  },
+  "how": {
+   "en": "Event \"Burger Temptation\" · event shop",
+   "ko": "이벤트 「버거운맛의 유혹」 · 이벤트 상점"
+  }
+ },
+ {
+  "id": "item-osmanthus-jam",
+  "names": {
+   "en": "Osmanthus Jam",
+   "ko": "계화 잼"
+  },
+  "how": {
+   "en": "Event \"Bountiful Autumn\" · event shop",
+   "ko": "이벤트 「풍성한 가을」 · 이벤트 상점"
+  }
+ },
+ {
+  "id": "item-cinnamon-cocoa",
+  "names": {
+   "en": "Cinnamon Cocoa Powder",
+   "ko": "시나몬 코코아 가루"
+  },
+  "how": {
+   "en": "Event \"Night Fortune Fair\" · event shop",
+   "ko": "이벤트 「밤의 점술회」 · 이벤트 상점"
+  }
+ },
+ {
+  "id": "item-honey-mushroom",
+  "names": {
+   "en": "Honey Mushroom",
+   "ko": "뽕나무버섯"
+  },
+  "how": {
+   "en": "Event \"Night Fortune Fair\" · forage at Fishing Village Square",
+   "ko": "이벤트 「밤의 점술회」 · 어촌 광장에서 채집"
+  }
+ },
+ {
+  "id": "item-tom-yum-sauce",
+  "names": {
+   "en": "Tom Yum Sauce",
+   "ko": "똠얌꿍 소스"
+  },
+  "how": {
+   "en": "Event \"Night Fortune Fair\" · event shop",
+   "ko": "이벤트 「밤의 점술회」 · 이벤트 상점"
+  }
+ },
+ {
+  "id": "any-vegetable",
+  "names": {
+   "en": "Any vegetable",
+   "ko": "아무 채소"
+  },
+  "how": {
+   "en": "Any of: Potatoes, Tomato, Lettuce, Carrot, Corn, Eggplant, Romaine Lettuce, White Radish, Pumpkin",
+   "ko": "다음 중 하나: 감자, 토마토, 양상추, 당근, 옥수수, 가지, 로메인, 무, 호박"
+  },
+  "anyOf": [
+   "plant-potatoes",
+   "plant-tomato",
+   "plant-lettuce",
+   "plant-carrot",
+   "plant-corn",
+   "plant-eggplant",
+   "plant-romaine-lettuce",
+   "plant-white-radish",
+   "plant-pumpkin"
+  ]
+ },
+ {
+  "id": "any-fruit",
+  "names": {
+   "en": "Any fruit",
+   "ko": "아무 과일"
+  },
+  "how": {
+   "en": "Any of: Apple, Mandarin, Raspberry, Blueberry, Strawberry, Grape, Pineapple, Starfruit",
+   "ko": "다음 중 하나: 사과, 오렌지(귤), 라즈베리, 블루베리, 딸기, 포도, 파인애플, 스타프루트"
+  },
+  "anyOf": [
+   "item-apple",
+   "item-mandarin",
+   "item-raspberry",
+   "item-blueberry",
+   "plant-strawberry",
+   "plant-grape",
+   "plant-pineapple",
+   "plant-starfruit"
+  ]
+ },
+ {
+  "id": "any-mushroom",
+  "names": {
+   "en": "Any mushroom",
+   "ko": "아무 버섯"
+  },
+  "how": {
+   "en": "Any of: Button Mushroom, Oyster Mushroom, Penny Bun, Shiitake, Black Truffle",
+   "ko": "다음 중 하나: 양송이버섯, 느타리버섯, 그물버섯, 표고버섯, 검은 트러플"
+  },
+  "anyOf": [
+   "item-button-mushroom",
+   "item-oyster-mushroom",
+   "item-penny-bun",
+   "item-shiitake",
+   "item-black-truffle"
+  ]
+ },
+ {
+  "id": "any-sugar",
+  "names": {
+   "en": "Any sugar",
+   "ko": "아무 설탕"
+  },
+  "how": {
+   "en": "Any of: Red Sugar, Orange Sugar, Yellow Sugar, Green Sugar, Blue Sugar, Indigo Sugar, Violet Sugar",
+   "ko": "다음 중 하나: 빨간 설탕, 주황 설탕, 노란 설탕, 초록 설탕, 파란 설탕, 남색 설탕, 보라 설탕"
+  },
+  "anyOf": [
+   "item-red-sugar",
+   "item-orange-sugar",
+   "item-yellow-sugar",
+   "item-green-sugar",
+   "item-blue-sugar",
+   "item-indigo-sugar",
+   "item-violet-sugar"
+  ]
+ },
+ {
+  "id": "any-fish",
+  "names": {
+   "en": "Any fish",
+   "ko": "아무 생선"
+  },
+  "how": {
+   "en": "Any fish you caught",
+   "ko": "잡은 생선 아무거나"
+  },
+  "anyOf": []
+ },
+ {
+  "id": "any-seafood",
+  "names": {
+   "en": "Any seafood",
+   "ko": "아무 해산물"
+  },
+  "how": {
+   "en": "Any fish or seafood you caught",
+   "ko": "잡은 생선·해산물 아무거나"
+  },
+  "anyOf": []
+ },
+ {
+  "id": "any-food",
+  "names": {
+   "en": "Any dish",
+   "ko": "아무 음식"
+  },
+  "how": {
+   "en": "Any dish you cooked",
+   "ko": "만든 요리 아무거나"
+  },
+  "anyOf": []
+ },
+ {
+  "id": "any-drink",
+  "names": {
+   "en": "Any drink",
+   "ko": "아무 음료"
+  },
+  "how": {
+   "en": "Any drink you made",
+   "ko": "만든 음료 아무거나"
+  },
+  "anyOf": []
+ },
+ {
+  "id": "any-crayfish",
+  "names": {
+   "en": "Any crayfish",
+   "ko": "아무 가재"
+  },
+  "how": {
+   "en": "Any of: European Crayfish, Blue European Crayfish",
+   "ko": "다음 중 하나: 유럽민물가재, 북유럽파란가재"
+  },
+  "anyOf": [
+   "fish-european-crayfish",
+   "fish-blue-european-crayfish"
+  ]
+ },
+ {
+  "id": "any-king-crab",
+  "names": {
+   "en": "Any king crab",
+   "ko": "아무 킹크랩"
+  },
+  "how": {
+   "en": "Any of: King Crab, Golden King Crab",
+   "ko": "다음 중 하나: 킹크랩, 황금 킹크랩"
+  },
+  "anyOf": [
+   "fish-king-crab",
+   "fish-golden-king-crab"
+  ]
+ },
+ {
+  "id": "any-wild-vegetable",
+  "names": {
+   "en": "Any wild vegetable",
+   "ko": "아무 나물"
+  },
+  "how": {
+   "en": "Any of: Wild Bracken, Wild Garlic, Wild Burdock, Wild Mustard Greens",
+   "ko": "다음 중 하나: 야생 고사리, 산마늘, 산우엉, 산겨자"
+  },
+  "anyOf": [
+   "item-fiddlehead",
+   "item-tall-mustard",
+   "item-burdock",
+   "item-mustard-greens"
+  ]
+ },
+ {
+  "id": "any-coffee",
+  "names": {
+   "en": "Any coffee",
+   "ko": "아무 커피"
+  },
+  "how": {
+   "en": "Any of: Coffee, Coffee Latte",
+   "ko": "다음 중 하나: 커피, 카페라떼"
+  },
+  "anyOf": [
+   "recipe-coffee",
+   "recipe-coffee-latte"
+  ]
+ },
+ {
+  "id": "any-jam",
+  "names": {
+   "en": "Any jam",
+   "ko": "아무 잼"
+  },
+  "how": {
+   "en": "Any of: Apple Jam, Mandarin Jam, Raspberry Jam, Blueberry Jam, Strawberry Jam, Grape Jam, Pineapple Jam, Starfruit Jam, Mixed Jam",
+   "ko": "다음 중 하나: 사과 잼, 오렌지 잼, 라즈베리 잼, 블루베리 잼, 딸기 잼, 포도 잼, 파인애플 잼, 스타프루트 잼, 믹스 잼"
+  },
+  "anyOf": [
+   "recipe-apple-jam",
+   "recipe-mandarin-jam",
+   "recipe-raspberry-jam",
+   "recipe-blueberry-jam",
+   "recipe-strawberry-jam",
+   "recipe-grape-jam",
+   "recipe-pineapple-jam",
+   "recipe-starfruit-jam",
+   "recipe-mixed-jam"
+  ]
+ },
+ {
+  "id": "any-brick-burger",
+  "names": {
+   "en": "Any brick burger",
+   "ko": "아무 브릭 버거"
+  },
+  "how": {
+   "en": "Any of: Brick Oyster Mushroom Patty Burger, Brick Mushroom Patty Burger, Brick Shiitake Patty Burger, Brick Black Truffle Patty Burger, Brick Button Mushroom Patty Burger, Brick Penny Bun Patty Burger",
+   "ko": "다음 중 하나: 브릭 패티 느타리버섯 버거, 브릭 패티 머시룸 버거, 브릭 패티 표고버섯 버거, 브릭 패티 검은 트러플버섯 버거, 브릭 패티 양송이버섯 버거, 브릭 패티 그물버섯 버거"
+  },
+  "anyOf": [
+   "recipe-brick-oyster-mushroom-patty-burger",
+   "recipe-brick-mushroom-patty-burger",
+   "recipe-brick-shiitake-patty-burger",
+   "recipe-brick-black-truffle-patty-burger",
+   "recipe-brick-button-mushroom-patty-burger",
+   "recipe-brick-penny-bun-patty-burger"
+  ]
+ },
+ {
+  "id": "any-brick-shaved-ice",
+  "names": {
+   "en": "Any brick bowl shaved ice",
+   "ko": "아무 브릭 그릇 빙수"
+  },
+  "how": {
+   "en": "Any of: Brick Bowl Apple Shaved Ice, Brick Bowl Blueberry Shaved Ice, Brick Bowl Grape Shaved Ice, Brick Bowl Pineapple Shaved Ice, Brick Bowl Mandarin Shaved Ice, Brick Bowl Fruit Shaved Ice, Brick Bowl Raspberry Shaved Ice, Brick Bowl Strawberry Shaved Ice",
+   "ko": "다음 중 하나: 브릭 그릇 사과 빙수, 브릭 그릇 블루베리 빙수, 브릭 그릇 포도 빙수, 브릭 그릇 파인애플 빙수, 브릭 그릇 오렌지 빙수, 브릭 그릇 프루티 빙수, 브릭 그릇 라즈베리 빙수, 브릭 그릇 딸기 빙수"
+  },
+  "anyOf": [
+   "recipe-brick-bowl-apple-shaved-ice",
+   "recipe-brick-bowl-blueberry-shaved-ice",
+   "recipe-brick-bowl-grape-shaved-ice",
+   "recipe-brick-bowl-pineapple-shaved-ice",
+   "recipe-brick-bowl-mandarin-shaved-ice",
+   "recipe-brick-bowl-fruit-shaved-ice",
+   "recipe-brick-bowl-raspberry-shaved-ice",
+   "recipe-brick-bowl-strawberry-shaved-ice"
+  ]
+ },
+ {
+  "id": "any-verbena-pie",
+  "names": {
+   "en": "Any verbena pie",
+   "ko": "아무 버베나 스페셜 파이"
+  },
+  "how": {
+   "en": "Any of: Fruit Verbena Pie, Apple Verbena Pie, Blueberry Verbena Pie, Grape Verbena Pie, Pineapple Verbena Pie, Raspberry Verbena Pie, Strawberry Verbena Pie, Mandarin Verbena Pie",
+   "ko": "다음 중 하나: 프루티 버베나 스페셜 파이, 사과 버베나 스페셜 파이, 블루베리 버베나 스페셜 파이, 포도 버베나 스페셜 파이, 파인애플 버베나 스페셜 파이, 라즈베리 버베나 스페셜 파이, 딸기 버베나 스페셜 파이, 오렌지 버베나 스페셜 파이"
+  },
+  "anyOf": [
+   "recipe-fruit-verbena-pie",
+   "recipe-apple-verbena-pie",
+   "recipe-blueberry-verbena-pie",
+   "recipe-grape-verbena-pie",
+   "recipe-pineapple-verbena-pie",
+   "recipe-raspberry-verbena-pie",
+   "recipe-strawberry-verbena-pie",
+   "recipe-mandarin-verbena-pie"
+  ]
+ },
+ {
+  "id": "any-pearl-cake",
+  "names": {
+   "en": "Any pearl mini cake",
+   "ko": "아무 진주 미니케이크"
+  },
+  "how": {
+   "en": "Any of: Seashell Pearl Cake, Starfruit Pearl Cake, Apple Pearl Cake, Mandarin Pearl Cake, Blueberry Pearl Cake, Raspberry Pearl Cake",
+   "ko": "다음 중 하나: 조개 진주 미니케이크, 스타프루트 진주 미니케이크, 사과 진주 미니케이크, 오렌지 진주 미니케이크, 블루베리 진주 미니케이크, 라즈베리 진주 미니케이크"
+  },
+  "anyOf": [
+   "recipe-seashell-pearl-cake",
+   "recipe-starfruit-pearl-cake",
+   "recipe-apple-pearl-cake",
+   "recipe-mandarin-pearl-cake",
+   "recipe-blueberry-pearl-cake",
+   "recipe-raspberry-pearl-cake"
+  ]
+ },
+ {
+  "id": "any-squid-jam",
+  "names": {
+   "en": "Any grilled squid with jam",
+   "ko": "아무 잼 오징어구이"
+  },
+  "how": {
+   "en": "Any of: Grilled Squid w/ Fruit Jam, Grilled Squid w/ Apple Jam, Grilled Squid w/ Blueberry Jam, Grilled Squid w/ Starfruit Jam, Grilled Squid w/ Pineapple Jam, Grilled Squid w/ Strawberry Jam",
+   "ko": "다음 중 하나: 잼 오징어구이, 사과 잼 오징어구이, 블루베리 잼 오징어구이, 스타프루트 잼 오징어구이, 파인애플 잼 오징어구이, 딸기 잼 오징어구이"
+  },
+  "anyOf": [
+   "recipe-grilled-squid-w-fruit-jam",
+   "recipe-grilled-squid-w-apple-jam",
+   "recipe-grilled-squid-w-blueberry-jam",
+   "recipe-grilled-squid-w-starfruit-jam",
+   "recipe-grilled-squid-w-pineapple-jam",
+   "recipe-grilled-squid-w-strawberry-jam"
+  ]
+ },
+ {
+  "id": "any-cactus-juice",
+  "names": {
+   "en": "Any cactus juice",
+   "ko": "아무 선인장 주스"
+  },
+  "how": {
+   "en": "Any of: Cactus Apple Juice, Cactus Blueberry Juice, Cactus Fruit Juice, Cactus Grape Juice, Cactus Mandarin Juice, Cactus Pineapple Juice, Cactus Raspberry Juice, Cactus Strawberry Juice",
+   "ko": "다음 중 하나: 선인장 사과 주스, 선인장 블루베리 주스, 선인장 생과일주스, 선인장 포도 주스, 선인장 오렌지 주스, 선인장 파인애플 주스, 선인장 라즈베리 주스, 선인장 딸기 주스"
+  },
+  "anyOf": [
+   "recipe-cactus-apple-juice",
+   "recipe-cactus-blueberry-juice",
+   "recipe-cactus-fruit-juice",
+   "recipe-cactus-grape-juice",
+   "recipe-cactus-mandarin-juice",
+   "recipe-cactus-pineapple-juice",
+   "recipe-cactus-raspberry-juice",
+   "recipe-cactus-strawberry-juice"
+  ]
+ },
+ {
+  "id": "any-bbq",
+  "names": {
+   "en": "Any BBQ",
+   "ko": "아무 바비큐"
+  },
+  "how": {
+   "en": "Any of: Carrot BBQ, Corn BBQ, Eggplant BBQ, Potato BBQ, Tomato BBQ, Vegetable BBQ",
+   "ko": "다음 중 하나: 당근 바비큐, 옥수수 바비큐, 가지 바비큐, 감자 바비큐, 토마토 바비큐, 채소 바비큐"
+  },
+  "anyOf": [
+   "recipe-carrot-bbq",
+   "recipe-corn-bbq",
+   "recipe-eggplant-bbq",
+   "recipe-potato-bbq",
+   "recipe-tomato-bbq",
+   "recipe-vegetable-bbq"
+  ]
+ },
+ {
+  "id": "any-cactus-soup",
+  "names": {
+   "en": "Any cactus fish soup",
+   "ko": "아무 선인장 생선 수프"
+  },
+  "how": {
+   "en": "Any of: Cactus Black Garfish Soup, Cactus Pale Gold Garfish Soup, Cactus Fish Soup, Cactus Brown Garfish Soup, Cactus Silver Garfish Soup, Cactus Golden Garfish Soup",
+   "ko": "다음 중 하나: 선인장 검은 얼룩 가아피쉬 수프, 선인장 연금색 가아피쉬 수프, 선인장 생선 수프, 선인장 갈색 얼룩 가아피쉬 수프, 선인장 은색 가아피쉬 수프, 선인장 황금 가아피쉬 수프"
+  },
+  "anyOf": [
+   "recipe-cactus-black-garfish-soup",
+   "recipe-cactus-pale-gold-garfish-soup",
+   "recipe-cactus-fish-soup",
+   "recipe-cactus-brown-garfish-soup",
+   "recipe-cactus-silver-garfish-soup",
+   "recipe-cactus-golden-garfish-soup"
+  ]
+ },
+ {
+  "id": "any-physalis-cocoa",
+  "names": {
+   "en": "Any physalis hot cocoa",
+   "ko": "아무 꽈리 핫코코아"
+  },
+  "how": {
+   "en": "Any of: Physalis Hot Cocoa, Apple & Physalis Hot Cocoa, Mandarin & Physalis Hot Cocoa, Blueberry & Physalis Hot Cocoa, Raspberry & Physalis Hot Cocoa, Strawberry & Physalis Hot Cocoa, Grape & Physalis Hot Cocoa, Pineapple & Physalis Hot Cocoa",
+   "ko": "다음 중 하나: 꽈리향 핫코코아, 사과&꽈리 핫코코아, 오렌지&꽈리 핫코코아, 블루베리&꽈리 핫코코아, 라즈베리&꽈리 핫코코아, 딸기&꽈리 핫코코아, 포도&꽈리 핫코코아, 파인애플&꽈리 핫코코아"
+  },
+  "anyOf": [
+   "recipe-physalis-hot-cocoa",
+   "recipe-apple-physalis-hot-cocoa",
+   "recipe-mandarin-physalis-hot-cocoa",
+   "recipe-blueberry-physalis-hot-cocoa",
+   "recipe-raspberry-physalis-hot-cocoa",
+   "recipe-strawberry-physalis-hot-cocoa",
+   "recipe-grape-physalis-hot-cocoa",
+   "recipe-pineapple-physalis-hot-cocoa"
+  ]
+ },
+ {
+  "id": "any-pumpkin-soup",
+  "names": {
+   "en": "Any pumpkin cream soup",
+   "ko": "아무 호박 크림 수프"
+  },
+  "how": {
+   "en": "Any of: Pumpkin Cream Mushroom Soup, Pumpkin Cream Potato Soup, Pumpkin Cream Corn Soup, Pumpkin Cream Tomato Soup, Pumpkin Cream Carrot Soup, Pumpkin Cream Eggplant Soup",
+   "ko": "다음 중 하나: 호박 크림 버섯 수프, 호박 크림 감자 수프, 호박 크림 콘수프, 호박 크림 토마토 수프, 호박 크림 당근 수프, 호박 크림 가지 수프"
+  },
+  "anyOf": [
+   "recipe-pumpkin-cream-mushroom-soup",
+   "recipe-pumpkin-cream-potato-soup",
+   "recipe-pumpkin-cream-corn-soup",
+   "recipe-pumpkin-cream-tomato-soup",
+   "recipe-pumpkin-cream-carrot-soup",
+   "recipe-pumpkin-cream-eggplant-soup"
+  ]
+ },
+ {
+  "id": "any-tom-yum",
+  "names": {
+   "en": "Any tom yum noodles",
+   "ko": "아무 똠얌꿍 면"
+  },
+  "how": {
+   "en": "Any of: Tom Yum Cuttlefish Noodles, Tom Yum Iron Cuttlefish Noodles, Tom Yum Tiger Cuttlefish Noodles, Tom Yum Common Cuttlefish Noodles",
+   "ko": "다음 중 하나: 똠얌꿍 갑오징어면, 똠얌꿍 쇠갑오징어면, 똠얌꿍 호랑무늬갑오징어면, 똠얌꿍 참갑오징어면"
+  },
+  "anyOf": [
+   "recipe-tom-yum-cuttlefish-noodles",
+   "recipe-tom-yum-iron-cuttlefish-noodles",
+   "recipe-tom-yum-tiger-cuttlefish-noodles",
+   "recipe-tom-yum-common-cuttlefish-noodles"
+  ]
+ },
+ {
+  "id": "any-cuttlefish",
+  "names": {
+   "en": "Any squid or cuttlefish",
+   "ko": "아무 오징어·갑오징어"
+  },
+  "how": {
+   "en": "Any of: Common Cuttlefish, Tiger Cuttlefish, Iron Cuttlefish, Japanese Flying Squid, Firefly Squid",
+   "ko": "다음 중 하나: 참갑오징어, 호랑무늬갑오징어, 쇠갑오징어, 살오징어, 매오징어"
+  },
+  "anyOf": [
+   "fish-common-cuttlefish",
+   "fish-tiger-cuttlefish",
+   "fish-iron-cuttlefish",
+   "fish-japanese-flying-squid",
+   "fish-firefly-squid"
+  ]
+ },
+ {
+  "id": "any-garfish",
+  "names": {
+   "en": "Any garfish",
+   "ko": "아무 가아피쉬"
+  },
+  "how": {
+   "en": "Any of: Black Garfish, Brown Garfish, Silver Garfish, Pale Gold Garfish, Golden Garfish",
+   "ko": "다음 중 하나: 검은 얼룩 가아피쉬, 갈색 얼룩 가아피쉬, 은색 가아피쉬, 연금색 가아피쉬, 황금 가아피쉬"
+  },
+  "anyOf": [
+   "fish-black-garfish",
+   "fish-brown-garfish",
+   "fish-silver-garfish",
+   "fish-pale-gold-garfish",
+   "fish-golden-garfish"
+  ]
  }
 ]

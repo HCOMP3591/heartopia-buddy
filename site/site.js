@@ -23,10 +23,75 @@
     });
     document.querySelectorAll('.langs button').forEach(function (b) { b.classList.toggle('on', b.dataset.lang === lang); });
     document.getElementById('shot-hero').src = 'img/' + lang + '-tasks.png';
-    document.getElementById('shot-tasks').src = 'img/' + lang + '-tasks.png';
-    document.getElementById('shot-piano').src = 'img/' + lang + '-piano.png';
-    document.getElementById('shot-pixel').src = 'img/' + lang + '-pixel.png';
+    curLang = lang;
+    renderTour();
     renderVersion(lang);
+  }
+
+  // ---- feature tour (tour.js) ----
+  var curLang = 'en', curTab = 'piano';
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function renderTour() {
+    var T = (window.HB_TOUR || {})[curLang] || (window.HB_TOUR || {}).en;
+    if (!T) return;
+    document.getElementById('tour-title').textContent = T.title;
+    document.getElementById('tour-sub').textContent = T.sub;
+    var tabs = document.getElementById('tour-tabs');
+    tabs.textContent = '';
+    T.tabs.forEach(function (t) {
+      var b = el('button', 'tt t-' + t.id + (t.id === curTab ? ' on' : ''));
+      b.setAttribute('role', 'tab');
+      b.setAttribute('aria-selected', t.id === curTab ? 'true' : 'false');
+      b.appendChild(el('span', 'tti', t.icon));
+      b.appendChild(el('span', null, t.name));
+      b.addEventListener('click', function () { curTab = t.id; renderTour(); });
+      tabs.appendChild(b);
+    });
+    var tab = T.tabs.filter(function (t) { return t.id === curTab; })[0] || T.tabs[0];
+    var panel = document.getElementById('tour-panel');
+    panel.textContent = '';
+    panel.className = 'tour-panel p-' + tab.id;
+    var side = el('div', 'tour-side');
+    if (tab.img) {
+      var f = el('div', 'frame');
+      var img = el('img');
+      img.src = 'img/' + curLang + '-' + tab.img + '.png';
+      img.alt = tab.name;
+      img.loading = 'lazy';
+      f.appendChild(img);
+      side.appendChild(f);
+    } else {
+      var mock = el('div', 'mock');
+      mock.appendChild(el('img', 'mock-pill')).src = 'icon.png';
+      mock.appendChild(el('div', 'mock-win'));
+      side.appendChild(mock);
+    }
+    var list = el('ul', 'flist');
+    tab.items.forEach(function (it, i) {
+      var li = el('li');
+      li.style.animationDelay = (i * 45) + 'ms';
+      li.appendChild(el('span', 'fe', it[0]));
+      var d = el('div');
+      d.appendChild(el('b', null, it[1]));
+      d.appendChild(el('p', null, it[2]));
+      li.appendChild(d);
+      list.appendChild(li);
+    });
+    panel.appendChild(side);
+    panel.appendChild(list);
+    var keys = document.getElementById('tour-keys');
+    keys.textContent = '';
+    T.keys.forEach(function (k) {
+      var s = el('span', 'k');
+      s.appendChild(el('kbd', null, k[0]));
+      s.appendChild(document.createTextNode(' ' + k[1]));
+      keys.appendChild(s);
+    });
   }
 
   function renderVersion(lang) {

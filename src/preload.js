@@ -17,6 +17,7 @@ contextBridge.exposeInMainWorld('hb', {
   pickPoint: (hint) => invoke('screen:pickPoint', hint),
   showGuide: (payload) => invoke('guide:show', payload),
   hideGuide: () => invoke('guide:hide'),
+  transcribe: (samples) => invoke('audio:transcribe', samples),
   onEvent: (cb) => {
     const h = (_e, name, payload) => cb(name, payload);
     ipcRenderer.on('hb:event', h);

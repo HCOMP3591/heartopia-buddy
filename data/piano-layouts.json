@@ -1,12 +1,57 @@
 [
   {
-    "id": "three-row-21",
-    "name": "3 rows x 7 white keys (best guess)",
-    "verified": false,
+    "id": "heartopia-37",
+    "name": "37 keys (3 rows, with sharps)",
+    "names": { "en": "37 keys (3 rows, with sharps)", "ko": "37키 (3줄, 반음 포함)", "zh": "37键（三行，含半音）", "ja": "37鍵（3段・半音あり）" },
+    "verified": true,
+    "source": "Same mapping in three independent community tools (AutoMidiPlayer, Heartopia-Piano-Midi keymap, Heartopia-Midi-Player).",
+    "rows": [
+      ["q", "2", "w", "3", "e", "r", "5", "t", "6", "y", "7", "u", "i"],
+      ["z", "s", "x", "d", "c", "v", "g", "b", "h", "n", "j", "m"],
+      [",", "l", ".", ";", "/", "o", "0", "p", "-", "[", "=", "]"]
+    ],
     "keys": [
-      {"midi":60,"key":"z"},{"midi":62,"key":"x"},{"midi":64,"key":"c"},{"midi":65,"key":"v"},{"midi":67,"key":"b"},{"midi":69,"key":"n"},{"midi":71,"key":"m"},
-      {"midi":72,"key":"a"},{"midi":74,"key":"s"},{"midi":76,"key":"d"},{"midi":77,"key":"f"},{"midi":79,"key":"g"},{"midi":81,"key":"h"},{"midi":83,"key":"j"},
-      {"midi":84,"key":"q"},{"midi":86,"key":"w"},{"midi":88,"key":"e"},{"midi":89,"key":"r"},{"midi":91,"key":"t"},{"midi":93,"key":"y"},{"midi":95,"key":"u"}
+      {"midi":48,"key":","},{"midi":49,"key":"l"},{"midi":50,"key":"."},{"midi":51,"key":";"},{"midi":52,"key":"/"},{"midi":53,"key":"o"},
+      {"midi":54,"key":"0"},{"midi":55,"key":"p"},{"midi":56,"key":"-"},{"midi":57,"key":"["},{"midi":58,"key":"="},{"midi":59,"key":"]"},
+      {"midi":60,"key":"z"},{"midi":61,"key":"s"},{"midi":62,"key":"x"},{"midi":63,"key":"d"},{"midi":64,"key":"c"},{"midi":65,"key":"v"},
+      {"midi":66,"key":"g"},{"midi":67,"key":"b"},{"midi":68,"key":"h"},{"midi":69,"key":"n"},{"midi":70,"key":"j"},{"midi":71,"key":"m"},
+      {"midi":72,"key":"q"},{"midi":73,"key":"2"},{"midi":74,"key":"w"},{"midi":75,"key":"3"},{"midi":76,"key":"e"},{"midi":77,"key":"r"},
+      {"midi":78,"key":"5"},{"midi":79,"key":"t"},{"midi":80,"key":"6"},{"midi":81,"key":"y"},{"midi":82,"key":"7"},{"midi":83,"key":"u"},
+      {"midi":84,"key":"i"}
+    ]
+  },
+  {
+    "id": "heartopia-22",
+    "name": "22 keys (3 rows, white keys only)",
+    "names": { "en": "22 keys (3 rows, white keys only)", "ko": "22키 (3줄, 흰 건반만)", "zh": "22键（三行，仅白键）", "ja": "22鍵（3段・白鍵のみ）" },
+    "verified": true,
+    "source": "Same mapping in AutoMidiPlayer and Heartopia-Midi-Player.",
+    "rows": [
+      ["q", "w", "e", "r", "t", "y", "u", "i"],
+      ["a", "s", "d", "f", "g", "h", "j"],
+      ["z", "x", "c", "v", "b", "n", "m"]
+    ],
+    "keys": [
+      {"midi":48,"key":"z"},{"midi":50,"key":"x"},{"midi":52,"key":"c"},{"midi":53,"key":"v"},{"midi":55,"key":"b"},{"midi":57,"key":"n"},{"midi":59,"key":"m"},
+      {"midi":60,"key":"a"},{"midi":62,"key":"s"},{"midi":64,"key":"d"},{"midi":65,"key":"f"},{"midi":67,"key":"g"},{"midi":69,"key":"h"},{"midi":71,"key":"j"},
+      {"midi":72,"key":"q"},{"midi":74,"key":"w"},{"midi":76,"key":"e"},{"midi":77,"key":"r"},{"midi":79,"key":"t"},{"midi":81,"key":"y"},{"midi":83,"key":"u"},
+      {"midi":84,"key":"i"}
+    ]
+  },
+  {
+    "id": "heartopia-15",
+    "name": "15 keys (2 rows, white keys only)",
+    "names": { "en": "15 keys (2 rows, white keys only)", "ko": "15키 (2줄, 흰 건반만)", "zh": "15键（两行，仅白键）", "ja": "15鍵（2段・白鍵のみ）" },
+    "verified": true,
+    "source": "Same mapping in AutoMidiPlayer and Heartopia-Midi-Player.",
+    "rows": [
+      ["q", "w", "e", "r", "t", "y", "u", "i"],
+      ["a", "s", "d", "f", "g", "h", "j"]
+    ],
+    "keys": [
+      {"midi":60,"key":"a"},{"midi":62,"key":"s"},{"midi":64,"key":"d"},{"midi":65,"key":"f"},{"midi":67,"key":"g"},{"midi":69,"key":"h"},{"midi":71,"key":"j"},
+      {"midi":72,"key":"q"},{"midi":74,"key":"w"},{"midi":76,"key":"e"},{"midi":77,"key":"r"},{"midi":79,"key":"t"},{"midi":81,"key":"y"},{"midi":83,"key":"u"},
+      {"midi":84,"key":"i"}
     ]
   }
 ]

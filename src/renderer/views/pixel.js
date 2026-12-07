@@ -1,25 +1,32 @@
 'use strict';
 HBUI.views.pixel = async function pixel(el, ctx) {
   const { t, hb } = ctx;
-  const palettes = ctx.data.palettes;
-  let palId = await ctx.get('pixelPalette', palettes[0].id);
+  // Palettes come grouped like the game (group -> shades); flatten to colours with a readable code "group-shade".
+  const palettes = ctx.data.palettes.map((p) => ({
+    ...p,
+    colors: p.colors || p.groups.flatMap((g) => g.shades.map((hex, k) => ({ id: `${g.n}-${k + 1}`, hex, group: g.n, shade: k + 1 }))),
+  }));
+  const canv = ctx.data.canvases || { groups: [] };
+  let palId = await ctx.get('pixelPalette2', palettes[0].id);
   if (!palettes.some((p) => p.id === palId)) palId = palettes[0].id;
-  let cols = await ctx.get('pixelCols', 32), rows = await ctx.get('pixelRows', 32);
-  let dither = await ctx.get('pixelDither', true), stepMs = await ctx.get('pixelStep', 80);
-  let calib = await ctx.get('calib', { rect: null, colors: {} });
-  let src = null, result = null, guideOn = false, drawing = false, timer = 0, guideColor = null;
+  let canvasId = await ctx.get('pixelCanvas', 'b-1x1-m');
+  let cols = await ctx.get('pixelCols', 50), rows = await ctx.get('pixelRows', 50);
+  let fit = await ctx.get('pixelFit', 'contain');
+  let dither = await ctx.get('pixelDither', false), stepMs = await ctx.get('pixelStep', 80);
+  let calib = await ctx.get('calib2', { rect: null, groups: {}, shades: {} });
+  let src = null, result = null, guideOn = false, drawing = false, timer = 0;
+  let order = [], cur = 0, done = await ctx.get('pixelDone', {});
   let dragMode = await ctx.get('pixelDrag', false);
 
   const pal = () => palettes.find((p) => p.id === palId);
   const rgb = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+  const allCanvases = canv.groups.flatMap((g) => g.items.map((it) => ({ ...it, group: g })));
   const preview = h('canvas', { class: 'preview' });
-  const swatchBox = h('div', { class: 'swatches' });
-  const status = h('div', { class: 'muted' });
+  const status = h('div', { class: 'muted grow' });
   const fileIn = h('input', { type: 'file', accept: 'image/*', style: 'display:none', onchange: (e) => e.target.files[0] && load(e.target.files[0]) });
   const drop = h('div', { class: 'drop', onclick: () => fileIn.click() }, t('pixel.drop'));
-  const colsIn = h('input', { type: 'number', min: 4, max: 128, value: cols, style: 'width:54px', onchange: (e) => { cols = clampN(e.target.value); ctx.set('pixelCols', cols); compute(); } });
-  const rowsIn = h('input', { type: 'number', min: 4, max: 128, value: rows, style: 'width:54px', onchange: (e) => { rows = clampN(e.target.value); ctx.set('pixelRows', rows); compute(); } });
-  const clampN = (v) => Math.max(4, Math.min(128, Math.round(+v) || 32));
+  const sizeLabel = h('b');
+  const nowBox = h('div'), colorList = h('div', { class: 'swatches', style: 'margin-top:8px' });
   ['dragover', 'dragleave', 'drop'].forEach((ev) => drop.addEventListener(ev, (e) => {
     e.preventDefault(); drop.classList.toggle('over', ev === 'dragover');
     if (ev === 'drop' && e.dataTransfer.files[0]) load(e.dataTransfer.files[0]);
@@ -31,140 +38,195 @@ HBUI.views.pixel = async function pixel(el, ctx) {
       const k = Math.min(1, 1024 / Math.max(img.width, img.height));
       const c = document.createElement('canvas'); c.width = Math.max(1, Math.round(img.width * k)); c.height = Math.max(1, Math.round(img.height * k));
       const g = c.getContext('2d'); g.drawImage(img, 0, 0, c.width, c.height);
-      src = { data: g.getImageData(0, 0, c.width, c.height).data, w: c.width, h: c.height };
-      drop.textContent = file.name; URL.revokeObjectURL(img.src); compute();
+      src = { data: g.getImageData(0, 0, c.width, c.height).data, w: c.width, h: c.height, name: file.name };
+      drop.textContent = file.name; URL.revokeObjectURL(img.src);
+      done = {}; ctx.set('pixelDone', done); compute();
     };
     img.src = URL.createObjectURL(file);
   }
 
+  function setCanvas(id) {
+    const c = allCanvases.find((x) => x.id === id);
+    if (c) { canvasId = id; cols = c.w; rows = c.h; ctx.set('pixelCanvas', id); ctx.set('pixelCols', cols); ctx.set('pixelRows', rows); }
+    sizeLabel.textContent = `${cols} × ${rows}`;
+    compute();
+  }
+
   function compute() {
-    if (!src) return;
-    const k = Math.min(cols / src.w, rows / src.h);
+    sizeLabel.textContent = `${cols} × ${rows}`;
+    if (!src) { drawPreview(); return; }
+    const k = fit === 'cover' ? Math.max(cols / src.w, rows / src.h) : Math.min(cols / src.w, rows / src.h);
     const tw = Math.max(1, Math.round(src.w * k)), th = Math.max(1, Math.round(src.h * k));
     const small = HB.resizeBox(src.data, src.w, src.h, tw, th);
     const full = new Uint8ClampedArray(cols * rows * 4);
     const ox = Math.floor((cols - tw) / 2), oy = Math.floor((rows - th) / 2);
-    for (let y = 0; y < th; y++) for (let x = 0; x < tw; x++) {
-      const si = (y * tw + x) * 4, di = ((y + oy) * cols + (x + ox)) * 4;
+    for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) {
+      const sx = x - ox, sy = y - oy;
+      if (sx < 0 || sy < 0 || sx >= tw || sy >= th) continue;
+      const si = (sy * tw + sx) * 4, di = (y * cols + x) * 4;
       for (let c = 0; c < 4; c++) full[di + c] = small[si + c];
     }
     result = HB.quantize(full, cols, rows, pal().colors.map((c) => rgb(c.hex)), { dither, bg: 'skip' });
-    drawPreview(); drawSwatches();
+    // Follow order: by palette group, then shade, so the in-game palette tab changes as little as possible.
+    order = result.counts.map((n, i) => [i, n]).filter(([, n]) => n > 0).map(([i]) => i)
+      .sort((a, b) => (pal().colors[a].group - pal().colors[b].group) || (pal().colors[a].shade - pal().colors[b].shade));
+    cur = Math.min(cur, Math.max(0, order.length - 1));
+    drawPreview(); drawNow(); refreshGuide();
   }
 
-  function paint(canvas, cell, grid, only) {
-    canvas.width = cols * cell; canvas.height = rows * cell;
+  function paint(canvas, cell, only, labels) {
+    const pad = labels ? 18 : 0;
+    canvas.width = cols * cell + pad; canvas.height = rows * cell + pad;
     const g = canvas.getContext('2d'); g.clearRect(0, 0, canvas.width, canvas.height);
+    if (!result) return;
     for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) {
       const i = result.indices[y * cols + x]; if (i < 0) continue;
-      g.globalAlpha = only == null || only === i ? 1 : 0.12;
-      g.fillStyle = pal().colors[i].hex; g.fillRect(x * cell, y * cell, cell, cell);
-      g.globalAlpha = 1;
+      const dim = only != null && only !== i;
+      g.globalAlpha = dim ? (done[pal().colors[i].id] ? 0.55 : 0.13) : 1;
+      g.fillStyle = pal().colors[i].hex; g.fillRect(pad + x * cell, pad + y * cell, cell, cell);
     }
-    if (grid) {
-      g.strokeStyle = 'rgba(80,50,40,.35)'; g.lineWidth = 1; g.beginPath();
-      for (let x = 0; x <= cols; x++) { g.moveTo(x * cell + .5, 0); g.lineTo(x * cell + .5, canvas.height); }
-      for (let y = 0; y <= rows; y++) { g.moveTo(0, y * cell + .5); g.lineTo(canvas.width, y * cell + .5); }
-      g.stroke();
+    g.globalAlpha = 1;
+    if (cell >= 3) {
+      g.lineWidth = 1;
+      for (const [step, style] of [[1, 'rgba(80,50,40,.14)'], [5, 'rgba(80,50,40,.45)'], [10, 'rgba(242,103,127,.85)']]) {
+        if (step === 1 && cell < 6) continue;
+        g.strokeStyle = style; g.beginPath();
+        for (let x = 0; x <= cols; x += step) { g.moveTo(pad + x * cell + .5, pad); g.lineTo(pad + x * cell + .5, pad + rows * cell); }
+        for (let y = 0; y <= rows; y += step) { g.moveTo(pad, pad + y * cell + .5); g.lineTo(pad + cols * cell, pad + y * cell + .5); }
+        g.stroke();
+      }
     }
-  }
-  function drawPreview() { paint(preview, Math.max(4, Math.floor(380 / Math.max(cols, rows))), true); }
-
-  const colorPos = () => (calib.colors[palId] ||= {});
-  function drawSwatches() {
-    clear(swatchBox);
-    if (!result) return;
-    const used = result.counts.map((n, i) => [i, n]).filter(([, n]) => n > 0);
-    status.textContent = t('pixel.colorsUsed', { n: used.length });
-    if (guideSel) {
-      clear(guideSel).append(h('option', { value: '' }, t('pixel.guideAll')), ...used.map(([i]) => h('option', { value: i, selected: guideColor === i }, pal().colors[i].hex)));
-    }
-    for (const [i, n] of used) {
-      const c = pal().colors[i];
-      swatchBox.append(h('div', { class: 'swatch' + (colorPos()[c.id] ? ' set' : ''), title: c.hex, onclick: () => setColor(c) },
-        h('i', { style: `background:${c.hex}` }), `${n}`));
+    if (labels) {
+      g.fillStyle = '#a78672'; g.font = 'bold 10px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+      for (let x = 0; x < cols; x += 10) g.fillText(String(x + 1), pad + x * cell + Math.min(5, cols - x) * cell / 2, pad / 2);
+      for (let y = 0; y < rows; y += 10) g.fillText(String(y + 1), pad / 2, pad + y * cell + Math.min(5, rows - y) * cell / 2);
     }
   }
+  const focusColor = () => (guideFocus && order.length ? order[cur] : null);
+  function drawPreview() { paint(preview, Math.max(2, Math.floor(390 / Math.max(cols, rows))), focusColor(), true); }
 
-  async function setColor(c) {
-    const p = await hb.pickPoint(t('pixel.calibColors', { color: c.hex }));
-    if (p) { colorPos()[c.id] = p; ctx.set('calib', calib); drawSwatches(); }
-  }
-
-  async function calibrate() {
-    const a = await hb.pickPoint(t('pixel.calibTL')); if (!a) return;
-    const b = await hb.pickPoint(t('pixel.calibBR')); if (!b) return;
-    calib.rect = { x0: Math.min(a.x, b.x), y0: Math.min(a.y, b.y), x1: Math.max(a.x, b.x), y1: Math.max(a.y, b.y) };
-    ctx.set('calib', calib); ctx.toast('✓');
-  }
-
-  async function calibrateAll() {
-    if (!result) { ctx.toast(t('pixel.needCalib')); return; }
-    const used = result.counts.map((n, i) => [i, n]).filter(([, n]) => n > 0).map(([i]) => pal().colors[i]);
-    for (const c of used) {
-      if (colorPos()[c.id]) continue;
-      const p = await hb.pickPoint(t('pixel.calibColors', { color: c.hex }));
-      if (!p) break;
-      colorPos()[c.id] = p; ctx.set('calib', calib); drawSwatches();
+  function colorText(c) { return t('pixel.colorCode', { g: c.group, s: c.shade }); }
+  function drawNow() {
+    clear(nowBox); clear(colorList);
+    if (!result || !order.length) { status.textContent = ''; return; }
+    const ci = order[cur], c = pal().colors[ci], n = result.counts[ci];
+    const doneN = order.filter((i) => done[pal().colors[i].id]).length;
+    status.textContent = t('pixel.colorsUsed', { n: order.length });
+    nowBox.append(h('div', { class: 'now' },
+      h('div', { class: 'big', style: `background:${c.hex}` }),
+      h('div', { class: 'grow' },
+        h('div', { class: 'code' }, `${cur + 1} / ${order.length} · ${c.id}`),
+        h('div', { class: 'muted' }, colorText(c) + ' · ' + t('pixel.cells', { n })),
+        h('div', { class: 'bar2' }, h('i', { style: `width:${(doneN / order.length) * 100}%` }))),
+      h('div', { class: 'stepper' },
+        h('button', { class: 'btn small', onclick: () => { cur = (cur - 1 + order.length) % order.length; drawPreview(); drawNow(); refreshGuide(); } }, '◀'),
+        h('button', { class: 'btn small mint', onclick: () => { done[c.id] = 1; ctx.set('pixelDone', done); cur = Math.min(order.length - 1, cur + 1); drawPreview(); drawNow(); refreshGuide(); } }, t('pixel.doneNext')))));
+    for (const [k, i] of order.entries()) {
+      const cc = pal().colors[i];
+      colorList.append(h('div', { class: 'swatch' + (done[cc.id] ? ' set' : '') + (k === cur ? ' cur' : ''), title: colorText(cc),
+        onclick: () => { cur = k; drawPreview(); drawNow(); refreshGuide(); } },
+        h('i', { style: `background:${cc.hex}` }), `${cc.id} · ${result.counts[i]}`));
     }
   }
 
-  function refreshGuide() { if (guideOn) { toggleGuide(); toggleGuide(); } }
-
-  function toggleGuide() {
+  // ----- on-screen guide over the game canvas -----
+  let guideFocus = true;
+  function refreshGuide() { if (guideOn) showGuide(); drawPreview(); }
+  function showGuide() {
+    const c = document.createElement('canvas'); paint(c, Math.max(4, Math.min(16, Math.floor(1600 / Math.max(cols, rows)))), focusColor(), false);
+    hb.showGuide({ rect: calib.rect, dataUrl: c.toDataURL('image/png'), opacity: 0.6 });
+  }
+  async function toggleGuide() {
     if (guideOn) { hb.hideGuide(); guideOn = false; guideBtn.textContent = t('pixel.guide'); return; }
-    if (!result || !calib.rect) { ctx.toast(t('pixel.needCalib')); return; }
-    const c = document.createElement('canvas'); paint(c, 12, true, guideColor);
-    hb.showGuide({ rect: calib.rect, dataUrl: c.toDataURL('image/png') });
-    guideOn = true; guideBtn.textContent = t('pixel.hideGuide');
+    if (!result) { ctx.toast(t('pixel.needImage')); return; }
+    if (!calib.rect && !(await pickCanvas())) return;
+    showGuide(); guideOn = true; guideBtn.textContent = t('pixel.hideGuide');
   }
 
-  function buildItems() {
-    const rect = { ...calib.rect, cols, rows };
-    const pos = {};
-    pal().colors.forEach((c, i) => { if (colorPos()[c.id]) pos[i] = colorPos()[c.id]; });
-    return HB.buildDrawSequence(HB.drawOrder(result.indices, cols, rows), rect, pos, { stepMs, drag: dragMode });
+  // ----- calibration: canvas corners, palette group tabs, shade slots -----
+  async function pickCanvas() {
+    const a = await hb.pickPoint(t('pixel.calibTL')); if (!a) return false;
+    const b = await hb.pickPoint(t('pixel.calibBR')); if (!b) return false;
+    calib.rect = { x0: Math.min(a.x, b.x), y0: Math.min(a.y, b.y), x1: Math.max(a.x, b.x), y1: Math.max(a.y, b.y) };
+    ctx.set('calib2', calib); return true;
   }
+  async function calibrate() {
+    if (!result) { ctx.toast(t('pixel.needImage')); return; }
+    if (!(await pickCanvas())) return;
+    const groups = [...new Set(order.map((i) => pal().colors[i].group))];
+    for (const g of groups) {
+      if (calib.groups[g]) continue;
+      const p = await hb.pickPoint(t('pixel.calibGroup', { g })); if (!p) return;
+      calib.groups[g] = p; ctx.set('calib2', calib);
+    }
+    const shades = [...new Set(order.map((i) => pal().colors[i].shade))].sort((a, b) => a - b);
+    for (const s of shades) {
+      if (calib.shades[s]) continue;
+      const p = await hb.pickPoint(t('pixel.calibShade', { s })); if (!p) return;
+      calib.shades[s] = p; ctx.set('calib2', calib);
+    }
+    ctx.toast(t('pixel.calibDone'));
+  }
+  function resetCalib() { calib = { rect: null, groups: {}, shades: {} }; ctx.set('calib2', calib); ctx.toast('✓'); }
 
   function autoDraw() {
     if (drawing) { hb.stopSequence(); return; }
-    if (!result || !calib.rect) { ctx.toast(t('pixel.needCalib')); return; }
-    const missing = result.counts.map((n, i) => [i, n]).filter(([i, n]) => n > 0 && !colorPos()[pal().colors[i].id]);
-    if (missing.length) { ctx.toast(t('pixel.needCalib')); return; }
+    if (!result) { ctx.toast(t('pixel.needImage')); return; }
+    const missing = !calib.rect || order.some((i) => !calib.groups[pal().colors[i].group] || !calib.shades[pal().colors[i].shade]);
+    if (missing) { ctx.toast(t('pixel.needCalib')); return; }
+    const pos = {};
+    order.forEach((i) => { const c = pal().colors[i]; pos[i] = [calib.groups[c.group], calib.shades[c.shade]]; });
+    const groupsOrder = HB.drawOrder(result.indices, cols, rows).sort((a, b) => order.indexOf(a.color) - order.indexOf(b.color));
+    const items = HB.buildDrawSequence(groupsOrder, { ...calib.rect, cols, rows }, pos, { stepMs, drag: dragMode });
     drawing = true; drawBtn.textContent = t('common.stop');
     let n = 3; status.textContent = t('piano.countdown', { n });
     timer = setInterval(() => {
       n--; if (n > 0) { status.textContent = t('piano.countdown', { n }); return; }
       clearInterval(timer); timer = 0; status.textContent = t('pixel.stopHint', { key: 'F9' });
-      hb.runSequence(buildItems(), {}).then(() => { drawing = false; drawBtn.textContent = t('pixel.autodraw'); status.textContent = ''; });
+      hb.runSequence(items, {}).then(() => { drawing = false; drawBtn.textContent = t('pixel.autodraw'); status.textContent = ''; });
     }, 1000);
   }
 
-  let guideSel = null;
+  function exportPng() {
+    if (!result) return;
+    const c = document.createElement('canvas'); paint(c, Math.max(8, Math.floor(2400 / Math.max(cols, rows))), null, true);
+    const a = document.createElement('a'); a.href = c.toDataURL('image/png'); a.download = (src ? src.name.replace(/\.[^.]+$/, '') : 'pixel') + `-${cols}x${rows}.png`; a.click();
+  }
+
   const guideBtn = h('button', { class: 'btn sky', onclick: toggleGuide }, t('pixel.guide'));
   const drawBtn = h('button', { class: 'btn primary', onclick: autoDraw }, t('pixel.autodraw'));
+  const canvasSel = h('select', { class: 'grow', onchange: (e) => setCanvas(e.target.value) },
+    canv.groups.map((g) => h('optgroup', { label: ctx.name(g.names) }, g.items.map((it) =>
+      h('option', { value: it.id, selected: it.id === canvasId }, `${ctx.name(it.names)} — ${it.w}×${it.h}`)))));
 
   el.append(
-    h('div', { class: 'card' }, h('h3', null, t('pixel.title')), drop, fileIn,
-      h('div', { class: 'row', style: 'margin-top:8px' }, h('span', { class: 'muted' }, t('pixel.size'))),
-      h('div', { class: 'row', style: 'margin-top:6px' },
-        [16, 32, 48, 64].map((n) => h('button', { class: 'chip', onclick: () => { cols = rows = n; colsIn.value = rowsIn.value = n; ctx.set('pixelCols', n); ctx.set('pixelRows', n); compute(); } }, `${n}²`)),
-        colsIn, '×', rowsIn),
-      h('div', { class: 'row', style: 'margin-top:6px' },
-        h('label', { class: 'row' }, h('input', { type: 'checkbox', checked: dither, onchange: (e) => { dither = e.target.checked; ctx.set('pixelDither', dither); compute(); } }), t('pixel.dither'))),
-      h('div', { class: 'row', style: 'margin-top:6px' }, h('span', { class: 'muted' }, t('pixel.palette')),
-        h('select', { class: 'grow', onchange: (e) => { palId = e.target.value; ctx.set('pixelPalette', palId); compute(); } },
-          palettes.map((p) => h('option', { value: p.id, selected: p.id === palId }, p.name + (p.verified === false ? ' ⚠' : '')))))),
-    h('div', { class: 'card' }, h('div', { style: 'text-align:center' }, preview), h('div', { style: 'margin-top:8px' }, swatchBox)),
+    h('div', { class: 'card' }, h('h3', null, t('pixel.title')),
+      h('div', { class: 'steps' }, h('span', { class: 'on' }, '① ' + t('pixel.step1')), h('span', { class: 'on' }, '② ' + t('pixel.step2')), h('span', { class: 'on' }, '③ ' + t('pixel.step3'))),
+      drop, fileIn,
+      h('div', { class: 'row', style: 'margin-top:8px' }, h('span', { class: 'muted' }, t('pixel.size')), canvasSel),
+      h('div', { class: 'row', style: 'margin-top:6px' }, h('span', { class: 'muted' }, t('pixel.gridIs')), sizeLabel,
+        h('select', { onchange: (e) => { fit = e.target.value; ctx.set('pixelFit', fit); compute(); } },
+          h('option', { value: 'contain', selected: fit === 'contain' }, t('pixel.fitContain')),
+          h('option', { value: 'cover', selected: fit === 'cover' }, t('pixel.fitCover'))),
+        h('label', { class: 'row' }, h('input', { type: 'checkbox', checked: dither, onchange: (e) => { dither = e.target.checked; ctx.set('pixelDither', dither); compute(); } }), t('pixel.dither')))),
     h('div', { class: 'card' },
+      h('h3', null, t('pixel.followTitle')),
+      h('div', { class: 'muted', style: 'margin-bottom:8px' }, t('pixel.followHint')),
+      nowBox,
+      h('div', { style: 'text-align:center;margin-top:8px' }, preview),
+      h('label', { class: 'row', style: 'margin-top:6px' }, h('input', { type: 'checkbox', checked: guideFocus, onchange: (e) => { guideFocus = e.target.checked; refreshGuide(); } }), t('pixel.focusOnly')),
+      colorList,
+      h('div', { class: 'row', style: 'margin-top:8px' }, guideBtn,
+        h('button', { class: 'btn small', onclick: exportPng }, t('pixel.exportPng')),
+        h('button', { class: 'btn small', onclick: () => { done = {}; ctx.set('pixelDone', done); cur = 0; drawNow(); drawPreview(); } }, t('common.reset')))),
+    h('div', { class: 'card' }, h('h3', null, t('pixel.autoTitle')),
       h('div', { class: 'row' }, h('button', { class: 'btn mint', onclick: calibrate }, t('pixel.calibrate')),
-        h('button', { class: 'btn mint', onclick: calibrateAll }, t('pixel.calibAll')), guideBtn),
-      h('div', { class: 'row', style: 'margin-top:8px' }, h('span', { class: 'muted' }, t('pixel.guideColor')),
-        (guideSel = h('select', { class: 'grow', onchange: (e) => { guideColor = e.target.value === '' ? null : +e.target.value; refreshGuide(); } }, h('option', { value: '' }, t('pixel.guideAll'))))),
+        h('button', { class: 'btn small', onclick: resetCalib }, t('pixel.calibReset'))),
       h('label', { class: 'row', style: 'margin-top:8px' }, h('input', { type: 'checkbox', checked: dragMode, onchange: (e) => { dragMode = e.target.checked; ctx.set('pixelDrag', dragMode); } }), t('pixel.drag')),
       h('div', { class: 'row', style: 'margin-top:10px' }, h('span', { class: 'muted' }, t('pixel.speed')),
         h('input', { type: 'range', min: 30, max: 400, step: 10, value: stepMs, class: 'grow', oninput: (e) => { stepMs = +e.target.value; ctx.set('pixelStep', stepMs); } })),
       h('div', { class: 'row between', style: 'margin-top:10px' }, status, drawBtn),
       h('div', { class: 'hint', style: 'margin-top:8px' }, t('pixel.calibHint'))));
+  setCanvas(canvasId);
   return () => { if (guideOn) hb.hideGuide(); if (drawing) hb.stopSequence(); clearInterval(timer); };
 };

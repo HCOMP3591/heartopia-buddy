@@ -2,1036 +2,1267 @@
  {
   "id": "bird-mallard",
   "names": {
-   "en": "Mallard"
+   "en": "Mallard",
+   "ko": "청둥오리"
   },
   "how": {
-   "en": "Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "호수 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-winter-mallard",
   "names": {
-   "en": "Winter Mallard"
+   "en": "Winter Mallard",
+   "ko": "겨울 옷 청둥오리"
   },
   "how": {
-   "en": "[EVENT] Winter Birdwatching, Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Winter Birdwatching, Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "도시 근교 호수 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-bearded-reedling",
   "names": {
-   "en": "Bearded Reedling"
+   "en": "Bearded Reedling",
+   "ko": "수염오목눈이"
   },
   "how": {
-   "en": "Stone Cliff, Onsen, Crater Lake, Ruins · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Stone Cliff, Onsen, Crater Lake, Ruins · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-eurasian-bullfinch",
   "names": {
-   "en": "Eurasian Bullfinch"
+   "en": "Eurasian Bullfinch",
+   "ko": "멋쟁이새"
   },
   "how": {
-   "en": "Suburbs · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Suburbs · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "도시 근교 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-eurasian-wren",
   "names": {
-   "en": "Eurasian Wren"
+   "en": "Eurasian Wren",
+   "ko": "굴뚝새"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest, Forest Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Spirit-Oak Pine Forest, Forest Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "숲 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-pied-imperial-pigeon",
   "names": {
-   "en": "Pied Imperial Pigeon"
+   "en": "Pied Imperial Pigeon",
+   "ko": "얼룩비둘기"
   },
   "how": {
-   "en": "East Pier of Fishing Village, Fishing Village Square, Wharf · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "East Pier of Fishing Village, Fishing Village Square, Wharf · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "어촌 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-greater-flamingo",
   "names": {
-   "en": "Greater Flamingo"
+   "en": "Greater Flamingo",
+   "ko": "큰홍학"
   },
   "how": {
-   "en": "Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "물가 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-winter-greater-flamingo",
   "names": {
-   "en": "Winter Greater Flamingo"
+   "en": "Winter Greater Flamingo",
+   "ko": "겨울 옷 큰홍학"
   },
   "how": {
-   "en": "[EVENT] Winter Birdwatching, Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Winter Birdwatching, Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "도시 근교 호숫가 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-blue-brick-sparrow",
   "names": {
-   "en": "Blue Brick Sparrow"
+   "en": "Blue Brick Sparrow",
+   "ko": "브릭 파란 참새"
   },
   "how": {
-   "en": "Onsen · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Onsen · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 온천 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-purple-brick-sparrow",
   "names": {
-   "en": "Purple Brick Sparrow"
+   "en": "Purple Brick Sparrow",
+   "ko": "브릭 보라 참새"
   },
   "how": {
-   "en": "Ruins · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Ruins · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 유적 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-colorful-brick-sparrow",
   "names": {
-   "en": "Colorful Brick Sparrow"
+   "en": "Colorful Brick Sparrow",
+   "ko": "브릭 알록달록 참새"
   },
   "how": {
-   "en": "Evento especial de aves de bloques · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Evento especial de aves de bloques · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 특수 브릭 새 사건 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-pink-brick-sparrow",
   "names": {
-   "en": "Pink Brick Sparrow"
+   "en": "Pink Brick Sparrow",
+   "ko": "브릭 분홍 참새"
   },
   "how": {
-   "en": "Stone Cliff · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Stone Cliff · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 바위절벽 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-green-brick-sparrow",
   "names": {
-   "en": "Green Brick Sparrow"
+   "en": "Green Brick Sparrow",
+   "ko": "브릭 초록 참새"
   },
   "how": {
-   "en": "Crater Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Crater Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 화산 호수 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-blue-and-yellow-macaw",
   "names": {
-   "en": "Blue-and-Yellow Macaw"
+   "en": "Blue-and-Yellow Macaw",
+   "ko": "청금강앵무"
   },
   "how": {
-   "en": "[EVENT] Nest of Hundreds  · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Nest of Hundreds  · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "새들의 복귀 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-long-tailed-tit",
   "names": {
-   "en": "Long-Tailed Tit"
+   "en": "Long-Tailed Tit",
+   "ko": "오목눈이"
   },
   "how": {
-   "en": "Blanc's Head · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Blanc's Head · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "블랑코 머리 위 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-blue-suit-dove",
   "names": {
-   "en": "Blue Suit Dove"
+   "en": "Blue Suit Dove",
+   "ko": "신사 파랑 비둘기"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest, [EVENT] Actor Dove · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Spirit-Oak Pine Forest, [EVENT] Actor Dove · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "영혼의 참나무 숲 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-gray-suit-dove",
   "names": {
-   "en": "Gray Suit Dove"
+   "en": "Gray Suit Dove",
+   "ko": "신사 회색 비둘기"
   },
   "how": {
-   "en": "Deer Tower, [EVENT] Actor Dove · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Deer Tower, [EVENT] Actor Dove · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "숲 순록탑 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-striped-suit-dove",
   "names": {
-   "en": "Striped Suit Dove"
+   "en": "Striped Suit Dove",
+   "ko": "신사 무늬 비둘기"
   },
   "how": {
-   "en": "[EVENT] Actor Dove · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Actor Dove · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 배우 비둘기 사건 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-red-suit-dove",
   "names": {
-   "en": "Red Suit Dove"
+   "en": "Red Suit Dove",
+   "ko": "신사 빨강 비둘기"
   },
   "how": {
-   "en": "Forest Island, [EVENT] Actor Dove · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Forest Island, [EVENT] Actor Dove · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "숲속 섬 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-green-suit-dove",
   "names": {
-   "en": "Green Suit Dove"
+   "en": "Green Suit Dove",
+   "ko": "신사 초록 비둘기"
   },
   "how": {
-   "en": "Forest Jump Puzzle, [EVENT] Actor Dove · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Forest Jump Puzzle, [EVENT] Actor Dove · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "숲 점핑 플랫폼 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-wonga-pigeon",
   "names": {
-   "en": "Wonga Pigeon"
+   "en": "Wonga Pigeon",
+   "ko": "웡가비둘기"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest, Deer Tower, Forest Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Spirit-Oak Pine Forest, Deer Tower, Forest Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "숲 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-winter-mandarin-duck",
   "names": {
-   "en": "Winter Mandarin Duck"
+   "en": "Winter Mandarin Duck",
+   "ko": "겨울 옷 원앙"
   },
   "how": {
-   "en": "[EVENT] Winter Birdwatching · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Winter Birdwatching · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 겨울 기록 채집 사건 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-blue-peafowl",
   "names": {
-   "en": "Blue Peafowl"
+   "en": "Blue Peafowl",
+   "ko": "청공작"
   },
   "how": {
-   "en": "[EVENT] Nest of Hundreds  · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Nest of Hundreds  · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "새들의 복귀 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-european-robin",
   "names": {
-   "en": "European Robin"
+   "en": "European Robin",
+   "ko": "꼬까울새"
   },
   "how": {
-   "en": "Central Square · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Central Square · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "도심 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-winter-smew",
   "names": {
-   "en": "Winter Smew"
+   "en": "Winter Smew",
+   "ko": "겨울 옷 흰비오리"
   },
   "how": {
-   "en": "[EVENT] Winter Birdwatching, Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Winter Birdwatching, Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "도시 근교 호수 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-winter-eurasian-wigeon",
   "names": {
-   "en": "Winter Eurasian Wigeon"
+   "en": "Winter Eurasian Wigeon",
+   "ko": "겨울 옷 홍머리오리"
   },
   "how": {
-   "en": "[EVENT] Winter Birdwatching, Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Winter Birdwatching, Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "도시 근교 호수 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-eurasian-collared-dove",
   "names": {
-   "en": "Eurasian Collared Dove"
+   "en": "Eurasian Collared Dove",
+   "ko": "염주비둘기"
   },
   "how": {
-   "en": "Residential Area · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Residential Area · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "홈 근처 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-pink-necked-green-pigeon",
   "names": {
-   "en": "Pink-Necked Green Pigeon"
+   "en": "Pink-Necked Green Pigeon",
+   "ko": "분홍목녹색비둘기"
   },
   "how": {
-   "en": "Windmill Flower Field · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Windmill Flower Field · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "꽃밭 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-woodchat-shrike",
   "names": {
-   "en": "Woodchat Shrike"
+   "en": "Woodchat Shrike",
+   "ko": "빨간머리때까치"
   },
   "how": {
-   "en": "Suburbs · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Suburbs · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "도시 근교 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-great-tit",
   "names": {
-   "en": "Great Tit"
+   "en": "Great Tit",
+   "ko": "노랑배박새"
   },
   "how": {
-   "en": "Crater Lake, Ruins · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Crater Lake, Ruins · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-seagull",
   "names": {
-   "en": "Seagull"
+   "en": "Seagull",
+   "ko": "바다갈매기"
   },
   "how": {
-   "en": "Seaside · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Seaside · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "해변 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-eurasian-nuthatch",
   "names": {
-   "en": "Eurasian Nuthatch"
+   "en": "Eurasian Nuthatch",
+   "ko": "동고비"
   },
   "how": {
-   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "어촌 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-stock-dove",
   "names": {
-   "en": "Stock Dove"
+   "en": "Stock Dove",
+   "ko": "분홍가슴비둘기"
   },
   "how": {
-   "en": "Central Square · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Central Square · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "도심 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-eurasian-chaffinch",
   "names": {
-   "en": "Eurasian Chaffinch"
+   "en": "Eurasian Chaffinch",
+   "ko": "푸른머리되새"
   },
   "how": {
-   "en": "Windmill Flower Field · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Windmill Flower Field · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "꽃밭 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-eurasian-wigeon",
   "names": {
-   "en": "Eurasian Wigeon"
+   "en": "Eurasian Wigeon",
+   "ko": "홍머리오리"
   },
   "how": {
-   "en": "River · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "River · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "강 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-european-shag",
   "names": {
-   "en": "European Shag"
+   "en": "European Shag",
+   "ko": "유럽가마우지"
   },
   "how": {
-   "en": "Forest Island · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "Forest Island · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "바다 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-double-barred-finch",
   "names": {
-   "en": "Double-Barred Finch"
+   "en": "Double-Barred Finch",
+   "ko": "녹자작"
   },
   "how": {
-   "en": "Lighthouse · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "Lighthouse · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "어촌 등대 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-king-eider",
   "names": {
-   "en": "King Eider"
+   "en": "King Eider",
+   "ko": "호사북방오리"
   },
   "how": {
-   "en": "River · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "River · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "강 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-audouin-s-gull",
   "names": {
-   "en": "Audouin’s Gull"
+   "en": "Audouin’s Gull",
+   "ko": "오두앵갈매기"
   },
   "how": {
-   "en": "Whale Sea · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "Whale Sea · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "고래바다 해변 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-red-and-green-macaw",
   "names": {
-   "en": "Red-and-Green Macaw"
+   "en": "Red-and-Green Macaw",
+   "ko": "홍금강앵무"
   },
   "how": {
-   "en": "[EVENT] Nest of Hundreds  · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Nest of Hundreds  · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "새들의 복귀 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-silver-throated-tit",
   "names": {
-   "en": "Silver-Throated Tit"
+   "en": "Silver-Throated Tit",
+   "ko": "검은턱오목눈이"
   },
   "how": {
-   "en": "Forest Jump Puzzle · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "Forest Jump Puzzle · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "숲 점핑 플랫폼 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-eurasian-golden-oriole",
   "names": {
-   "en": "Eurasian Golden Oriole"
+   "en": "Eurasian Golden Oriole",
+   "ko": "유럽꾀꼬리"
   },
   "how": {
-   "en": "Residential Area · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "Residential Area · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "홈 근처 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-ruddy-shelduck",
   "names": {
-   "en": "Ruddy Shelduck"
+   "en": "Ruddy Shelduck",
+   "ko": "황오리"
   },
   "how": {
-   "en": "Suburban Lake · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "Suburban Lake · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "근교 호수 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-pine-grosbeak",
   "names": {
-   "en": "Pine Grosbeak"
+   "en": "Pine Grosbeak",
+   "ko": "솔양진이"
   },
   "how": {
-   "en": "Forest Island · Lv.4 · Day, Dawn, Dusk, Night"
+   "en": "Forest Island · Lv.4 · Day, Dawn, Dusk, Night",
+   "ko": "숲속 섬 · Lv.4 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-lady-amherst-pheasant",
   "names": {
-   "en": "Lady Amherst Pheasant"
+   "en": "Lady Amherst Pheasant",
+   "ko": "은계"
   },
   "how": {
-   "en": "Ruins · Lv.4 · Day, Dawn, Dusk, Night"
+   "en": "Ruins · Lv.4 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 유적 · Lv.4 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-white-wagtail",
   "names": {
-   "en": "White Wagtail"
+   "en": "White Wagtail",
+   "ko": "알락할미새"
   },
   "how": {
-   "en": "Amethyst Beach · Lv.4 · Day, Dawn, Dusk, Night"
+   "en": "Amethyst Beach · Lv.4 · Day, Dawn, Dusk, Night",
+   "ko": "꽃밭 보라빛 해변 · Lv.4 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-regent-bowerbird",
   "names": {
-   "en": "Regent Bowerbird"
+   "en": "Regent Bowerbird",
+   "ko": "노란머리바우어새"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest · Lv.4 · Day, Dawn, Dusk, Night"
+   "en": "Spirit-Oak Pine Forest · Lv.4 · Day, Dawn, Dusk, Night",
+   "ko": "숲 영혼의 참나무 · Lv.4 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-przevalski-s-parrotbill",
   "names": {
-   "en": "Przevalski's Parrotbill"
+   "en": "Przevalski's Parrotbill",
+   "ko": "회색머리붉은참새"
   },
   "how": {
-   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.4 · Day, Dawn, Dusk, Night"
+   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.4 · Day, Dawn, Dusk, Night",
+   "ko": "어촌 광장 · Lv.4 · 시간 상시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bird-smew",
   "names": {
-   "en": "Smew"
+   "en": "Smew",
+   "ko": "흰비오리"
   },
   "how": {
-   "en": "Forest Lake · Lv.4 · Day, Dawn, Dusk, Night"
+   "en": "Forest Lake · Lv.4 · Day, Dawn, Dusk, Night",
+   "ko": "숲 호수 · Lv.4 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-wallace-s-fruit-dove",
   "names": {
-   "en": "Wallace's Fruit Dove"
+   "en": "Wallace's Fruit Dove",
+   "ko": "황금과일비둘기"
   },
   "how": {
-   "en": "Windmill Flower Field · Lv.4 · Day, Dawn, Dusk, Night"
+   "en": "Windmill Flower Field · Lv.4 · Day, Dawn, Dusk, Night",
+   "ko": "풍차꽃밭 · Lv.4 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-european-bee-eater",
   "names": {
-   "en": "European Bee-Eater"
+   "en": "European Bee-Eater",
+   "ko": "유럽벌잡이새"
   },
   "how": {
-   "en": "Onsen Mountain Lake · Lv.5 · Day, Dawn, Dusk, Night"
+   "en": "Onsen Mountain Lake · Lv.5 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 호숫가 · Lv.5 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bird-brown-noddy",
   "names": {
-   "en": "Brown Noddy"
+   "en": "Brown Noddy",
+   "ko": "검정제비갈매기"
   },
   "how": {
-   "en": "Old Sea · Lv.5 · Day, Dawn, Dusk, Night"
+   "en": "Old Sea · Lv.5 · Day, Dawn, Dusk, Night",
+   "ko": "구해 해변 · Lv.5 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-lesser-flamingo",
   "names": {
-   "en": "Lesser Flamingo"
+   "en": "Lesser Flamingo",
+   "ko": "작은홍학"
   },
   "how": {
-   "en": "Forest Lake · Lv.5 · Day, Dawn, Dusk, Night"
+   "en": "Forest Lake · Lv.5 · Day, Dawn, Dusk, Night",
+   "ko": "숲 호숫가 · Lv.5 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bird-great-green-macaw",
   "names": {
-   "en": "Great Green Macaw"
+   "en": "Great Green Macaw",
+   "ko": "초록금강앵무"
   },
   "how": {
-   "en": "[EVENT] Nest of Hundreds  · Lv.5 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Nest of Hundreds  · Lv.5 · Day, Dawn, Dusk, Night",
+   "ko": "새들의 복귀 · Lv.5 · 시간 상시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bird-african-olive-pigeon",
   "names": {
-   "en": "African Olive Pigeon"
+   "en": "African Olive Pigeon",
+   "ko": "올리브비둘기"
   },
   "how": {
-   "en": "Onsen, Onsen Mountain Lake · Lv.5 · Day, Dawn, Dusk, Night"
+   "en": "Onsen, Onsen Mountain Lake · Lv.5 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 온천 · Lv.5 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-yellow-bellied-flycatcher",
   "names": {
-   "en": "Yellow Bellied Flycatcher"
+   "en": "Yellow Bellied Flycatcher",
+   "ko": "노랑배딱새"
   },
   "how": {
-   "en": "Fishing Village Square, Wharf · Lv.5 · Day, Dawn, Dusk, Night"
+   "en": "Fishing Village Square, Wharf · Lv.5 · Day, Dawn, Dusk, Night",
+   "ko": "어촌 부두 · Lv.5 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-long-eared-owl",
   "names": {
-   "en": "Long Eared Owl"
+   "en": "Long Eared Owl",
+   "ko": "칡부엉이"
   },
   "how": {
-   "en": "Stone Cliff, Onsen Mountain Lake · Lv.6 · Day, Dawn, Dusk, Night"
+   "en": "Stone Cliff, Onsen Mountain Lake · Lv.6 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 바위절벽 · Lv.6 · 시간 상시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bird-red-faced-cormorant",
   "names": {
-   "en": "Red Faced Cormorant"
+   "en": "Red Faced Cormorant",
+   "ko": "붉은뺨가마우지"
   },
   "how": {
-   "en": "Old Sea, Whale Sea · Lv.6 · Day, Dawn, Dusk, Night"
+   "en": "Old Sea, Whale Sea · Lv.6 · Day, Dawn, Dusk, Night",
+   "ko": "구해, 고래바다 · Lv.6 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-cinnamon-ground-dove",
   "names": {
-   "en": "Cinnamon Ground Dove"
+   "en": "Cinnamon Ground Dove",
+   "ko": "황금가슴비둘기"
   },
   "how": {
-   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.6 · Day, Dawn, Dusk, Night"
+   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.6 · Day, Dawn, Dusk, Night",
+   "ko": "어촌 동쪽 부두 · Lv.6 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-hawfinch",
   "names": {
-   "en": "Hawfinch"
+   "en": "Hawfinch",
+   "ko": "콩새"
   },
   "how": {
-   "en": "Onsen Mountain Lake, Crater Lake · Lv.6 · Day, Dawn, Dusk, Night"
+   "en": "Onsen Mountain Lake, Crater Lake · Lv.6 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 화산 호수 · Lv.6 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-common-kestrel",
   "names": {
-   "en": "Common Kestrel"
+   "en": "Common Kestrel",
+   "ko": "황조롱이"
   },
   "how": {
-   "en": "Deer Tower · Lv.7 · Day, Dawn, Dusk, Night"
+   "en": "Deer Tower · Lv.7 · Day, Dawn, Dusk, Night",
+   "ko": "숲 순록탑 · Lv.7 · 시간 상시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bird-tern",
   "names": {
-   "en": "Tern"
+   "en": "Tern",
+   "ko": "제비갈매기"
   },
   "how": {
-   "en": "East Sea, Seaside · Lv.7 · Day, Dawn, Dusk, Night"
+   "en": "East Sea, Seaside · Lv.7 · Day, Dawn, Dusk, Night",
+   "ko": "동해 해변 · Lv.7 · 시간 상시 · 날씨 무지개"
   }
  },
  {
   "id": "bird-lear-s-macaw",
   "names": {
-   "en": "Lear's Macaw"
+   "en": "Lear's Macaw",
+   "ko": "히아신스금강앵무"
   },
   "how": {
-   "en": "[EVENT] Nest of Hundreds  · Lv.7 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Nest of Hundreds  · Lv.7 · Day, Dawn, Dusk, Night",
+   "ko": "새들의 복귀 · Lv.7 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bird-azure-tit",
   "names": {
-   "en": "Azure Tit"
+   "en": "Azure Tit",
+   "ko": "푸른박새"
   },
   "how": {
-   "en": "Windmill Flower Field, Meadow Lake · Lv.7 · Day, Dawn, Dusk, Night"
+   "en": "Windmill Flower Field, Meadow Lake · Lv.7 · Day, Dawn, Dusk, Night",
+   "ko": "풍차꽃밭 · Lv.7 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-jambu-fruit-dove",
   "names": {
-   "en": "Jambu Fruit Dove"
+   "en": "Jambu Fruit Dove",
+   "ko": "잠부과일비둘기"
   },
   "how": {
-   "en": "Suburbs · Lv.7 · Day, Dawn, Dusk, Night"
+   "en": "Suburbs · Lv.7 · Day, Dawn, Dusk, Night",
+   "ko": "도시 근교 · Lv.7 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-peregrine-falcon",
   "names": {
-   "en": "Peregrine Falcon"
+   "en": "Peregrine Falcon",
+   "ko": "매"
   },
   "how": {
-   "en": "Stone Cliff, Onsen · Lv.8 · Day, Dawn, Dusk, Night"
+   "en": "Stone Cliff, Onsen · Lv.8 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 온천 · Lv.8 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bird-eastern-bluebird",
   "names": {
-   "en": "Eastern Bluebird"
+   "en": "Eastern Bluebird",
+   "ko": "동부 파랑새"
   },
   "how": {
-   "en": "Suburbs · Lv.8 · Day, Dawn, Dusk, Night"
+   "en": "Suburbs · Lv.8 · Day, Dawn, Dusk, Night",
+   "ko": "도시 근교 · Lv.8 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bird-pink-pigeon",
   "names": {
-   "en": "Pink Pigeon"
+   "en": "Pink Pigeon",
+   "ko": "분홍비둘기"
   },
   "how": {
-   "en": "Whale Mountain, Windmill Flower Field · Lv.8 · Day, Dawn, Dusk, Night"
+   "en": "Whale Mountain, Windmill Flower Field · Lv.8 · Day, Dawn, Dusk, Night",
+   "ko": "꽃밭 고래산 · Lv.8 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-redpoll",
   "names": {
-   "en": "Redpoll"
+   "en": "Redpoll",
+   "ko": "홍방울새"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest · Lv.8 · Day, Dawn, Dusk, Night"
+   "en": "Spirit-Oak Pine Forest · Lv.8 · Day, Dawn, Dusk, Night",
+   "ko": "숲 영혼의 참나무 · Lv.8 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-imperial-shag",
   "names": {
-   "en": "Imperial Shag"
+   "en": "Imperial Shag",
+   "ko": "황제가마우지"
   },
   "how": {
-   "en": "East Sea, Zephyr Sea · Lv.9 · Day, Dawn, Dusk, Night"
+   "en": "East Sea, Zephyr Sea · Lv.9 · Day, Dawn, Dusk, Night",
+   "ko": "동해, 잔잔한 바다 · Lv.9 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-american-flamingo",
   "names": {
-   "en": "American Flamingo"
+   "en": "American Flamingo",
+   "ko": "아메리카홍학"
   },
   "how": {
-   "en": "Amethyst Beach · Lv.9 · Day, Dawn, Dusk, Night"
+   "en": "Amethyst Beach · Lv.9 · Day, Dawn, Dusk, Night",
+   "ko": "꽃밭 보라빛 해변 · Lv.9 · 시간 상시 · 날씨 무지개"
   }
  },
  {
   "id": "bird-white-headed-duck",
   "names": {
-   "en": "White-Headed Duck"
+   "en": "White-Headed Duck",
+   "ko": "흰머리오리"
   },
   "how": {
-   "en": "Onsen Mountain Lake · Lv.9 · Day, Dawn, Dusk, Night"
+   "en": "Onsen Mountain Lake · Lv.9 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 호수 · Lv.9 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bird-green-peafowl",
   "names": {
-   "en": "Green Peafowl"
+   "en": "Green Peafowl",
+   "ko": "녹공작"
   },
   "how": {
-   "en": "[EVENT] Nest of Hundreds  · Lv.9 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Nest of Hundreds  · Lv.9 · Day, Dawn, Dusk, Night",
+   "ko": "새들의 복귀 보너스 스테이지 · Lv.9 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-paradise-tanager",
   "names": {
-   "en": "Paradise Tanager"
+   "en": "Paradise Tanager",
+   "ko": "극락풍금조"
   },
   "how": {
-   "en": "Suburbs · Lv.9 · Day, Dawn, Dusk, Night"
+   "en": "Suburbs · Lv.9 · Day, Dawn, Dusk, Night",
+   "ko": "도시 근교 · Lv.9 · 시간 상시 · 날씨 무지개"
   }
  },
  {
   "id": "bird-eagle-owl",
   "names": {
-   "en": "Eagle-Owl"
+   "en": "Eagle-Owl",
+   "ko": "수리부엉이"
   },
   "how": {
-   "en": "Deer Tower · Lv.10 · Day, Dawn, Dusk, Night"
+   "en": "Deer Tower · Lv.10 · Day, Dawn, Dusk, Night",
+   "ko": "숲 순록탑 · Lv.10 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bird-azores-bullfinch",
   "names": {
-   "en": "Azores Bullfinch"
+   "en": "Azores Bullfinch",
+   "ko": "아조레스멋쟁이새"
   },
   "how": {
-   "en": "Lighthouse · Lv.10 · Day, Dawn, Dusk, Night"
+   "en": "Lighthouse · Lv.10 · Day, Dawn, Dusk, Night",
+   "ko": "어촌 등대 · Lv.10 · 시간 상시 · 날씨 무지개"
   }
  },
  {
   "id": "bird-amur-falcon",
   "names": {
-   "en": "Amur Falcon"
+   "en": "Amur Falcon",
+   "ko": "비둘기조롱이"
   },
   "how": {
-   "en": "Crater Lake, Ruins · Lv.10 · Day, Dawn, Dusk, Night"
+   "en": "Crater Lake, Ruins · Lv.10 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 유적 · Lv.10 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-verditer-flycatcher",
   "names": {
-   "en": "Verditer Flycatcher"
+   "en": "Verditer Flycatcher",
+   "ko": "파랑딱새"
   },
   "how": {
-   "en": "Forest Jump Puzzle · Lv.10 · Day, Dawn, Dusk, Night"
+   "en": "Forest Jump Puzzle · Lv.10 · Day, Dawn, Dusk, Night",
+   "ko": "숲 점핑 플랫폼 · Lv.10 · 시간 상시 · 날씨 무지개"
   }
  },
  {
   "id": "bird-baikal-teal",
   "names": {
-   "en": "Baikal Teal"
+   "en": "Baikal Teal",
+   "ko": "가창오리"
   },
   "how": {
-   "en": "Onsen Mountain Lake · Lv.11 · Day, Dawn, Dusk, Night"
+   "en": "Onsen Mountain Lake · Lv.11 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 호숫가 · Lv.11 · 시간 상시 · 날씨 무지개"
   }
  },
  {
   "id": "bird-inca-tern",
   "names": {
-   "en": "Inca Tern"
+   "en": "Inca Tern",
+   "ko": "잉카제비갈매기"
   },
   "how": {
-   "en": "Old Sea · Lv.11 · Day, Dawn, Dusk"
+   "en": "Old Sea · Lv.11 · Day, Dawn, Dusk",
+   "ko": "구해 해변 · Lv.11 · 시간 6~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bird-chestnut-cheeked-starling",
   "names": {
-   "en": "Chestnut-Cheeked Starling"
+   "en": "Chestnut-Cheeked Starling",
+   "ko": "밤색뺨찌르레기"
   },
   "how": {
-   "en": "Windmill Flower Field · Lv.11 · Day, Dawn, Dusk, Night"
-  }
+   "en": "Windmill Flower Field · Lv.11 · Day, Dawn, Dusk, Night",
+   "ko": "꽃밭 풍차꽃밭 · Lv.11 (한국어 도감에 없음 · 게임에서 확인 필요)"
+  },
+  "verified": false
  },
  {
   "id": "bird-blue-headed-quail-dove",
   "names": {
-   "en": "Blue-Headed Quail-Dove"
+   "en": "Blue-Headed Quail-Dove",
+   "ko": "푸른머리 비둘기"
   },
   "how": {
-   "en": "Suburbs · Lv.11 · Day, Dusk, Night"
+   "en": "Suburbs · Lv.11 · Day, Dusk, Night",
+   "ko": "근교 · Lv.11 · 시간 0~6 / 12~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bird-white-peafowl",
   "names": {
-   "en": "White Peafowl"
+   "en": "White Peafowl",
+   "ko": "백공작"
   },
   "how": {
-   "en": "[EVENT] Nest of Hundreds  · Lv.11 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Nest of Hundreds  · Lv.11 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 새들의 복귀 사건 · Lv.11 · 시간 상시 · 날씨 해/비/무지개"
   }
  },
  {
   "id": "bird-snowy-owl",
   "names": {
-   "en": "Snowy Owl"
+   "en": "Snowy Owl",
+   "ko": "흰올빼미"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest · Lv.12 · Day, Dusk"
+   "en": "Spirit-Oak Pine Forest · Lv.12 · Day, Dusk",
+   "ko": "영혼의 참나무 숲 · Lv.12 · 시간 12~24시 · 날씨 해/비/무지개"
   }
  },
  {
   "id": "bird-red-browed-finch",
   "names": {
-   "en": "Red-Browed Finch"
+   "en": "Red-Browed Finch",
+   "ko": "붉은눈섭핀치"
   },
   "how": {
-   "en": "Crater Lake · Lv.12 · Day, Dawn, Dusk, Night"
+   "en": "Crater Lake · Lv.12 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 호숫가 · Lv.12 · 시간 상시 · 날씨 무지개"
   }
  },
  {
   "id": "bird-atlantic-puffin",
   "names": {
-   "en": "Atlantic Puffin"
+   "en": "Atlantic Puffin",
+   "ko": "코뿔바다오리"
   },
   "how": {
-   "en": "Whale Sea · Lv.12 · Dawn, Dusk, Night"
+   "en": "Whale Sea · Lv.12 · Dawn, Dusk, Night",
+   "ko": "고래바다 해변 · Lv.12 · 시간 0~12 / 18~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bird-blue-footed-booby",
   "names": {
-   "en": "Blue-Footed Booby"
+   "en": "Blue-Footed Booby",
+   "ko": "푸른발 얼가니새"
   },
   "how": {
-   "en": "Zephyr Sea · Lv.12 · Day, Dawn, Dusk, Night"
+   "en": "Zephyr Sea · Lv.12 · Day, Dawn, Dusk, Night",
+   "ko": "잔잔한 바다 · Lv.12 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bird-whooper-swan",
   "names": {
-   "en": "Whooper Swan"
+   "en": "Whooper Swan",
+   "ko": "큰고니"
   },
   "how": {
-   "en": "Suburban Lake · Lv.13 · Day, Dawn, Dusk, Night"
+   "en": "Suburban Lake · Lv.13 · Day, Dawn, Dusk, Night",
+   "ko": "근교 호수 · Lv.13 · 시간 상시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bird-black-swan",
   "names": {
-   "en": "Black Swan"
+   "en": "Black Swan",
+   "ko": "흑고니"
   },
   "how": {
-   "en": "Suburban Lake · Lv.13 · Day, Dawn, Dusk, Night"
+   "en": "Suburban Lake · Lv.13 · Day, Dawn, Dusk, Night",
+   "ko": "근교 호수 · Lv.13 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bird-black-peafowl",
   "names": {
-   "en": "Black Peafowl"
+   "en": "Black Peafowl",
+   "ko": "흑공작"
   },
   "how": {
-   "en": "[EVENT] Nest of Hundreds  · Lv.13 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Nest of Hundreds  · Lv.13 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 새들의 복귀 사건 · Lv.13 · 시간 상시 · 날씨 해/비/무지개"
   }
  },
  {
   "id": "bird-black-stork",
   "names": {
-   "en": "Black Stork"
+   "en": "Black Stork",
+   "ko": "먹황새"
   },
   "how": {
-   "en": "Meadow Lake · Lv.14 · Day, Dusk, Night"
+   "en": "Meadow Lake · Lv.14 · Day, Dusk, Night",
+   "ko": "호수 초원 호숫가 · Lv.14 · 시간 6~12 / 12~24시 · 날씨 해/비/무지개"
   }
  },
  {
   "id": "bird-spectacled-owl",
   "names": {
-   "en": "Spectacled Owl"
+   "en": "Spectacled Owl",
+   "ko": "안경올빼미"
   },
   "how": {
-   "en": "Forest Jump Puzzle · Lv.14 · Dawn, Night"
+   "en": "Forest Jump Puzzle · Lv.14 · Dawn, Night",
+   "ko": "숲 점핑 플랫폼 · Lv.14 · 시간 0~12시 · 날씨 해/비/무지개"
   }
  },
  {
   "id": "bird-wandering-albatross",
   "names": {
-   "en": "Wandering Albatross"
+   "en": "Wandering Albatross",
+   "ko": "나그네알바트로스"
   },
   "how": {
-   "en": "[EVENT] Call of Whales, Amethyst Beach · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Call of Whales, Amethyst Beach · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "꽃밭 보라빛 해변 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-grey-mantled-albatross",
   "names": {
-   "en": "Grey-Mantled Albatross"
+   "en": "Grey-Mantled Albatross",
+   "ko": "검은등알바트로스"
   },
   "how": {
-   "en": "[EVENT] Call of Whales, Stone Cliff · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Call of Whales, Stone Cliff · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 바위절벽 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-white-spoonbill",
   "names": {
-   "en": "White Spoonbill"
+   "en": "White Spoonbill",
+   "ko": "흰 저어새"
   },
   "how": {
-   "en": "[EVENT] Call of Whales, Onsen Mountain Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Call of Whales, Onsen Mountain Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 호숫가 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-white-winged-tern",
   "names": {
-   "en": "White-Winged Tern"
+   "en": "White-Winged Tern",
+   "ko": "흰날개제비갈매기"
   },
   "how": {
-   "en": "[EVENT] Call of Whales, Whale Mountain · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Call of Whales, Whale Mountain · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "꽃밭 고래산 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-pomarine-skua",
   "names": {
-   "en": "Pomarine Skua"
+   "en": "Pomarine Skua",
+   "ko": "도둑갈매기"
   },
   "how": {
-   "en": "[EVENT] Call of Whales, Whale Mountain, Windmill Flower Field, Amethyst Beach · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Call of Whales, Whale Mountain, Windmill Flower Field, Amethyst Beach · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "꽃밭 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-roseate-spoonbill",
   "names": {
-   "en": "Roseate Spoonbill"
+   "en": "Roseate Spoonbill",
+   "ko": "분홍 저어새"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "길 잃은 새 사건 추가 단계 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-blue-hoopoe",
   "names": {
-   "en": "Blue Hoopoe"
+   "en": "Blue Hoopoe",
+   "ko": "파랑깃 후투티"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "온천산 온천 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-colorful-hoopoe",
   "names": {
-   "en": "Colorful Hoopoe"
+   "en": "Colorful Hoopoe",
+   "ko": "무지개깃 후투티"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "이벤트: 후투티 사건 (추가 단계) · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-green-hoopoe",
   "names": {
-   "en": "Green Hoopoe"
+   "en": "Green Hoopoe",
+   "ko": "초록깃 후투티"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "온천산 화산 호수 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-orange-hoopoe",
   "names": {
-   "en": "Orange Hoopoe"
+   "en": "Orange Hoopoe",
+   "ko": "주황깃 후투티"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "온천산 바위절벽 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-red-hoopoe",
   "names": {
-   "en": "Red Hoopoe"
+   "en": "Red Hoopoe",
+   "ko": "빨강깃 후투티"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "온천산 유적 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-violet-backed-starling",
   "names": {
-   "en": "Violet-Backed Starling"
+   "en": "Violet-Backed Starling",
+   "ko": "보라등찌르레기"
   },
   "how": {
-   "en": "Lv.11"
+   "en": "Lv.11",
+   "ko": "풍차꽃밭 · Lv.11 · 시간 상시 · 날씨 해/비/무지개"
   }
  },
  {
   "id": "bird-apple-raven",
   "names": {
-   "en": "Apple Raven"
+   "en": "Apple Raven",
+   "ko": "사과 큰까마귀"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "온천산 돌절벽 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-eastern-screech-owl",
   "names": {
-   "en": "Eastern Screech Owl"
+   "en": "Eastern Screech Owl",
+   "ko": "동부소쩍새"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲속 섬 속이 빈 나무 · Lv.1 · 시간 6~18시 · 날씨 상시"
   }
  },
  {
   "id": "bird-honduran-white-bat",
   "names": {
-   "en": "Honduran White Bat"
+   "en": "Honduran White Bat",
+   "ko": "온두라스흰박쥐"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲속 섬 속이 빈 나무 · Lv.1 · 시간 0~6 / 18~24시 · 날씨 상시"
   }
  },
  {
   "id": "bird-long-toothed-fruit-bat",
   "names": {
-   "en": "Long‑toothed Fruit Bat"
+   "en": "Long‑toothed Fruit Bat",
+   "ko": "황금볏과일박쥐"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲속 섬 속이 빈 나무 · Lv.1 · 시간 0~6 / 18~24시 · 날씨 상시"
   }
  },
  {
   "id": "bird-mandarin-raven",
   "names": {
-   "en": "Mandarin Raven"
+   "en": "Mandarin Raven",
+   "ko": "오렌지 큰까마귀"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "온천산 온천 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-northern-white-faced-owl",
   "names": {
-   "en": "Northern White-Faced Owl"
+   "en": "Northern White-Faced Owl",
+   "ko": "흰얼굴소쩍새"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲속 섬 속이 빈 나무 · Lv.1 · 시간 6~18시 · 날씨 상시"
   }
  },
  {
   "id": "bird-palau-scops-owl",
   "names": {
-   "en": "Palau Scops Owl"
+   "en": "Palau Scops Owl",
+   "ko": "팔라우소쩍새"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲속 섬 속이 빈 나무 · Lv.1 · 시간 6~18시 · 날씨 상시"
   }
  },
  {
   "id": "bird-pumpkin-raven",
   "names": {
-   "en": "Pumpkin Raven"
+   "en": "Pumpkin Raven",
+   "ko": "호박 큰까마귀"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "온천산 유적 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-strawberry-raven",
   "names": {
-   "en": "Strawberry Raven"
+   "en": "Strawberry Raven",
+   "ko": "딸기 큰까마귀"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "온천산 분화구 호수 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bird-tanzanian-woolly-bat",
   "names": {
-   "en": "Tanzanian Woolly Bat"
+   "en": "Tanzanian Woolly Bat",
+   "ko": "양털박쥐"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲속 섬 속이 빈 나무 · Lv.1 · 시간 0~6 / 18~24시 · 날씨 상시"
   }
  },
  {
   "id": "bird-truffle-raven",
   "names": {
-   "en": "Truffle Raven"
+   "en": "Truffle Raven",
+   "ko": "트러플 큰까마귀"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "도시 근교 새 관찰 사건 구역 (사건 진행 중) · Lv.1 · 시간 상시 · 날씨 상시"
   }
  }
 ]

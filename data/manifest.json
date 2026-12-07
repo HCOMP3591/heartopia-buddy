@@ -1,1 +1,6 @@
-{"schema": 1, "dataVersion": 2, "updated": "2026-12-07", "communityData": true}
+{
+ "schema": 1,
+ "dataVersion": 3,
+ "updated": "2026-12-07",
+ "communityData": true
+}

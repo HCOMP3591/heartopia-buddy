@@ -166,6 +166,19 @@ function wireIpc() {
   ipcMain.handle('screen:pickPoint', (_e, hint) => pickPoint(hint));
   ipcMain.handle('guide:show', (_e, payload) => showGuide(payload));
   ipcMain.handle('guide:hide', () => hideGuide());
+  let transcribing = false;
+  ipcMain.handle('audio:transcribe', async (_e, samples) => {
+    if (transcribing) throw new Error('busy');
+    transcribing = true;
+    try {
+      const { transcribe } = require('./transcribe');
+      let last = -1;
+      return await transcribe(samples, (p) => {
+        const pct = Math.floor(p * 100);
+        if (pct !== last) { last = pct; emit('transcribeProgress', { done: pct, total: 100 }); }
+      });
+    } finally { transcribing = false; }
+  });
 }
 
 app.whenReady().then(() => {

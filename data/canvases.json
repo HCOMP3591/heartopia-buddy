@@ -1,0 +1,91 @@
+{
+  "source": "Board and face sizes as published by the MIT-licensed HeartopiaMPPaint project (read from the game).",
+  "groups": [
+    {
+      "id": "board",
+      "names": { "en": "Painting canvas", "ko": "그림 캔버스", "zh": "画布", "ja": "キャンバス" },
+      "items": [
+        { "id": "b-16x9-s", "names": { "en": "16:9 · S" }, "w": 30, "h": 18 },
+        { "id": "b-16x9-m", "names": { "en": "16:9 · M" }, "w": 50, "h": 28 },
+        { "id": "b-16x9-l", "names": { "en": "16:9 · L" }, "w": 100, "h": 56 },
+        { "id": "b-16x9-xl", "names": { "en": "16:9 · XL (book cover)", "ko": "16:9 · XL (책 표지)", "zh": "16:9 · XL（书封面）", "ja": "16:9 · XL（本の表紙）" }, "w": 150, "h": 84 },
+        { "id": "b-4x3-s", "names": { "en": "4:3 · S" }, "w": 30, "h": 24 },
+        { "id": "b-4x3-m", "names": { "en": "4:3 · M" }, "w": 50, "h": 38 },
+        { "id": "b-4x3-l", "names": { "en": "4:3 · L" }, "w": 100, "h": 76 },
+        { "id": "b-4x3-xl", "names": { "en": "4:3 · XL" }, "w": 150, "h": 114 },
+        { "id": "b-1x1-s", "names": { "en": "1:1 · S" }, "w": 30, "h": 30 },
+        { "id": "b-1x1-m", "names": { "en": "1:1 · M" }, "w": 50, "h": 50 },
+        { "id": "b-1x1-l", "names": { "en": "1:1 · L" }, "w": 100, "h": 100 },
+        { "id": "b-1x1-xl", "names": { "en": "1:1 · XL" }, "w": 150, "h": 150 },
+        { "id": "b-3x4-s", "names": { "en": "3:4 · S" }, "w": 24, "h": 30 },
+        { "id": "b-3x4-m", "names": { "en": "3:4 · M" }, "w": 38, "h": 50 },
+        { "id": "b-3x4-l", "names": { "en": "3:4 · L" }, "w": 76, "h": 100 },
+        { "id": "b-3x4-xl", "names": { "en": "3:4 · XL" }, "w": 114, "h": 150 },
+        { "id": "b-9x16-s", "names": { "en": "9:16 · S" }, "w": 18, "h": 30 },
+        { "id": "b-9x16-m", "names": { "en": "9:16 · M" }, "w": 28, "h": 50 },
+        { "id": "b-9x16-l", "names": { "en": "9:16 · L" }, "w": 56, "h": 100 },
+        { "id": "b-9x16-xl", "names": { "en": "9:16 · XL" }, "w": 84, "h": 150 }
+      ]
+    },
+    {
+      "id": "clothing",
+      "names": { "en": "Clothing", "ko": "옷", "zh": "服装", "ja": "服" },
+      "items": [
+        { "id": "c-tshirt-front", "names": { "en": "T-shirt · front", "ko": "티셔츠 · 앞판", "zh": "T恤 · 正面", "ja": "Tシャツ · 前" }, "w": 64, "h": 80 },
+        { "id": "c-tshirt-back", "names": { "en": "T-shirt · back", "ko": "티셔츠 · 뒤판", "zh": "T恤 · 背面", "ja": "Tシャツ · 後ろ" }, "w": 64, "h": 80 },
+        { "id": "c-tshirt-sleeve", "names": { "en": "T-shirt · sleeve", "ko": "티셔츠 · 소매", "zh": "T恤 · 袖子", "ja": "Tシャツ · 袖" }, "w": 64, "h": 48 },
+        { "id": "c-tank-front", "names": { "en": "Tank top · front", "ko": "민소매 · 앞판", "zh": "背心 · 正面", "ja": "タンクトップ · 前" }, "w": 64, "h": 64 },
+        { "id": "c-tank-back", "names": { "en": "Tank top · back", "ko": "민소매 · 뒤판", "zh": "背心 · 背面", "ja": "タンクトップ · 後ろ" }, "w": 64, "h": 64 },
+        { "id": "c-sweat-front", "names": { "en": "Sweatshirt · front", "ko": "맨투맨 · 앞판", "zh": "卫衣 · 正面", "ja": "スウェット · 前" }, "w": 80, "h": 88 },
+        { "id": "c-sweat-back", "names": { "en": "Sweatshirt · back", "ko": "맨투맨 · 뒤판", "zh": "卫衣 · 背面", "ja": "スウェット · 後ろ" }, "w": 80, "h": 88 },
+        { "id": "c-sweat-sleeve", "names": { "en": "Sweatshirt · sleeve", "ko": "맨투맨 · 소매", "zh": "卫衣 · 袖子", "ja": "スウェット · 袖" }, "w": 130, "h": 70 },
+        { "id": "c-dress-front", "names": { "en": "Dress · front", "ko": "원피스 · 앞판", "zh": "连衣裙 · 正面", "ja": "ワンピース · 前" }, "w": 102, "h": 154 },
+        { "id": "c-dress-back", "names": { "en": "Dress · back", "ko": "원피스 · 뒤판", "zh": "连衣裙 · 背面", "ja": "ワンピース · 後ろ" }, "w": 76, "h": 154 },
+        { "id": "c-dress-inner", "names": { "en": "Dress · inner", "ko": "원피스 · 안감", "zh": "连衣裙 · 内衬", "ja": "ワンピース · 内側" }, "w": 168, "h": 102 },
+        { "id": "c-skirt-front", "names": { "en": "Mini skirt · front", "ko": "미니스커트 · 앞판", "zh": "短裙 · 正面", "ja": "ミニスカート · 前" }, "w": 128, "h": 64 },
+        { "id": "c-skirt-back", "names": { "en": "Mini skirt · back", "ko": "미니스커트 · 뒤판", "zh": "短裙 · 背面", "ja": "ミニスカート · 後ろ" }, "w": 128, "h": 64 },
+        { "id": "c-shorts-front", "names": { "en": "Shorts · front", "ko": "반바지 · 앞판", "zh": "短裤 · 正面", "ja": "ショートパンツ · 前" }, "w": 102, "h": 64 },
+        { "id": "c-shorts-back", "names": { "en": "Shorts · back", "ko": "반바지 · 뒤판", "zh": "短裤 · 背面", "ja": "ショートパンツ · 後ろ" }, "w": 102, "h": 64 },
+        { "id": "c-trousers-front", "names": { "en": "Trousers · front", "ko": "긴바지 · 앞판", "zh": "长裤 · 正面", "ja": "ズボン · 前" }, "w": 80, "h": 116 },
+        { "id": "c-trousers-back", "names": { "en": "Trousers · back", "ko": "긴바지 · 뒤판", "zh": "长裤 · 背面", "ja": "ズボン · 後ろ" }, "w": 80, "h": 116 },
+        { "id": "c-bucket-front", "names": { "en": "Bucket hat · front brim", "ko": "버킷햇 · 앞 챙", "zh": "渔夫帽 · 前檐", "ja": "バケットハット · 前つば" }, "w": 126, "h": 78 },
+        { "id": "c-bucket-rear", "names": { "en": "Bucket hat · rear brim", "ko": "버킷햇 · 뒤 챙", "zh": "渔夫帽 · 后檐", "ja": "バケットハット · 後つば" }, "w": 126, "h": 78 },
+        { "id": "c-bucket-crown", "names": { "en": "Bucket hat · crown", "ko": "버킷햇 · 윗부분", "zh": "渔夫帽 · 帽顶", "ja": "バケットハット · クラウン" }, "w": 100, "h": 100 },
+        { "id": "c-cap-front", "names": { "en": "Cap · front", "ko": "캡모자 · 앞", "zh": "棒球帽 · 正面", "ja": "キャップ · 前" }, "w": 54, "h": 60 },
+        { "id": "c-cap-back", "names": { "en": "Cap · back + sides", "ko": "캡모자 · 뒤+옆", "zh": "棒球帽 · 后侧", "ja": "キャップ · 後ろ+横" }, "w": 128, "h": 62 },
+        { "id": "c-cap-brim", "names": { "en": "Cap · brim", "ko": "캡모자 · 챙", "zh": "棒球帽 · 帽檐", "ja": "キャップ · つば" }, "w": 62, "h": 52 },
+        { "id": "c-shoes-upper", "names": { "en": "Shoes · upper", "ko": "신발 · 윗면", "zh": "鞋 · 鞋面", "ja": "靴 · アッパー" }, "w": 100, "h": 90 },
+        { "id": "c-shoes-toe", "names": { "en": "Shoes · toe & laces", "ko": "신발 · 앞코·끈", "zh": "鞋 · 鞋头和鞋带", "ja": "靴 · つま先・紐" }, "w": 120, "h": 60 },
+        { "id": "c-shoes-sole", "names": { "en": "Shoes · sole", "ko": "신발 · 밑창", "zh": "鞋 · 鞋底", "ja": "靴 · ソール" }, "w": 60, "h": 60 },
+        { "id": "c-maryjane-upper", "names": { "en": "Mary Janes · upper", "ko": "메리제인 · 윗면", "zh": "玛丽珍鞋 · 鞋面", "ja": "メリージェーン · アッパー" }, "w": 78, "h": 64 },
+        { "id": "c-maryjane-sole", "names": { "en": "Mary Janes · sole", "ko": "메리제인 · 밑창", "zh": "玛丽珍鞋 · 鞋底", "ja": "メリージェーン · ソール" }, "w": 108, "h": 64 }
+      ]
+    },
+    {
+      "id": "furniture",
+      "names": { "en": "Furniture", "ko": "가구", "zh": "家具", "ja": "家具" },
+      "items": [
+        { "id": "f-sbed-duvet", "names": { "en": "Single bed · duvet top", "ko": "싱글 침대 · 이불 윗면", "zh": "单人床 · 被面", "ja": "シングルベッド · 掛け布団" }, "w": 200, "h": 130 },
+        { "id": "f-sbed-frame", "names": { "en": "Single bed · frame", "ko": "싱글 침대 · 프레임", "zh": "单人床 · 床架", "ja": "シングルベッド · フレーム" }, "w": 200, "h": 98 },
+        { "id": "f-dbed-duvet", "names": { "en": "Double bed · duvet top", "ko": "더블 침대 · 이불 윗면", "zh": "双人床 · 被面", "ja": "ダブルベッド · 掛け布団" }, "w": 256, "h": 128 },
+        { "id": "f-dbed-frame", "names": { "en": "Double bed · frame", "ko": "더블 침대 · 프레임", "zh": "双人床 · 床架", "ja": "ダブルベッド · フレーム" }, "w": 256, "h": 110 },
+        { "id": "f-sofa-back", "names": { "en": "Two-seat sofa · backrest", "ko": "2인 소파 · 등받이", "zh": "双人沙发 · 靠背", "ja": "2人掛けソファ · 背もたれ" }, "w": 200, "h": 110 },
+        { "id": "f-sofa-seat", "names": { "en": "Two-seat sofa · seat", "ko": "2인 소파 · 좌석", "zh": "双人沙发 · 坐垫", "ja": "2人掛けソファ · 座面" }, "w": 200, "h": 110 },
+        { "id": "f-arm-back", "names": { "en": "Armchair · backrest", "ko": "1인 소파 · 등받이", "zh": "单人沙发 · 靠背", "ja": "1人掛けソファ · 背もたれ" }, "w": 60, "h": 60 },
+        { "id": "f-arm-seat", "names": { "en": "Armchair · seat", "ko": "1인 소파 · 좌석", "zh": "单人沙发 · 坐垫", "ja": "1人掛けソファ · 座面" }, "w": 60, "h": 70 },
+        { "id": "f-wardrobe", "names": { "en": "Wardrobe · door", "ko": "옷장 · 문", "zh": "衣柜 · 柜门", "ja": "ワードローブ · 扉" }, "w": 128, "h": 128 },
+        { "id": "f-nightstand", "names": { "en": "Nightstand · surface", "ko": "협탁 · 표면", "zh": "床头柜 · 表面", "ja": "ナイトテーブル · 表面" }, "w": 128, "h": 128 },
+        { "id": "f-lowtable", "names": { "en": "Low table · top", "ko": "좌탁 · 상판", "zh": "矮桌 · 桌面", "ja": "ローテーブル · 天板" }, "w": 128, "h": 128 },
+        { "id": "f-chair-front", "names": { "en": "Chair · backrest front", "ko": "의자 · 등받이 앞", "zh": "椅子 · 靠背正面", "ja": "椅子 · 背もたれ前" }, "w": 54, "h": 28 },
+        { "id": "f-chair-rear", "names": { "en": "Chair · backrest rear", "ko": "의자 · 등받이 뒤", "zh": "椅子 · 靠背背面", "ja": "椅子 · 背もたれ後ろ" }, "w": 54, "h": 28 },
+        { "id": "f-chair-seat", "names": { "en": "Chair · seat", "ko": "의자 · 좌석", "zh": "椅子 · 坐垫", "ja": "椅子 · 座面" }, "w": 54, "h": 54 },
+        { "id": "f-tlamp-front", "names": { "en": "Table lamp · shade front", "ko": "탁상 램프 · 갓 앞", "zh": "台灯 · 灯罩正面", "ja": "テーブルランプ · シェード前" }, "w": 80, "h": 46 },
+        { "id": "f-tlamp-rear", "names": { "en": "Table lamp · shade rear", "ko": "탁상 램프 · 갓 뒤", "zh": "台灯 · 灯罩背面", "ja": "テーブルランプ · シェード後ろ" }, "w": 80, "h": 46 },
+        { "id": "f-tlamp-rim", "names": { "en": "Table lamp · base rim", "ko": "탁상 램프 · 받침", "zh": "台灯 · 底座", "ja": "テーブルランプ · 台座" }, "w": 128, "h": 28 },
+        { "id": "f-flamp-front", "names": { "en": "Floor lamp · shade front", "ko": "스탠드 · 갓 앞", "zh": "落地灯 · 灯罩正面", "ja": "フロアランプ · シェード前" }, "w": 80, "h": 52 },
+        { "id": "f-flamp-rear", "names": { "en": "Floor lamp · shade rear", "ko": "스탠드 · 갓 뒤", "zh": "落地灯 · 灯罩背面", "ja": "フロアランプ · シェード後ろ" }, "w": 80, "h": 52 },
+        { "id": "f-flamp-rim", "names": { "en": "Floor lamp · base rim", "ko": "스탠드 · 받침", "zh": "落地灯 · 底座", "ja": "フロアランプ · 台座" }, "w": 128, "h": 16 }
+      ]
+    }
+  ]
+}

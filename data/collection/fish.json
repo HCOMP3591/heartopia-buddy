@@ -2,1117 +2,1437 @@
  {
   "id": "fish-barbel",
   "names": {
-   "en": "Barbel"
+   "en": "Barbel",
+   "ko": "바벨"
   },
   "how": {
-   "en": "Shallow River · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Shallow River · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "얕은 강 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-european-perch",
   "names": {
-   "en": "European Perch"
+   "en": "European Perch",
+   "ko": "민물배스"
   },
   "how": {
-   "en": "River · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "River · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "강 전체 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-minnow",
   "names": {
-   "en": "Minnow"
+   "en": "Minnow",
+   "ko": "미노우"
   },
   "how": {
-   "en": "Tranquil River · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Tranquil River · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "고요한 강 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-oriental-shrimp",
   "names": {
-   "en": "Oriental Shrimp"
+   "en": "Oriental Shrimp",
+   "ko": "왕새우"
   },
   "how": {
-   "en": "River · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "River · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "강 전체 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-spined-loach",
   "names": {
-   "en": "Spined Loach"
+   "en": "Spined Loach",
+   "ko": "하늘종개"
   },
   "how": {
-   "en": "Giantwood River · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Giantwood River · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "거목 강 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-streber",
   "names": {
-   "en": "Streber"
+   "en": "Streber",
+   "ko": "큰얼룩배스"
   },
   "how": {
-   "en": "Rosy River · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Rosy River · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "노을 강 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-tilapia",
   "names": {
-   "en": "Tilapia"
+   "en": "Tilapia",
+   "ko": "틸라피아"
   },
   "how": {
-   "en": "River · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "River · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "강 전체 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-zander",
   "names": {
-   "en": "Zander"
+   "en": "Zander",
+   "ko": "민물잰더"
   },
   "how": {
-   "en": "Giantwood River · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "Giantwood River · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "거목 강 · Lv.3 · 시간 상시 · 날씨 해/무지개"
   }
  },
  {
   "id": "fish-burbot",
   "names": {
-   "en": "Burbot"
+   "en": "Burbot",
+   "ko": "민물대구"
   },
   "how": {
-   "en": "Tranquil River · Lv.4 · Day, Dusk"
+   "en": "Tranquil River · Lv.4 · Day, Dusk",
+   "ko": "고요한 강 · Lv.4 · 시간 12~24시 · 날씨 상시"
   }
  },
  {
   "id": "fish-common-carp",
   "names": {
-   "en": "Common Carp"
+   "en": "Common Carp",
+   "ko": "유럽잉어"
   },
   "how": {
-   "en": "Rosy River · Lv.4 · Day, Dusk"
+   "en": "Rosy River · Lv.4 · Day, Dusk",
+   "ko": "노을 강 · Lv.4 · 시간 12~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "fish-red-bellied-piranha",
   "names": {
-   "en": "Red-Bellied Piranha"
+   "en": "Red-Bellied Piranha",
+   "ko": "레드벨리피라냐"
   },
   "how": {
-   "en": "Giantwood River · Lv.4 · Day, Dawn, Dusk, Night"
+   "en": "Giantwood River · Lv.4 · Day, Dawn, Dusk, Night",
+   "ko": "거목 강 · Lv.4 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-freshwater-blenny",
   "names": {
-   "en": "Freshwater Blenny"
+   "en": "Freshwater Blenny",
+   "ko": "민물베도라치"
   },
   "how": {
-   "en": "Rosy River · Lv.5 · Day, Dawn, Dusk, Night"
+   "en": "Rosy River · Lv.5 · Day, Dawn, Dusk, Night",
+   "ko": "노을 강 · Lv.5 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-chum-salmon",
   "names": {
-   "en": "Chum Salmon"
+   "en": "Chum Salmon",
+   "ko": "첨연어"
   },
   "how": {
-   "en": "Tranquil River · Lv.6 · Day, Dawn, Dusk, Night"
+   "en": "Tranquil River · Lv.6 · Day, Dawn, Dusk, Night",
+   "ko": "고요한 강 · Lv.6 · 시간 상시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-three-spined-stickleback",
   "names": {
-   "en": "Three-Spined Stickleback"
+   "en": "Three-Spined Stickleback",
+   "ko": "큰가시고기"
   },
   "how": {
-   "en": "Shallow River · Lv.7 · Day, Dawn, Dusk, Night"
+   "en": "Shallow River · Lv.7 · Day, Dawn, Dusk, Night",
+   "ko": "얕은 강 · Lv.7 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "fish-huchen",
   "names": {
-   "en": "Huchen"
+   "en": "Huchen",
+   "ko": "후첸"
   },
   "how": {
-   "en": "Giantwood River · Lv.9 · Day, Dusk, Night"
+   "en": "Giantwood River · Lv.9 · Day, Dusk, Night",
+   "ko": "거목 강 · Lv.9 · 시간 0~6 / 12~24시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-common-bleak",
   "names": {
-   "en": "Common Bleak"
+   "en": "Common Bleak",
+   "ko": "유럽백조어"
   },
   "how": {
-   "en": "Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "호수 전체 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-common-chub",
   "names": {
-   "en": "Common Chub"
+   "en": "Common Chub",
+   "ko": "유럽처브"
   },
   "how": {
-   "en": "Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "호수 전체 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-common-whitefish",
   "names": {
-   "en": "Common Whitefish"
+   "en": "Common Whitefish",
+   "ko": "극지연어"
   },
   "how": {
-   "en": "Onsen Mountain Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Onsen Mountain Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 호수 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-crucian-carp",
   "names": {
-   "en": "Crucian Carp"
+   "en": "Crucian Carp",
+   "ko": "붕어"
   },
   "how": {
-   "en": "Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "근교 호수 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-schneider",
   "names": {
-   "en": "Schneider"
+   "en": "Schneider",
+   "ko": "백조어"
   },
   "how": {
-   "en": "Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Suburban Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "근교 호수 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-tench",
   "names": {
-   "en": "Tench"
+   "en": "Tench",
+   "ko": "텐치"
   },
   "how": {
-   "en": "Forest Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Forest Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "숲속 호수 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-european-smelt",
   "names": {
-   "en": "European Smelt"
+   "en": "European Smelt",
+   "ko": "바다빙어"
   },
   "how": {
-   "en": "Meadow Lake · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Meadow Lake · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "초원 호수 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-largemouth-bass",
   "names": {
-   "en": "Largemouth Bass"
+   "en": "Largemouth Bass",
+   "ko": "큰입배스"
   },
   "how": {
-   "en": "Forest Lake · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Forest Lake · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "숲속 호수 · Lv.4 · 시간 상시 · 날씨 해/무지개"
   }
  },
  {
   "id": "fish-stone-loach",
   "names": {
-   "en": "Stone Loach"
+   "en": "Stone Loach",
+   "ko": "돌마자"
   },
   "how": {
-   "en": "Suburban Lake · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Suburban Lake · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "근교 호수 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-edible-frog",
   "names": {
-   "en": "Edible Frog"
+   "en": "Edible Frog",
+   "ko": "유럽참개구리"
   },
   "how": {
-   "en": "Lake · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "Lake · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "호수 전체 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-european-crayfish",
   "names": {
-   "en": "European Crayfish"
+   "en": "European Crayfish",
+   "ko": "유럽민물가재"
   },
   "how": {
-   "en": "Forest Lake · Lv.3 · Dawn, Dusk, Night"
+   "en": "Forest Lake · Lv.3 · Dawn, Dusk, Night",
+   "ko": "숲속 호수 · Lv.3 · 시간 0~12 / 18~24시 · 날씨 상시"
   }
  },
  {
   "id": "fish-mud-sunfish",
   "names": {
-   "en": "Mud Sunfish"
+   "en": "Mud Sunfish",
+   "ko": "머드개복치"
   },
   "how": {
-   "en": "Forest Lake · Lv.3 · Day, Dawn, Dusk"
+   "en": "Forest Lake · Lv.3 · Day, Dawn, Dusk",
+   "ko": "숲속 호수 · Lv.2 · 시간 6~24시 · 날씨 상시"
   }
  },
  {
   "id": "fish-ruffe",
   "names": {
-   "en": "Ruffe"
+   "en": "Ruffe",
+   "ko": "매화농어"
   },
   "how": {
-   "en": "Onsen Mountain Lake · Lv.3 · Day, Dusk"
+   "en": "Onsen Mountain Lake · Lv.3 · Day, Dusk",
+   "ko": "온천산 호수 · Lv.2 · 시간 12~24시 · 날씨 상시"
   }
  },
  {
   "id": "fish-butterfly-koi",
   "names": {
-   "en": "Butterfly Koi"
+   "en": "Butterfly Koi",
+   "ko": "나비잉어"
   },
   "how": {
-   "en": "Meadow Lake · Lv.4 · Day, Dawn, Dusk, Night"
+   "en": "Meadow Lake · Lv.4 · Day, Dawn, Dusk, Night",
+   "ko": "초원 호수 · Lv.4 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "fish-mussel",
   "names": {
-   "en": "Mussel"
+   "en": "Mussel",
+   "ko": "홍합"
   },
   "how": {
-   "en": "Suburban Lake · Lv.4 · Day, Dawn, Dusk, Night"
+   "en": "Suburban Lake · Lv.4 · Day, Dawn, Dusk, Night",
+   "ko": "근교 호수 · Lv.3 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "fish-river-crab",
   "names": {
-   "en": "River Crab"
+   "en": "River Crab",
+   "ko": "민물게"
   },
   "how": {
-   "en": "Suburban Lake · Lv.4 · Day, Dawn, Dusk, Night"
+   "en": "Suburban Lake · Lv.4 · Day, Dawn, Dusk, Night",
+   "ko": "근교 호수 · Lv.4 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-tadpole",
   "names": {
-   "en": "Tadpole"
+   "en": "Tadpole",
+   "ko": "올챙이"
   },
   "how": {
-   "en": "Onsen Mountain Lake · Lv.4 · Day, Dawn, Dusk, Night"
+   "en": "Onsen Mountain Lake · Lv.4 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 호수 · Lv.3 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "fish-common-rudd",
   "names": {
-   "en": "Common Rudd"
+   "en": "Common Rudd",
+   "ko": "루드"
   },
   "how": {
-   "en": "Suburban Lake · Lv.5 · Day, Dawn, Dusk, Night"
+   "en": "Suburban Lake · Lv.5 · Day, Dawn, Dusk, Night",
+   "ko": "근교 호수 · Lv.5 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-trout",
   "names": {
-   "en": "Trout"
+   "en": "Trout",
+   "ko": "송어"
   },
   "how": {
-   "en": "Meadow Lake · Lv.5 · Dusk, Night"
+   "en": "Meadow Lake · Lv.5 · Dusk, Night",
+   "ko": "초원 호수 · Lv.5 · 시간 0~6 / 18~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "fish-grayling",
   "names": {
-   "en": "Grayling"
+   "en": "Grayling",
+   "ko": "사루기"
   },
   "how": {
-   "en": "Suburban Lake · Lv.6 · Day, Dawn, Dusk, Night"
+   "en": "Suburban Lake · Lv.6 · Day, Dawn, Dusk, Night",
+   "ko": "근교 호수 · Lv.6 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-large-pearl-mussel",
   "names": {
-   "en": "Large Pearl Mussel"
+   "en": "Large Pearl Mussel",
+   "ko": "큰진주조개"
   },
   "how": {
-   "en": "Forest Lake · Lv.6 · Day, Dawn, Dusk, Night"
+   "en": "Forest Lake · Lv.6 · Day, Dawn, Dusk, Night",
+   "ko": "숲속 호수 · Lv.6 · 시간 상시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-mediterranean-killifish",
   "names": {
-   "en": "Mediterranean Killifish"
+   "en": "Mediterranean Killifish",
+   "ko": "줄무늬송사리"
   },
   "how": {
-   "en": "Suburban Lake · Lv.7 · Day, Dusk, Night"
+   "en": "Suburban Lake · Lv.7 · Day, Dusk, Night",
+   "ko": "근교 호수 · Lv.7 · 시간 0~6 / 12~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "fish-mottled-sculpin",
   "names": {
-   "en": "Mottled Sculpin"
+   "en": "Mottled Sculpin",
+   "ko": "둑중개"
   },
   "how": {
-   "en": "Onsen Mountain Lake · Lv.7 · Day, Dawn, Dusk"
+   "en": "Onsen Mountain Lake · Lv.7 · Day, Dawn, Dusk",
+   "ko": "온천산 호수 · Lv.7 · 시간 6~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "fish-blue-european-crayfish",
   "names": {
-   "en": "Blue European Crayfish"
+   "en": "Blue European Crayfish",
+   "ko": "북유럽파란가재"
   },
   "how": {
-   "en": "Forest Lake · Lv.8 · Dusk, Night"
+   "en": "Forest Lake · Lv.8 · Dusk, Night",
+   "ko": "숲속 호수 · Lv.8 · 시간 0~6 / 18~24시 · 날씨 상시"
   }
  },
  {
   "id": "fish-european-mudminnow",
   "names": {
-   "en": "European Mudminnow"
+   "en": "European Mudminnow",
+   "ko": "펄고기"
   },
   "how": {
-   "en": "Suburban Lake · Lv.8 · Dawn, Night"
+   "en": "Suburban Lake · Lv.8 · Dawn, Night",
+   "ko": "근교 호수 · Lv.8 · 시간 0~12시 · 날씨 해/무지개"
   }
  },
  {
   "id": "fish-goldfish",
   "names": {
-   "en": "Goldfish"
+   "en": "Goldfish",
+   "ko": "금붕어"
   },
   "how": {
-   "en": "Meadow Lake · Lv.8 · Day, Dawn, Dusk"
+   "en": "Meadow Lake · Lv.8 · Day, Dawn, Dusk",
+   "ko": "초원 호수 · Lv.8 · 시간 6~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "fish-northern-pike",
   "names": {
-   "en": "Northern Pike"
+   "en": "Northern Pike",
+   "ko": "강꼬치고기"
   },
   "how": {
-   "en": "Suburban Lake · Lv.9 · Dusk, Night"
+   "en": "Suburban Lake · Lv.9 · Dusk, Night",
+   "ko": "근교 호수 · Lv.9 · 시간 0~6 / 18~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "fish-pumpkinseed",
   "names": {
-   "en": "Pumpkinseed"
+   "en": "Pumpkinseed",
+   "ko": "펌프킨시드"
   },
   "how": {
-   "en": "Onsen Mountain Lake · Lv.9 · Day, Dawn, Dusk"
+   "en": "Onsen Mountain Lake · Lv.9 · Day, Dawn, Dusk",
+   "ko": "온천산 호수 · Lv.9 · 시간 6~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "fish-arctic-char",
   "names": {
-   "en": "Arctic Char"
+   "en": "Arctic Char",
+   "ko": "북극곤들매기"
   },
   "how": {
-   "en": "Forest Lake · Lv.10 · Day, Dusk"
+   "en": "Forest Lake · Lv.10 · Day, Dusk",
+   "ko": "숲속 호수 · Lv.10 · 시간 12~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "fish-bluegill",
   "names": {
-   "en": "Bluegill"
+   "en": "Bluegill",
+   "ko": "블루길"
   },
   "how": {
-   "en": "Onsen Mountain Lake · Lv.10 · Dusk, Night"
+   "en": "Onsen Mountain Lake · Lv.10 · Dusk, Night",
+   "ko": "온천산 호수 · Lv.10 · 시간 0~6 / 18~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "fish-wels-catfish",
   "names": {
-   "en": "Wels Catfish"
+   "en": "Wels Catfish",
+   "ko": "유럽메기"
   },
   "how": {
-   "en": "Meadow Lake · Lv.10 · Dusk, Night"
+   "en": "Meadow Lake · Lv.10 · Dusk, Night",
+   "ko": "초원 호수 · Lv.10 · 시간 0~6 / 18~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "fish-asian-arowana",
   "names": {
-   "en": "Asian Arowana"
+   "en": "Asian Arowana",
+   "ko": "골드아로와나"
   },
   "how": {
-   "en": "Meadow Lake · Lv.11 · Dawn, Dusk, Night"
+   "en": "Meadow Lake · Lv.11 · Dawn, Dusk, Night",
+   "ko": "초원 호수 · Lv.11 · 시간 0~12 / 18~24시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-lionhead",
   "names": {
-   "en": "Lionhead"
+   "en": "Lionhead",
+   "ko": "사자머리금붕어"
   },
   "how": {
-   "en": "Onsen Mountain Lake · Lv.11 · Day, Dawn, Dusk, Night"
+   "en": "Onsen Mountain Lake · Lv.11 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 호수 · Lv.11 · 시간 상시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-angelfish",
   "names": {
-   "en": "Angelfish"
+   "en": "Angelfish",
+   "ko": "엔젤피시"
   },
   "how": {
-   "en": "Suburban Lake · Lv.12 · Dusk, Night"
+   "en": "Suburban Lake · Lv.12 · Dusk, Night",
+   "ko": "근교 호수 · Lv.12 · 시간 0~6 / 18~24시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-pink-betta",
   "names": {
-   "en": "Pink Betta"
+   "en": "Pink Betta",
+   "ko": "베타"
   },
   "how": {
-   "en": "Forest Lake · Lv.12 · Day, Dusk"
+   "en": "Forest Lake · Lv.12 · Day, Dusk",
+   "ko": "숲속 호수 · Lv.12 · 시간 12~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "fish-beltfish",
   "names": {
-   "en": "Beltfish"
+   "en": "Beltfish",
+   "ko": "갈치"
   },
   "how": {
-   "en": "Zephyr Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Zephyr Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "잔잔한 바다 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-common-prawn",
   "names": {
-   "en": "Common Prawn"
+   "en": "Common Prawn",
+   "ko": "바다새우"
   },
   "how": {
-   "en": "East Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "East Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "바다 동해 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-sardine",
   "names": {
-   "en": "Sardine"
+   "en": "Sardine",
+   "ko": "정어리"
   },
   "how": {
-   "en": "Ocean · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Ocean · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "바다 전체 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-scad",
   "names": {
-   "en": "Scad"
+   "en": "Scad",
+   "ko": "전갱이"
   },
   "how": {
-   "en": "Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Whale Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "고래 바다 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-sea-bass",
   "names": {
-   "en": "Sea Bass"
+   "en": "Sea Bass",
+   "ko": "배스"
   },
   "how": {
-   "en": "Ocean · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Ocean · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "바다 전체 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-sea-stickleback",
   "names": {
-   "en": "Sea Stickleback"
+   "en": "Sea Stickleback",
+   "ko": "바다가시고기"
   },
   "how": {
-   "en": "Old Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Old Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "바다 구해 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-skipjack-tuna",
   "names": {
-   "en": "Skipjack Tuna"
+   "en": "Skipjack Tuna",
+   "ko": "가다랑어"
   },
   "how": {
-   "en": "Ocean · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Ocean · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "바다 전체 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-atlantic-pygmy-octopus",
   "names": {
-   "en": "Atlantic Pygmy Octopus"
+   "en": "Atlantic Pygmy Octopus",
+   "ko": "대서양난쟁이문어"
   },
   "how": {
-   "en": "Zephyr Sea · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Zephyr Sea · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "잔잔한 바다 · Lv.4 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-false-scad",
   "names": {
-   "en": "False Scad"
+   "en": "False Scad",
+   "ko": "노란전갱이"
   },
   "how": {
-   "en": "Zephyr Sea · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Zephyr Sea · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "잔잔한 바다 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-seahorse",
   "names": {
-   "en": "Seahorse"
+   "en": "Seahorse",
+   "ko": "해마"
   },
   "how": {
-   "en": "Whale Sea · Lv.2 · Day, Dawn, Night"
+   "en": "Whale Sea · Lv.2 · Day, Dawn, Night",
+   "ko": "고래 바다 · Lv.3 · 시간 0~18시 · 날씨 상시"
   }
  },
  {
   "id": "fish-atlantic-salmon",
   "names": {
-   "en": "Atlantic Salmon"
+   "en": "Atlantic Salmon",
+   "ko": "대서양연어"
   },
   "how": {
-   "en": "Whale Sea · Lv.3 · Day, Dusk, Night"
+   "en": "Whale Sea · Lv.3 · Day, Dusk, Night",
+   "ko": "고래 바다 · Lv.4 · 시간 0~6 / 12~24시 · 날씨 상시"
   }
  },
  {
   "id": "fish-clownfish",
   "names": {
-   "en": "Clownfish"
+   "en": "Clownfish",
+   "ko": "흰동가리"
   },
   "how": {
-   "en": "Old Sea · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "Old Sea · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "바다 구해 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-hermit-crab",
   "names": {
-   "en": "Hermit Crab"
+   "en": "Hermit Crab",
+   "ko": "소라게"
   },
   "how": {
-   "en": "East Sea · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "East Sea · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "바다 동해 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-european-plaice",
   "names": {
-   "en": "European Plaice"
+   "en": "European Plaice",
+   "ko": "유럽가자미"
   },
   "how": {
-   "en": "Old Sea · Lv.4 · Dusk, Night"
+   "en": "Old Sea · Lv.4 · Dusk, Night",
+   "ko": "바다 구해 · Lv.4 · 시간 0~6 / 18~24시 · 날씨 상시"
   }
  },
  {
   "id": "fish-goby",
   "names": {
-   "en": "Goby"
+   "en": "Goby",
+   "ko": "망둥어"
   },
   "how": {
-   "en": "East Sea · Lv.4 · Day, Dawn"
+   "en": "East Sea · Lv.4 · Day, Dawn",
+   "ko": "바다 동해 · Lv.4 · 시간 6~18시 · 날씨 상시"
   }
  },
  {
   "id": "fish-rabbit-fish",
   "names": {
-   "en": "Rabbit Fish"
+   "en": "Rabbit Fish",
+   "ko": "대서양은상어"
   },
   "how": {
-   "en": "Ocean · Lv.4 · Day, Dawn, Dusk, Night"
+   "en": "Ocean · Lv.4 · Day, Dawn, Dusk, Night",
+   "ko": "바다 전체 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-atlantic-mackerel",
   "names": {
-   "en": "Atlantic Mackerel"
+   "en": "Atlantic Mackerel",
+   "ko": "대서양고등어"
   },
   "how": {
-   "en": "Whale Sea · Lv.5 · Day, Dusk"
+   "en": "Whale Sea · Lv.5 · Day, Dusk",
+   "ko": "고래 바다 · Lv.5 · 시간 12~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "fish-european-lobster",
   "names": {
-   "en": "European Lobster"
+   "en": "European Lobster",
+   "ko": "유럽가재"
   },
   "how": {
-   "en": "Zephyr Sea · Lv.5 · Dusk, Night"
+   "en": "Zephyr Sea · Lv.5 · Dusk, Night",
+   "ko": "잔잔한 바다 · Lv.5 · 시간 0~6 / 18~24시 · 날씨 상시"
   }
  },
  {
   "id": "fish-puffer-fish",
   "names": {
-   "en": "Puffer Fish"
+   "en": "Puffer Fish",
+   "ko": "복어"
   },
   "how": {
-   "en": "Old Sea · Lv.6 · Day, Dusk"
+   "en": "Old Sea · Lv.6 · Day, Dusk",
+   "ko": "바다 구해 · Lv.6 · 시간 12~24시 · 날씨 상시"
   }
  },
  {
   "id": "fish-tub-gurnard",
   "names": {
-   "en": "Tub Gurnard"
+   "en": "Tub Gurnard",
+   "ko": "등불성대"
   },
   "how": {
-   "en": "East Sea · Lv.6 · Day, Dawn, Dusk, Night"
+   "en": "East Sea · Lv.6 · Day, Dawn, Dusk, Night",
+   "ko": "바다 동해 · Lv.6 · 시간 상시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-blackspot-seabream",
   "names": {
-   "en": "Blackspot Seabream"
+   "en": "Blackspot Seabream",
+   "ko": "검은점돔"
   },
   "how": {
-   "en": "Zephyr Sea · Lv.7 · Dusk, Night"
+   "en": "Zephyr Sea · Lv.7 · Dusk, Night",
+   "ko": "잔잔한 바다 · Lv.7 · 시간 0~6 / 18~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "fish-european-eel",
   "names": {
-   "en": "European Eel"
+   "en": "European Eel",
+   "ko": "유럽장어"
   },
   "how": {
-   "en": "Old Sea · Lv.7 · Day, Dawn, Dusk"
+   "en": "Old Sea · Lv.7 · Day, Dawn, Dusk",
+   "ko": "바다 구해 · Lv.7 · 시간 6~24시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-haddock",
   "names": {
-   "en": "Haddock"
+   "en": "Haddock",
+   "ko": "해덕대구"
   },
   "how": {
-   "en": "East Sea · Lv.8 · Day, Dusk, Night"
+   "en": "East Sea · Lv.8 · Day, Dusk, Night",
+   "ko": "바다 동해 · Lv.8 · 시간 0~6 / 12~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "fish-king-crab",
   "names": {
-   "en": "King Crab"
+   "en": "King Crab",
+   "ko": "킹크랩"
   },
   "how": {
-   "en": "Whale Sea · Lv.8 · Day, Dawn, Dusk"
+   "en": "Whale Sea · Lv.8 · Day, Dawn, Dusk",
+   "ko": "고래 바다 · Lv.8 · 시간 6~24시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-bluefin-tuna",
   "names": {
-   "en": "Bluefin Tuna"
+   "en": "Bluefin Tuna",
+   "ko": "참다랑어"
   },
   "how": {
-   "en": "Zephyr Sea · Lv.9 · Day, Dawn"
+   "en": "Zephyr Sea · Lv.9 · Day, Dawn",
+   "ko": "잔잔한 바다 · Lv.9 · 시간 6~18시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-ocean-sunfish",
   "names": {
-   "en": "Ocean Sunfish"
+   "en": "Ocean Sunfish",
+   "ko": "개복치"
   },
   "how": {
-   "en": "East Sea · Lv.9 · Dawn, Night"
+   "en": "East Sea · Lv.9 · Dawn, Night",
+   "ko": "바다 동해 · Lv.9 · 시간 0~12시 · 날씨 상시"
   }
  },
  {
   "id": "fish-smooth-hammerhead",
   "names": {
-   "en": "Smooth Hammerhead"
+   "en": "Smooth Hammerhead",
+   "ko": "귀상어"
   },
   "how": {
-   "en": "Old Sea · Lv.10 · Dusk, Night"
+   "en": "Old Sea · Lv.10 · Dusk, Night",
+   "ko": "바다 구해 · Lv.10 · 시간 0~6 / 18~24시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-swordfish",
   "names": {
-   "en": "Swordfish"
+   "en": "Swordfish",
+   "ko": "황새치"
   },
   "how": {
-   "en": "Whale Sea · Lv.10 · Day, Dawn"
+   "en": "Whale Sea · Lv.10 · Day, Dawn",
+   "ko": "고래 바다 · Lv.10 · 시간 6~18시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-blackspot-sergeant",
   "names": {
-   "en": "Blackspot Sergeant"
+   "en": "Blackspot Sergeant",
+   "ko": "줄자돔"
   },
   "how": {
-   "en": "Zephyr Sea · Lv.11 · Day, Dusk"
+   "en": "Zephyr Sea · Lv.11 · Day, Dusk",
+   "ko": "잔잔한 바다 · Lv.11 · 시간 12~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "fish-green-sea-turtle",
   "names": {
-   "en": "Green Sea Turtle"
+   "en": "Green Sea Turtle",
+   "ko": "바다거북"
   },
   "how": {
-   "en": "Whale Sea · Lv.12 · Day, Dusk"
+   "en": "Whale Sea · Lv.12 · Day, Dusk",
+   "ko": "고래 바다 · Lv.12 · 시간 12~24시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-mahi-mahi",
   "names": {
-   "en": "Mahi-Mahi"
+   "en": "Mahi-Mahi",
+   "ko": "만새기"
   },
   "how": {
-   "en": "Old Sea · Lv.12 · Day, Dawn"
+   "en": "Old Sea · Lv.12 · Day, Dawn",
+   "ko": "바다 구해 · Lv.12 · 시간 6~18시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-lionfish",
   "names": {
-   "en": "Lionfish"
+   "en": "Lionfish",
+   "ko": "쏠배감펭"
   },
   "how": {
-   "en": "Whale Sea · Lv.13 · Dawn, Night"
+   "en": "Whale Sea · Lv.13 · Dawn, Night",
+   "ko": "고래 바다 · Lv.13 · 시간 0~12시 · 날씨 비/무지개"
   }
  },
  {
   "id": "fish-white-faced-surgeonfish",
   "names": {
-   "en": "White-Faced Surgeonfish"
+   "en": "White-Faced Surgeonfish",
+   "ko": "양쥐돔"
   },
   "how": {
-   "en": "Old Sea · Lv.13 · Day, Dusk, Night"
+   "en": "Old Sea · Lv.13 · Day, Dusk, Night",
+   "ko": "바다 구해 · Lv.13 · 시간 0~6 / 12~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "fish-azure-demoiselle",
   "names": {
-   "en": "Azure Demoiselle"
+   "en": "Azure Demoiselle",
+   "ko": "아주르담셀"
   },
   "how": {
-   "en": "Zephyr Sea · Lv.14 · Day, Dusk"
+   "en": "Zephyr Sea · Lv.14 · Day, Dusk",
+   "ko": "잔잔한 바다 · Lv.14 · 시간 12~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "fish-blue-and-yellow-wrasse",
   "names": {
-   "en": "Blue-and-Yellow Wrasse"
+   "en": "Blue-and-Yellow Wrasse",
+   "ko": "레나르디놀래기"
   },
   "how": {
-   "en": "East Sea · Lv.14 · Day, Dawn, Dusk"
+   "en": "East Sea · Lv.14 · Day, Dawn, Dusk",
+   "ko": "바다 동해 · Lv.14 · 시간 6~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "fish-frostspore-king-crab",
   "names": {
-   "en": "Frostspore King Crab"
+   "en": "Frostspore King Crab",
+   "ko": "얼음 결정 킹크랩"
   },
   "how": {
-   "en": "[EVENT] Frostspore Fish, Old Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Frostspore Fish, Old Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "바다 구해 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-frostspore-ocean-sunfish",
   "names": {
-   "en": "Frostspore Ocean Sunfish"
+   "en": "Frostspore Ocean Sunfish",
+   "ko": "얼음 결정 개복치"
   },
   "how": {
-   "en": "[EVENT] Frostspore Fish, Old Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Frostspore Fish, Old Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "바다 구해 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-frostspore-puffer-fish",
   "names": {
-   "en": "Frostspore Puffer Fish"
+   "en": "Frostspore Puffer Fish",
+   "ko": "얼음 결정 복어"
   },
   "how": {
-   "en": "[EVENT] Frostspore Fish, Old Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Frostspore Fish, Old Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "바다 구해 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-frostspore-seahorse",
   "names": {
-   "en": "Frostspore Seahorse"
+   "en": "Frostspore Seahorse",
+   "ko": "얼음 결정 해마"
   },
   "how": {
-   "en": "[EVENT] Frostspore Fish, Old Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Frostspore Fish, Old Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "바다 구해 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-frostspore-whale-shark",
   "names": {
-   "en": "Frostspore Whale Shark"
+   "en": "Frostspore Whale Shark",
+   "ko": "얼음 결정 고래상어"
   },
   "how": {
-   "en": "[EVENT] Frostspore Fish · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Frostspore Fish · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 얼음 결정 물고기 사건 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-striped-red-mullet",
   "names": {
-   "en": "Striped Red Mullet"
+   "en": "Striped Red Mullet",
+   "ko": "노랑촉수"
   },
   "how": {
-   "en": "[EVENT] Sea Fishing · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Sea Fishing · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "바다낚시 사건 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-anglerfish",
   "names": {
-   "en": "Anglerfish"
+   "en": "Anglerfish",
+   "ko": "아귀"
   },
   "how": {
-   "en": "[EVENT] Sea Fishing · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Sea Fishing · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "바다낚시 사건 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-common-octopus",
   "names": {
-   "en": "Common Octopus"
+   "en": "Common Octopus",
+   "ko": "참문어"
   },
   "how": {
-   "en": "[EVENT] Sea Fishing · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Sea Fishing · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "바다낚시 사건 · Lv.4 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-turbot",
   "names": {
-   "en": "Turbot"
+   "en": "Turbot",
+   "ko": "대문짝넙치"
   },
   "how": {
-   "en": "[EVENT] Sea Fishing · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Sea Fishing · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "바다 전체 · Lv.4 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-european-flying-squid",
   "names": {
-   "en": "European Flying Squid"
+   "en": "European Flying Squid",
+   "ko": "유럽날오징어"
   },
   "how": {
-   "en": "[EVENT] Sea Fishing · Lv.5 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Sea Fishing · Lv.5 · Day, Dawn, Dusk, Night",
+   "ko": "바다낚시 사건 · Lv.5 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-nursehound",
   "names": {
-   "en": "Nursehound"
+   "en": "Nursehound",
+   "ko": "두툽상어"
   },
   "how": {
-   "en": "[EVENT] Sea Fishing · Lv.6 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Sea Fishing · Lv.6 · Day, Dawn, Dusk, Night",
+   "ko": "바다낚시 사건 · Lv.6 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-giant-oarfish",
   "names": {
-   "en": "Giant Oarfish"
+   "en": "Giant Oarfish",
+   "ko": "산갈치"
   },
   "how": {
-   "en": "[EVENT] Sea Fishing · Lv.7 · Day, Dawn"
+   "en": "[EVENT] Sea Fishing · Lv.7 · Day, Dawn",
+   "ko": "바다낚시 사건 · Lv.7 · 시간 6~18시 · 날씨 상시"
   }
  },
  {
   "id": "fish-golden-king-crab",
   "names": {
-   "en": "Golden King Crab"
+   "en": "Golden King Crab",
+   "ko": "황금 킹크랩"
   },
   "how": {
-   "en": "[EVENT] Sea Fishing · Lv.8 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Sea Fishing · Lv.8 · Day, Dawn, Dusk, Night",
+   "ko": "바다낚시 사건 · Lv.8 · 시간 상시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-moonfish",
   "names": {
-   "en": "Moonfish"
+   "en": "Moonfish",
+   "ko": "붉은개복치"
   },
   "how": {
-   "en": "[EVENT] Sea Fishing · Lv.9 · Dusk, Night"
+   "en": "[EVENT] Sea Fishing · Lv.9 · Dusk, Night",
+   "ko": "바다낚시 사건 · Lv.9 · 시간 0~6 / 18~24시 · 날씨 상시"
   }
  },
  {
   "id": "fish-shortfin-mako-shark",
   "names": {
-   "en": "Shortfin Mako Shark"
+   "en": "Shortfin Mako Shark",
+   "ko": "청상아리"
   },
   "how": {
-   "en": "[EVENT] Sea Fishing · Lv.10 · Day, Dawn"
+   "en": "[EVENT] Sea Fishing · Lv.10 · Day, Dawn",
+   "ko": "바다낚시 사건 · Lv.10 · 시간 6~18시 · 날씨 무지개"
   }
  },
  {
   "id": "fish-whale-shark",
   "names": {
-   "en": "Whale Shark"
+   "en": "Whale Shark",
+   "ko": "고래상어"
   },
   "how": {
-   "en": "[EVENT] Sea Fishing · Lv.11 · Dawn, Dusk, Night"
+   "en": "[EVENT] Sea Fishing · Lv.11 · Dawn, Dusk, Night",
+   "ko": "바다낚시 사건 · Lv.11 · 시간 0~12 / 18~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "fish-moon-jelly",
   "names": {
-   "en": "Moon Jelly"
+   "en": "Moon Jelly",
+   "ko": "해파리"
   },
   "how": {
-   "en": "[EVENT] Sea Fishing · Lv.12 · Day, Dusk, Night"
+   "en": "[EVENT] Sea Fishing · Lv.12 · Day, Dusk, Night",
+   "ko": "바다낚시 사건 · Lv.12 · 시간 0~6 / 12~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "fish-japanese-flying-squid",
   "names": {
-   "en": "Japanese Flying Squid"
+   "en": "Japanese Flying Squid",
+   "ko": "살오징어"
   },
   "how": {
-   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "고래 바다 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-firefly-squid",
   "names": {
-   "en": "Firefly Squid"
+   "en": "Firefly Squid",
+   "ko": "매오징어"
   },
   "how": {
-   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "고래 바다 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-sea-slug",
   "names": {
-   "en": "Sea Slug"
+   "en": "Sea Slug",
+   "ko": "갯민숭달팽이"
   },
   "how": {
-   "en": "[EVENT] Call of Whales, Neritic Shoal Event · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Call of Whales, Neritic Shoal Event · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 연해 물고기 떼 사건 (2단계) · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-mandarin-fish",
   "names": {
-   "en": "Mandarin Fish"
+   "en": "Mandarin Fish",
+   "ko": "만다린피시"
   },
   "how": {
-   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "고래 바다 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-oliver-ridley-turtle",
   "names": {
-   "en": "Oliver Ridley Turtle"
+   "en": "Oliver Ridley Turtle",
+   "ko": "올리브바다거북"
   },
   "how": {
-   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "고래 바다 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-flatback-turtle",
   "names": {
-   "en": "Flatback Turtle"
+   "en": "Flatback Turtle",
+   "ko": "납작등바다거북"
   },
   "how": {
-   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "고래 바다 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-scallop",
   "names": {
-   "en": "Scallop"
+   "en": "Scallop",
+   "ko": "가리비"
   },
   "how": {
-   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Call of Whales, Whale Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "고래 바다 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-black-garfish",
   "names": {
-   "en": "Black Garfish"
+   "en": "Black Garfish",
+   "ko": "검은 얼룩 가아피쉬"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲속 호수 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-brown-garfish",
   "names": {
-   "en": "Brown Garfish"
+   "en": "Brown Garfish",
+   "ko": "갈색 얼룩 가아피쉬"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲속 호수 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-golden-garfish",
   "names": {
-   "en": "Golden Garfish"
+   "en": "Golden Garfish",
+   "ko": "황금 가아피쉬"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "이벤트: 가아피쉬 사건 (추가 단계) · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-pale-gold-garfish",
   "names": {
-   "en": "Pale Gold Garfish"
+   "en": "Pale Gold Garfish",
+   "ko": "연금색 가아피쉬"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲속 호수 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-silver-garfish",
   "names": {
-   "en": "Silver Garfish"
+   "en": "Silver Garfish",
+   "ko": "은색 가아피쉬"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲속 호수 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-blue-brick-clownfish",
   "names": {
-   "en": "Blue Brick Clownfish"
+   "en": "Blue Brick Clownfish",
+   "ko": "파란색 브릭 흰동가리"
   },
   "how": {
-   "en": "East Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "East Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "바다 동해 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-colorful-brick-clownfish",
   "names": {
-   "en": "Colorful Brick Clownfish"
+   "en": "Colorful Brick Clownfish",
+   "ko": "오색 브릭 흰동가리"
   },
   "how": {
-   "en": "Special Brick Fish Event · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Special Brick Fish Event · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 특수 브릭 물고기 사건 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-director-common-octopus-w-cinnamon-hat",
   "names": {
-   "en": "Director Common Octopus w/ Cinnamon Hat"
+   "en": "Director Common Octopus w/ Cinnamon Hat",
+   "ko": "갈색 감독 참문어"
   },
   "how": {
-   "en": "Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Whale Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "고래 바다 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-director-common-octopus-w-patterned-hat",
   "names": {
-   "en": "Director Common Octopus w/ Patterned Hat"
+   "en": "Director Common Octopus w/ Patterned Hat",
+   "ko": "꽃무늬 감독 참문어"
   },
   "how": {
-   "en": "[EVENT] Octo Entertainment · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Octo Entertainment · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "바다 문어 엔터테인먼트 사건 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-director-pygmy-octopus-w-brown-hat",
   "names": {
-   "en": "Director Pygmy Octopus w/ Brown Hat"
+   "en": "Director Pygmy Octopus w/ Brown Hat",
+   "ko": "갈색 감독 난쟁이문어"
   },
   "how": {
-   "en": "Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Whale Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "고래 바다 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-director-pygmy-octopus-w-cyan-hat",
   "names": {
-   "en": "Director Pygmy Octopus w/ Cyan Hat"
+   "en": "Director Pygmy Octopus w/ Cyan Hat",
+   "ko": "청록색 감독 난쟁이문어"
   },
   "how": {
-   "en": "Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Whale Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "고래 바다 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-director-pygmy-octopus-w-navy-hat",
   "names": {
-   "en": "Director Pygmy Octopus w/ Navy Hat"
+   "en": "Director Pygmy Octopus w/ Navy Hat",
+   "ko": "감청색 감독 난쟁이문어"
   },
   "how": {
-   "en": "Whale Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Whale Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "고래 바다 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-green-brick-clownfish",
   "names": {
-   "en": "Green Brick Clownfish"
+   "en": "Green Brick Clownfish",
+   "ko": "청록색 브릭 흰동가리"
   },
   "how": {
-   "en": "East Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "East Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "바다 동해 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-purple-brick-clownfish",
   "names": {
-   "en": "Purple Brick Clownfish"
+   "en": "Purple Brick Clownfish",
+   "ko": "보라색 브릭 흰동가리"
   },
   "how": {
-   "en": "East Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "East Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "바다 동해 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "fish-red-brick-clownfish",
   "names": {
-   "en": "Red Brick Clownfish"
+   "en": "Red Brick Clownfish",
+   "ko": "빨간색 브릭 흰동가리"
   },
   "how": {
-   "en": "East Sea · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "East Sea · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "바다 동해 · Lv.1 · 시간 상시 · 날씨 상시"
   }
+ },
+ {
+  "id": "fish-common-cuttlefish",
+  "names": {
+   "en": "Common Cuttlefish",
+   "ko": "참갑오징어"
+  },
+  "how": {
+   "en": "Old Sea · Lv.1",
+   "ko": "바다 구해 · Lv.1 · 시간 상시 · 날씨 상시"
+  },
+  "verified": false
+ },
+ {
+  "id": "fish-tiger-cuttlefish",
+  "names": {
+   "en": "Tiger Cuttlefish",
+   "ko": "호랑무늬갑오징어"
+  },
+  "how": {
+   "en": "Old Sea · Lv.1",
+   "ko": "바다 구해 · Lv.1 · 시간 상시 · 날씨 상시"
+  },
+  "verified": false
+ },
+ {
+  "id": "fish-iron-cuttlefish",
+  "names": {
+   "en": "Iron Cuttlefish",
+   "ko": "쇠갑오징어"
+  },
+  "how": {
+   "en": "Old Sea · Lv.1",
+   "ko": "바다 구해 · Lv.1 · 시간 상시 · 날씨 상시"
+  },
+  "verified": false
+ },
+ {
+  "id": "fish-blue-clione",
+  "names": {
+   "en": "Blue Clione",
+   "ko": "푸른빛 클리오네"
+  },
+  "how": {
+   "en": "Old Sea · Lv.1",
+   "ko": "바다 구해 · Lv.1 · 시간 상시 · 날씨 상시"
+  },
+  "verified": false
+ },
+ {
+  "id": "fish-green-clione",
+  "names": {
+   "en": "Green Clione",
+   "ko": "초록빛 클리오네"
+  },
+  "how": {
+   "en": "Old Sea · Lv.1",
+   "ko": "바다 구해 · 낚시 사건 2단계 · Lv.1 · 시간 상시 · 날씨 상시"
+  },
+  "verified": false
+ },
+ {
+  "id": "fish-purple-clione",
+  "names": {
+   "en": "Purple Clione",
+   "ko": "보랏빛 클리오네"
+  },
+  "how": {
+   "en": "Old Sea · Lv.1",
+   "ko": "바다 구해 · 낚시 사건 2단계 · Lv.1 · 시간 상시 · 날씨 상시"
+  },
+  "verified": false
  }
 ]

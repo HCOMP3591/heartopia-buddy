@@ -14,9 +14,13 @@ function buildDrawSequence(groups, rect, colorPos, opts = {}) {
   for (const grp of groups) {
     const p = colorPos[grp.color];
     if (!p) throw new Error(`No position set for colour ${grp.color}`);
-    at(0, { action: 'move', x: p.x, y: p.y });
-    at(1, { action: 'down' }); at(41, { action: 'up' });
-    T += 200;
+    // A colour can need several clicks (e.g. palette group tab, then shade slot).
+    for (const q of Array.isArray(p) ? p : [p]) {
+      if (!q) throw new Error(`No position set for colour ${grp.color}`);
+      at(0, { action: 'move', x: q.x, y: q.y });
+      at(1, { action: 'down' }); at(41, { action: 'up' });
+      T += 200;
+    }
     if (!drag) {
       for (const cell of grp.cells) {
         const c = center(cell);

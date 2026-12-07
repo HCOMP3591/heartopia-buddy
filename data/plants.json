@@ -1,164 +1,482 @@
 [
  {
-  "id": "plant-avocado",
+  "id": "plant-potatoes",
   "names": {
-   "en": "Avocado"
+   "en": "Potatoes",
+   "ko": "감자"
   },
+  "kind": "crop",
   "how": {
-   "en": "Fruit · Long"
+   "en": "Crop · Lv.1 · grows 60m · seed 30g · sells 90g",
+   "ko": "작물 · Lv.1 · 성장 60분 · 씨앗 30골드 · 판매 90골드"
   }
  },
  {
-  "id": "plant-cacao-bean",
+  "id": "plant-physalis",
   "names": {
-   "en": "Cacao Bean"
+   "en": "Physalis",
+   "ko": "꽈리"
   },
+  "kind": "crop",
   "how": {
-   "en": "Specialty · Medium"
-  }
- },
- {
-  "id": "plant-carrot",
-  "names": {
-   "en": "Carrot"
-  },
-  "how": {
-   "en": "Vegetable · Medium"
-  }
- },
- {
-  "id": "plant-corn",
-  "names": {
-   "en": "Corn"
-  },
-  "how": {
-   "en": "Grain · Long"
-  }
- },
- {
-  "id": "plant-eggplant",
-  "names": {
-   "en": "Eggplant"
-  },
-  "how": {
-   "en": "Vegetable · Medium"
-  }
- },
- {
-  "id": "plant-grape",
-  "names": {
-   "en": "Grape"
-  },
-  "how": {
-   "en": "Fruit · Long"
+   "en": "Event: Night Fortune Fair · Crop · Lv.1 · grows 15m · seed: event · sells 30g",
+   "ko": "이벤트: 밤의 점술회 · 작물 · Lv.1 · 성장 15분 · 씨앗: 이벤트 · 판매 30골드"
   }
  },
  {
   "id": "plant-lemon-verbena",
   "names": {
-   "en": "Lemon Verbena"
+   "en": "Lemon Verbena",
+   "ko": "레몬 버베나"
   },
+  "kind": "crop",
   "how": {
-   "en": "Herb · Quick"
-  }
- },
- {
-  "id": "plant-lettuce",
-  "names": {
-   "en": "Lettuce"
-  },
-  "how": {
-   "en": "Vegetable · Long"
-  }
- },
- {
-  "id": "plant-paddy",
-  "names": {
-   "en": "Paddy"
-  },
-  "how": {
-   "en": "Grain · Quick"
-  }
- },
- {
-  "id": "plant-pineapple",
-  "names": {
-   "en": "Pineapple"
-  },
-  "how": {
-   "en": "Fruit · Quick"
-  }
- },
- {
-  "id": "plant-potatoes",
-  "names": {
-   "en": "Potatoes"
-  },
-  "how": {
-   "en": "Vegetable · Quick"
+   "en": "Event: Modular Streets · Crop · Lv.1 · grows 15m · seed 10g · sells 30g",
+   "ko": "이벤트: 블록 시가지 · 작물 · Lv.1 · 성장 15분 · 씨앗 10골드 · 판매 30골드"
   }
  },
  {
   "id": "plant-romaine-lettuce",
   "names": {
-   "en": "Romaine Lettuce"
+   "en": "Romaine Lettuce",
+   "ko": "로메인"
   },
+  "kind": "crop",
   "how": {
-   "en": "Vegetable · Quick"
-  }
- },
- {
-  "id": "plant-starfruit",
-  "names": {
-   "en": "Starfruit"
-  },
-  "how": {
-   "en": "Call of Whales · Quick"
-  }
- },
- {
-  "id": "plant-strawberry",
-  "names": {
-   "en": "Strawberry"
-  },
-  "how": {
-   "en": "Fruit · Medium"
-  }
- },
- {
-  "id": "plant-tea-leaf",
-  "names": {
-   "en": "Tea Leaf"
-  },
-  "how": {
-   "en": "Herb · Quick"
-  }
- },
- {
-  "id": "plant-tomato",
-  "names": {
-   "en": "Tomato"
-  },
-  "how": {
-   "en": "Vegetable · Quick"
-  }
- },
- {
-  "id": "plant-wheat",
-  "names": {
-   "en": "Wheat"
-  },
-  "how": {
-   "en": "Grain · Medium"
+   "en": "Event: Dreamlight Cinematics · Crop · Lv.1 · grows 15m · seed 10g · sells 30g",
+   "ko": "이벤트: 꿈의 명암 · 작물 · Lv.1 · 성장 15분 · 씨앗 10골드 · 판매 30골드"
   }
  },
  {
   "id": "plant-white-radish",
   "names": {
-   "en": "White Radish"
+   "en": "White Radish",
+   "ko": "무"
   },
+  "kind": "crop",
   "how": {
-   "en": "Vegetable · Quick"
+   "en": "Event: Winter Frost Season · Crop · Lv.1 · grows 15m · seed 10g · sells 30g",
+   "ko": "이벤트: 빙설 시즌 · 작물 · Lv.1 · 성장 15분 · 씨앗 10골드 · 판매 30골드"
+  }
+ },
+ {
+  "id": "plant-paddy",
+  "names": {
+   "en": "Paddy",
+   "ko": "벼"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Crop · Lv.1 · grows 20m · seed 12g · sells 37g",
+   "ko": "작물 · Lv.1 · 성장 20분 · 씨앗 12골드 · 판매 37골드"
+  }
+ },
+ {
+  "id": "plant-prickly-pear",
+  "names": {
+   "en": "Prickly Pear Cactus",
+   "ko": "보검 선인장"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Event: Call of the Wild · Crop · Lv.1 · grows 15m · seed 10g · sells 30g",
+   "ko": "이벤트: 원시의 부름 · 작물 · Lv.1 · 성장 15분 · 씨앗 10골드 · 판매 30골드"
+  }
+ },
+ {
+  "id": "plant-starfruit",
+  "names": {
+   "en": "Starfruit",
+   "ko": "스타프루트"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Event: Call of Whales · Crop · Lv.1 · grows 15m · seed 10g · sells 30g",
+   "ko": "이벤트: 고래 탐사 시즌 · 작물 · Lv.1 · 성장 15분 · 씨앗 10골드 · 판매 30골드"
+  }
+ },
+ {
+  "id": "plant-tomato",
+  "names": {
+   "en": "Tomato",
+   "ko": "토마토"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Crop · Lv.1 · grows 15m · seed 10g · sells 30g",
+   "ko": "작물 · Lv.1 · 성장 15분 · 씨앗 10골드 · 판매 30골드"
+  }
+ },
+ {
+  "id": "plant-pumpkin",
+  "names": {
+   "en": "Pumpkin",
+   "ko": "호박"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Crop · Lv.1 · grows 15m · seed 10g · sells 30g",
+   "ko": "작물 · Lv.1 · 성장 15분 · 씨앗 10골드 · 판매 30골드"
+  }
+ },
+ {
+  "id": "plant-wheat",
+  "names": {
+   "en": "Wheat",
+   "ko": "밀"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Crop · Lv.2 · grows 4h · seed 95g · sells 285g",
+   "ko": "작물 · Lv.2 · 성장 4시간 · 씨앗 95골드 · 판매 285골드"
+  }
+ },
+ {
+  "id": "plant-lettuce",
+  "names": {
+   "en": "Lettuce",
+   "ko": "양상추"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Crop · Lv.3 · grows 8h · seed 145g · sells 435g",
+   "ko": "작물 · Lv.3 · 성장 8시간 · 씨앗 145골드 · 판매 435골드"
+  }
+ },
+ {
+  "id": "plant-pineapple",
+  "names": {
+   "en": "Pineapple",
+   "ko": "파인애플"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Crop · Lv.4 · grows 30m · seed 15g · sells 52g",
+   "ko": "작물 · Lv.4 · 성장 30분 · 씨앗 15골드 · 판매 52골드"
+  }
+ },
+ {
+  "id": "plant-carrot",
+  "names": {
+   "en": "Carrot",
+   "ko": "당근"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Crop · Lv.5 · grows 2h · seed 50g · sells 155g",
+   "ko": "작물 · Lv.5 · 성장 2시간 · 씨앗 50골드 · 판매 155골드"
+  }
+ },
+ {
+  "id": "plant-strawberry",
+  "names": {
+   "en": "Strawberry",
+   "ko": "딸기"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Crop · Lv.6 · grows 6h · seed 125g · sells 375g",
+   "ko": "작물 · Lv.6 · 성장 6시간 · 씨앗 125골드 · 판매 375골드"
+  }
+ },
+ {
+  "id": "plant-corn",
+  "names": {
+   "en": "Corn",
+   "ko": "옥수수"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Crop · Lv.6 · grows 12h · seed 170g · sells 515g",
+   "ko": "작물 · Lv.6 · 성장 12시간 · 씨앗 170골드 · 판매 515골드"
+  }
+ },
+ {
+  "id": "plant-grape",
+  "names": {
+   "en": "Grape",
+   "ko": "포도"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Crop · Lv.7 · grows 10h · seed 160g · sells 480g",
+   "ko": "작물 · Lv.7 · 성장 10시간 · 씨앗 160골드 · 판매 480골드"
+  }
+ },
+ {
+  "id": "plant-eggplant",
+  "names": {
+   "en": "Eggplant",
+   "ko": "가지"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Crop · Lv.8 · grows 7h · seed 135g · sells 406g",
+   "ko": "작물 · Lv.8 · 성장 7시간 · 씨앗 135골드 · 판매 406골드"
+  }
+ },
+ {
+  "id": "plant-tea-leaf",
+  "names": {
+   "en": "Tea Leaf",
+   "ko": "찻잎"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Crop · Lv.11 · grows 45m · seed 25g · sells 75g",
+   "ko": "작물 · Lv.11 · 성장 45분 · 씨앗 25골드 · 판매 75골드"
+  }
+ },
+ {
+  "id": "plant-cacao-bean",
+  "names": {
+   "en": "Cacao Bean",
+   "ko": "카카오"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Crop · Lv.12 · grows 5h · seed 110g · sells 330g",
+   "ko": "작물 · Lv.12 · 성장 5시간 · 씨앗 110골드 · 판매 330골드"
+  }
+ },
+ {
+  "id": "plant-avocado",
+  "names": {
+   "en": "Avocado",
+   "ko": "아보카도"
+  },
+  "kind": "crop",
+  "how": {
+   "en": "Crop · Lv.13 · grows 13h · seed 180g · sells 540g",
+   "ko": "작물 · Lv.13 · 성장 13시간 · 씨앗 180골드 · 판매 540골드"
+  }
+ },
+ {
+  "id": "plant-flower-leucadendron",
+  "names": {
+   "en": "Leucadendron",
+   "ko": "루카덴드론"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Event: Call of the Wild · Flower · Lv.1 · grows 1d · seed 30g · sells 125g",
+   "ko": "이벤트: 원시의 부름 · 꽃 · Lv.1 · 성장 1일 · 씨앗 30골드 · 판매 125골드"
+  }
+ },
+ {
+  "id": "plant-flower-red-spider-lily",
+  "names": {
+   "en": "Red Spider Lily",
+   "ko": "만주사화"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Event: Night Fortune Fair · Flower · Lv.1 · grows 1d · seed: event · sells 125g",
+   "ko": "이벤트: 밤의 점술회 · 꽃 · Lv.1 · 성장 1일 · 씨앗: 이벤트 · 판매 125골드"
+  }
+ },
+ {
+  "id": "plant-flower-dandelion",
+  "names": {
+   "en": "Dandelion",
+   "ko": "민들레"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Event: Dreamlight Cinematics · Flower · Lv.1 · grows 1d · seed 30g · sells 125g",
+   "ko": "이벤트: 꿈의 명암 · 꽃 · Lv.1 · 성장 1일 · 씨앗 30골드 · 판매 125골드"
+  }
+ },
+ {
+  "id": "plant-flower-brick-flower",
+  "names": {
+   "en": "Brick Flower",
+   "ko": "브릭 꽃"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Event: Modular Streets · Flower · Lv.1 · grows 1d · seed 30g · sells 125g",
+   "ko": "이벤트: 블록 시가지 · 꽃 · Lv.1 · 성장 1일 · 씨앗 30골드 · 판매 125골드"
+  }
+ },
+ {
+  "id": "plant-flower-daffodil",
+  "names": {
+   "en": "Daffodil",
+   "ko": "수선화"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Event: Call of Whales · Flower · Lv.1 · grows 1d · seed 30g · sells 125g",
+   "ko": "이벤트: 고래 탐사 시즌 · 꽃 · Lv.1 · 성장 1일 · 씨앗 30골드 · 판매 125골드"
+  }
+ },
+ {
+  "id": "plant-flower-himalayan-blue-poppy",
+  "names": {
+   "en": "Himalayan Blue Poppy",
+   "ko": "히말라야양귀비"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Event: Winter Frost Season · Flower · Lv.1 · grows 1d · seed 100g · sells 100g",
+   "ko": "이벤트: 빙설 시즌 · 꽃 · Lv.1 · 성장 1일 · 씨앗 100골드 · 판매 100골드"
+  }
+ },
+ {
+  "id": "plant-flower-daisy",
+  "names": {
+   "en": "Daisy",
+   "ko": "데이지"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Flower · Lv.3 · grows 18h · seed 30g · sells 100g",
+   "ko": "꽃 · Lv.3 · 성장 18시간 · 씨앗 30골드 · 판매 100골드"
+  }
+ },
+ {
+  "id": "plant-flower-pansy",
+  "names": {
+   "en": "Pansy",
+   "ko": "팬지"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Flower · Lv.4 · grows 18h · seed 30g · sells 100g",
+   "ko": "꽃 · Lv.4 · 성장 18시간 · 씨앗 30골드 · 판매 100골드"
+  }
+ },
+ {
+  "id": "plant-flower-poppy",
+  "names": {
+   "en": "Poppy",
+   "ko": "꽃양귀비"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Flower · Lv.5 · grows 1d · seed 60g · sells 185g",
+   "ko": "꽃 · Lv.5 · 성장 1일 · 씨앗 60골드 · 판매 185골드"
+  }
+ },
+ {
+  "id": "plant-flower-anthurium",
+  "names": {
+   "en": "Anthurium",
+   "ko": "안스리움"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Flower · Lv.5 · grows 1d · seed 60g · sells 185g",
+   "ko": "꽃 · Lv.5 · 성장 1일 · 씨앗 60골드 · 판매 185골드"
+  }
+ },
+ {
+  "id": "plant-flower-morning-glory",
+  "names": {
+   "en": "Morning Glory",
+   "ko": "나팔꽃"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Flower · Lv.6 · grows 1d 6h · seed 90g · sells 250g",
+   "ko": "꽃 · Lv.6 · 성장 1일 6시간 · 씨앗 90골드 · 판매 250골드"
+  }
+ },
+ {
+  "id": "plant-flower-calla-lily",
+  "names": {
+   "en": "Calla Lily",
+   "ko": "칼라"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Flower · Lv.6 · grows 1d 6h · seed 90g · sells 250g",
+   "ko": "꽃 · Lv.6 · 성장 1일 6시간 · 씨앗 90골드 · 판매 250골드"
+  }
+ },
+ {
+  "id": "plant-flower-carnation",
+  "names": {
+   "en": "Carnation",
+   "ko": "카네이션"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Flower · Lv.7 · grows 1d 6h · seed 120g · sells 305g",
+   "ko": "꽃 · Lv.7 · 성장 1일 6시간 · 씨앗 120골드 · 판매 305골드"
+  }
+ },
+ {
+  "id": "plant-flower-tulip",
+  "names": {
+   "en": "Tulip",
+   "ko": "튤립"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Flower · Lv.8 · grows 2d · seed 150g · sells 330g",
+   "ko": "꽃 · Lv.8 · 성장 2일 · 씨앗 150골드 · 판매 330골드"
+  }
+ },
+ {
+  "id": "plant-flower-lily",
+  "names": {
+   "en": "Lily",
+   "ko": "백합"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Flower · Lv.9 · grows 2d · seed 200g · sells 415g",
+   "ko": "꽃 · Lv.9 · 성장 2일 · 씨앗 200골드 · 판매 415골드"
+  }
+ },
+ {
+  "id": "plant-flower-rose",
+  "names": {
+   "en": "Rose",
+   "ko": "장미"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Flower · Lv.10 · grows 3d · seed 300g · sells 485g",
+   "ko": "꽃 · Lv.10 · 성장 3일 · 씨앗 300골드 · 판매 485골드"
+  }
+ },
+ {
+  "id": "plant-flower-hyacinth",
+  "names": {
+   "en": "Hyacinth",
+   "ko": "히아신스"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Flower · Lv.11 · grows 3d · seed 300g · sells 330g",
+   "ko": "꽃 · Lv.11 · 성장 3일 · 씨앗 300골드 · 판매 330골드"
+  }
+ },
+ {
+  "id": "plant-flower-moth-orchid",
+  "names": {
+   "en": "Moth Orchid",
+   "ko": "호접란"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Flower · Lv.12 · grows 3d · seed 300g · sells 765g",
+   "ko": "꽃 · Lv.12 · 성장 3일 · 씨앗 300골드 · 판매 765골드"
+  }
+ },
+ {
+  "id": "plant-flower-geranium",
+  "names": {
+   "en": "Geranium",
+   "ko": "제라늄"
+  },
+  "kind": "flower",
+  "how": {
+   "en": "Flower · Lv.13 · grows 3d · seed 300g · sells 765g",
+   "ko": "꽃 · Lv.13 · 성장 3일 · 씨앗 300골드 · 판매 765골드"
   }
  }
 ]

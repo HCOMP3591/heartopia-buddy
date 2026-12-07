@@ -14,6 +14,7 @@ function readBundleFromDir(dir) {
     pianoLayouts: readJson(path.join(dir, 'piano-layouts.json')),
     palettes: readJson(path.join(dir, 'palette.json')),
     dailyTasks: readJson(path.join(dir, 'daily-tasks.json')),
+    canvases: fs.existsSync(path.join(dir, 'canvases.json')) ? readJson(path.join(dir, 'canvases.json')) : { groups: [] },
     collections: {},
     i18n: {},
   };

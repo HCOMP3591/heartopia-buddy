@@ -1,15 +1,24 @@
 [
   {
-    "id": "placeholder-cozy-24",
-    "name": "Placeholder palette (replace with the in-game colours)",
-    "verified": false,
-    "colors": [
-      {"id":"c01","hex":"#ffffff"},{"id":"c02","hex":"#2b2b2b"},{"id":"c03","hex":"#8a8a8a"},{"id":"c04","hex":"#d9d9d9"},
-      {"id":"c05","hex":"#ff6b6b"},{"id":"c06","hex":"#ff9e9e"},{"id":"c07","hex":"#ff9f43"},{"id":"c08","hex":"#ffd166"},
-      {"id":"c09","hex":"#fff1a8"},{"id":"c10","hex":"#b5e48c"},{"id":"c11","hex":"#52b788"},{"id":"c12","hex":"#2d6a4f"},
-      {"id":"c13","hex":"#a8e6e0"},{"id":"c14","hex":"#4cc9f0"},{"id":"c15","hex":"#4361ee"},{"id":"c16","hex":"#1d3557"},
-      {"id":"c17","hex":"#cdb4db"},{"id":"c18","hex":"#9b5de5"},{"id":"c19","hex":"#ffc8dd"},{"id":"c20","hex":"#f15bb5"},
-      {"id":"c21","hex":"#f2d7b6"},{"id":"c22","hex":"#c08552"},{"id":"c23","hex":"#7f5539"},{"id":"c24","hex":"#3d2b1f"}
+    "id": "heartopia-125",
+    "name": "Heartopia 125 colours (13 groups)",
+    "names": { "en": "Heartopia 125 colours (13 groups)", "ko": "두근두근타운 125색 (13그룹)", "zh": "心动小镇 125 色（13 组）", "ja": "ハートピア 125色（13グループ）" },
+    "verified": true,
+    "source": "In-game preset catalogue as published by the MIT-licensed HeartopiaMPPaint project.",
+    "groups": [
+      { "n": 1, "main": "#051616", "shades": ["#051616", "#414545", "#808282", "#BEBFBF", "#FEFFFF"] },
+      { "n": 2, "main": "#EF6E72", "shades": ["#D0344D", "#EF6E72", "#A6263D", "#F5ACA6", "#CA8483", "#A35D5E", "#69313B", "#E7D5D4", "#C0ACAB", "#755E5E"] },
+      { "n": 3, "main": "#F98358", "shades": ["#E95E2B", "#F98358", "#AB4226", "#FEBA9F", "#DA937C", "#AF6B58", "#753B31", "#E9D5D0", "#C1ACA6", "#755E59"] },
+      { "n": 4, "main": "#FEAE3B", "shades": ["#F49E16", "#FEAE3B", "#B16E16", "#FECF91", "#DBA76C", "#B3814B", "#795126", "#F5E3CF", "#CEBBA9", "#806E5E"] },
+      { "n": 5, "main": "#F9D837", "shades": ["#EDCA16", "#F9D837", "#B39416", "#FAE690", "#D3BD6E", "#AB954B", "#756326", "#EFE6C7", "#C6BEA2", "#787259"] },
+      { "n": 6, "main": "#B7C931", "shades": ["#A8BB16", "#B7C931", "#758616", "#D8DF93", "#ADB76C", "#85904B", "#545E2B", "#E6E9C7", "#BCC2A3", "#6E745D"] },
+      { "n": 7, "main": "#41B97B", "shades": ["#05A25D", "#41B97B", "#057447", "#9CD9AD", "#76B28C", "#508968", "#245640", "#C4E0CC", "#9DB7A6", "#54685D"] },
+      { "n": 8, "main": "#05ABA0", "shades": ["#058781", "#05ABA0", "#056865", "#7ECDC2", "#55A49C", "#2B7D78", "#054B4B", "#BEE0D9", "#98B7B2", "#4E6965"] },
+      { "n": 9, "main": "#0599BA", "shades": ["#05729C", "#0599BA", "#055878", "#79BACB", "#5293A5", "#246C7F", "#05495B", "#C6DDE2", "#9EB5BA", "#50676E"] },
+      { "n": 10, "main": "#2B83C1", "shades": ["#055EA6", "#2B83C1", "#054782", "#83A8C9", "#5D80A1", "#365B7F", "#193B56", "#C2CDD5", "#9BA6B0", "#4C5967"] },
+      { "n": 11, "main": "#7577BC", "shades": ["#544DA1", "#7577BC", "#3E377D", "#A2A0C8", "#787AA1", "#55567D", "#323454", "#C9CBD5", "#A2A3B0", "#565868"] },
+      { "n": 12, "main": "#A167A9", "shades": ["#813D8C", "#A167A9", "#602B6B", "#B79BB9", "#907395", "#6C4D73", "#402944", "#D0C9D1", "#ABA1AC", "#605665"] },
+      { "n": 13, "main": "#D0698F", "shades": ["#AD346E", "#D0698F", "#862658", "#DAA1B4", "#B47A8D", "#8B5367", "#60344B", "#E4D5D9", "#BCADB1", "#725E65"] }
     ]
   }
 ]

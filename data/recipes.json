@@ -1,315 +1,92 @@
 [
  {
-  "id": "recipe-afternoon-tea",
+  "id": "recipe-house-salad",
   "names": {
-   "en": "Afternoon Tea"
-  },
-  "level": 7,
-  "collection": "Base Game",
-  "ingredients": []
- },
- {
-  "id": "recipe-apple-frosted-pancake",
-  "names": {
-   "en": "Apple Frosted Pancake"
+   "en": "House Salad",
+   "ko": "베지 샐러드"
   },
   "level": 1,
-  "collection": "Winter Frost Season",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 90,
   "ingredients": [
    {
-    "item": "item-frosted",
-    "qty": 1
-   },
-   {
-    "item": "item-apple",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
+    "item": "any-vegetable",
+    "qty": 2
    }
   ]
  },
  {
-  "id": "recipe-apple-jam",
+  "id": "recipe-mixed-jam",
   "names": {
-   "en": "Apple Jam"
+   "en": "Mixed Jam",
+   "ko": "믹스 잼"
   },
   "level": 1,
-  "collection": "Base Game",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 160,
   "ingredients": [
    {
-    "item": "item-apple",
+    "item": "any-fruit",
     "qty": 4
    }
   ]
  },
  {
-  "id": "recipe-apple-milkshake",
+  "id": "recipe-raspberry-jam",
   "names": {
-   "en": "Apple Milkshake"
-  },
-  "level": 11,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-milk",
-    "qty": 2
-   },
-   {
-    "item": "item-apple",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-apple-pearl-cake",
-  "names": {
-   "en": "Apple Pearl Cake"
+   "en": "Raspberry Jam",
+   "ko": "라즈베리 잼"
   },
   "level": 1,
-  "collection": "Call of Whales",
-  "ingredients": [
-   {
-    "item": "fish-scallop",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   },
-   {
-    "item": "item-apple",
-    "qty": 1
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-apple-pie",
-  "names": {
-   "en": "Apple Pie"
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
   },
-  "level": 5,
-  "collection": "Base Game",
+  "price": 250,
   "ingredients": [
    {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "item-butter",
-    "qty": 1
-   },
-   {
-    "item": "item-apple",
-    "qty": 1
+    "item": "item-raspberry",
+    "qty": 4
    }
   ]
  },
  {
-  "id": "recipe-apple-verbena-pie",
+  "id": "recipe-tomato-sauce",
   "names": {
-   "en": "Apple Verbena Pie"
+   "en": "Tomato Sauce",
+   "ko": "케첩"
   },
   "level": 1,
-  "collection": "Modular Streets",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 180,
   "ingredients": [
    {
-    "item": "plant-lemon-verbena",
-    "qty": 1
-   },
-   {
-    "item": "item-apple",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "item-butter",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-aurora-banquet",
-  "names": {
-   "en": "Aurora Banquet"
-  },
-  "level": 1,
-  "collection": "Winter Frost Season",
-  "ingredients": []
- },
- {
-  "id": "recipe-baked-eggplant-w-meat",
-  "names": {
-   "en": "Baked Eggplant w/ Meat"
-  },
-  "level": 9,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-meat",
-    "qty": 1
-   },
-   {
-    "item": "plant-eggplant",
-    "qty": 1
-   },
-   {
-    "item": "item-cooking-oil",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-bizarre-food",
-  "names": {
-   "en": "Bizarre Food"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": []
- },
- {
-  "id": "recipe-bizzare-drink",
-  "names": {
-   "en": "Bizzare Drink"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": []
- },
- {
-  "id": "recipe-black-truffle-cream-pasta",
-  "names": {
-   "en": "Black Truffle Cream Pasta"
-  },
-  "level": 3,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-black-truffle",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-black-truffle-pie",
-  "names": {
-   "en": "Black Truffle Pie"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-black-truffle",
-    "qty": 2
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-blue-european-crayfish-sashimi",
-  "names": {
-   "en": "Blue European Crayfish Sashimi"
-  },
-  "level": 8,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "fish-blue-european-crayfish",
-    "qty": 3
-   },
-   {
-    "item": "plant-lettuce",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-blue-roll-cake",
-  "names": {
-   "en": "Blue Roll Cake"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-blue-sugar",
-    "qty": 2
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-blueberry-frosted-pancake",
-  "names": {
-   "en": "Blueberry Frosted Pancake"
-  },
-  "level": 1,
-  "collection": "Winter Frost Season",
-  "ingredients": [
-   {
-    "item": "item-frosted",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   },
-   {
-    "item": "item-blueberry",
-    "qty": 1
+    "item": "plant-tomato",
+    "qty": 4
    }
   ]
  },
  {
   "id": "recipe-blueberry-jam",
   "names": {
-   "en": "Blueberry Jam"
+   "en": "Blueberry Jam",
+   "ko": "블루베리 잼"
   },
   "level": 1,
-  "collection": "Base Game",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 170,
   "ingredients": [
    {
     "item": "item-blueberry",
@@ -318,763 +95,174 @@
   ]
  },
  {
-  "id": "recipe-blueberry-milkshake",
+  "id": "recipe-apple-jam",
   "names": {
-   "en": "Blueberry Milkshake"
-  },
-  "level": 11,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-milk",
-    "qty": 2
-   },
-   {
-    "item": "item-blueberry",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-blueberry-pearl-cake",
-  "names": {
-   "en": "Blueberry Pearl Cake"
+   "en": "Apple Jam",
+   "ko": "사과 잼"
   },
   "level": 1,
-  "collection": "Call of Whales",
-  "ingredients": [
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   },
-   {
-    "item": "fish-scallop",
-    "qty": 1
-   },
-   {
-    "item": "item-blueberry",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-blueberry-verbena-pie",
-  "names": {
-   "en": "Blueberry Verbena Pie"
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
   },
-  "level": 1,
-  "collection": "Modular Streets",
+  "price": 270,
   "ingredients": [
-   {
-    "item": "item-blueberry",
-    "qty": 1
-   },
-   {
-    "item": "item-butter",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "plant-lemon-verbena",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-brick-black-truffle-patty-burger",
-  "names": {
-   "en": "Brick Black Truffle Patty Burger"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "item-black-truffle",
-    "qty": 1
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-brick-meat-patty",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-brick-bowl-apple-shaved-ice",
-  "names": {
-   "en": "Brick Bowl Apple Shaved Ice"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "item-condensed-milk",
-    "qty": 1
-   },
    {
     "item": "item-apple",
-    "qty": 2
-   },
-   {
-    "item": "item-brick-ice",
-    "qty": 1
+    "qty": 4
    }
   ]
  },
  {
-  "id": "recipe-brick-bowl-blueberry-shaved-ice",
+  "id": "recipe-mandarin-jam",
   "names": {
-   "en": "Brick Bowl Blueberry Shaved Ice"
+   "en": "Mandarin Jam",
+   "ko": "오렌지 잼"
   },
   "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "item-condensed-milk",
-    "qty": 1
-   },
-   {
-    "item": "item-blueberry",
-    "qty": 2
-   },
-   {
-    "item": "item-brick-ice",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-brick-bowl-fruit-shaved-ice",
-  "names": {
-   "en": "Brick Bowl Fruit Shaved Ice"
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
   },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "item-condensed-milk",
-    "qty": 1
-   },
-   {
-    "item": "item-brick-ice",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-brick-bowl-grape-shaved-ice",
-  "names": {
-   "en": "Brick Bowl Grape Shaved Ice"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "item-condensed-milk",
-    "qty": 1
-   },
-   {
-    "item": "item-brick-ice",
-    "qty": 1
-   },
-   {
-    "item": "plant-grape",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-brick-bowl-mandarin-shaved-ice",
-  "names": {
-   "en": "Brick Bowl Mandarin Shaved Ice"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
+  "price": 270,
   "ingredients": [
    {
     "item": "item-mandarin",
-    "qty": 2
-   },
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-bizarre-food",
+  "names": {
+   "en": "Bizarre Food",
+   "ko": "괴상한 음식"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 30,
+  "ingredients": [
    {
-    "item": "item-condensed-milk",
-    "qty": 1
-   },
-   {
-    "item": "item-brick-ice",
+    "item": "any-food",
     "qty": 1
    }
   ]
  },
  {
-  "id": "recipe-brick-bowl-pineapple-shaved-ice",
+  "id": "recipe-bizzare-drink",
   "names": {
-   "en": "Brick Bowl Pineapple Shaved Ice"
+   "en": "Bizzare Drink",
+   "ko": "괴상한 음료"
   },
   "level": 1,
-  "collection": "Modular Streets",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 30,
+  "ingredients": [
+   {
+    "item": "any-drink",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-strawberry-jam",
+  "names": {
+   "en": "Strawberry Jam",
+   "ko": "딸기 잼"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1580,
+  "ingredients": [
+   {
+    "item": "plant-strawberry",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-pineapple-jam",
+  "names": {
+   "en": "Pineapple Jam",
+   "ko": "파인애플 잼"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 280,
   "ingredients": [
    {
     "item": "plant-pineapple",
-    "qty": 2
-   },
-   {
-    "item": "item-brick-ice",
-    "qty": 1
-   },
-   {
-    "item": "item-condensed-milk",
-    "qty": 1
+    "qty": 4
    }
   ]
  },
  {
-  "id": "recipe-brick-bowl-raspberry-shaved-ice",
+  "id": "recipe-grape-jam",
   "names": {
-   "en": "Brick Bowl Raspberry Shaved Ice"
+   "en": "Grape Jam",
+   "ko": "포도 잼"
   },
   "level": 1,
-  "collection": "Modular Streets",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 2020,
   "ingredients": [
    {
-    "item": "item-condensed-milk",
-    "qty": 1
-   },
-   {
-    "item": "item-raspberry",
-    "qty": 2
-   },
-   {
-    "item": "item-brick-ice",
-    "qty": 1
+    "item": "plant-grape",
+    "qty": 4
    }
   ]
- },
- {
-  "id": "recipe-brick-bowl-strawberry-shaved-ice",
-  "names": {
-   "en": "Brick Bowl Strawberry Shaved Ice"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "item-condensed-milk",
-    "qty": 1
-   },
-   {
-    "item": "item-brick-ice",
-    "qty": 1
-   },
-   {
-    "item": "plant-strawberry",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-brick-button-mushroom-patty-burger",
-  "names": {
-   "en": "Brick Button Mushroom Patty Burger"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "item-button-mushroom",
-    "qty": 2
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-brick-meat-patty",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-brick-fun-combo-set",
-  "names": {
-   "en": "Brick Fun Combo Set"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": []
- },
- {
-  "id": "recipe-brick-mushroom-patty-burger",
-  "names": {
-   "en": "Brick Mushroom Patty Burger"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-brick-meat-patty",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-brick-oyster-mushroom-patty-burger",
-  "names": {
-   "en": "Brick Oyster Mushroom Patty Burger"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "item-brick-meat-patty",
-    "qty": 1
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-oyster-mushroom",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-brick-penny-bun-patty-burger",
-  "names": {
-   "en": "Brick Penny Bun Patty Burger"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "item-penny-bun",
-    "qty": 2
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-brick-meat-patty",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-brick-shiitake-patty-burger",
-  "names": {
-   "en": "Brick Shiitake Patty Burger"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "item-shiitake",
-    "qty": 2
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-brick-meat-patty",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-button-mushroom-pie",
-  "names": {
-   "en": "Button Mushroom Pie"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "item-button-mushroom",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-candlelight-dinner",
-  "names": {
-   "en": "Candlelight Dinner"
-  },
-  "level": 9,
-  "collection": "Base Game",
-  "ingredients": []
- },
- {
-  "id": "recipe-caramel-popcorn-bucket",
-  "names": {
-   "en": "Caramel Popcorn Bucket"
-  },
-  "level": 1,
-  "collection": "Dreamlight Cinematics",
-  "ingredients": [
-   {
-    "item": "item-butter",
-    "qty": 1
-   },
-   {
-    "item": "item-springday-brown-sugar",
-    "qty": 2
-   },
-   {
-    "item": "plant-corn",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-carrot-cake",
-  "names": {
-   "en": "Carrot Cake"
-  },
-  "level": 5,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "plant-carrot",
-    "qty": 2
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-cheese-cake",
-  "names": {
-   "en": "Cheese Cake"
-  },
-  "level": 2,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-milk",
-    "qty": 1
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-cheese",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-cheese-crayfish-stuffed-crab-claws",
-  "names": {
-   "en": "Cheese Crayfish Stuffed Crab Claws"
-  },
-  "level": 13,
-  "collection": "Base Game",
-  "ingredients": []
  },
  {
   "id": "recipe-chocolate-sauce",
   "names": {
-   "en": "Chocolate Sauce"
+   "en": "Chocolate Sauce",
+   "ko": "초콜릿 소스"
   },
   "level": 1,
-  "collection": "Base Game",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1400,
   "ingredients": [
    {
     "item": "plant-cacao-bean",
     "qty": 4
    }
   ]
- },
- {
-  "id": "recipe-cinnamoroll-crepe",
-  "names": {
-   "en": "Cinnamoroll Crepe"
-  },
-  "level": 1,
-  "collection": "SANRIO CHARACTERS",
-  "ingredients": [
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-butter",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "item-coffee-beans",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-cocoa-milk-tea",
-  "names": {
-   "en": "Cocoa Milk Tea"
-  },
-  "level": 11,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-tea-leaves",
-    "qty": 2
-   },
-   {
-    "item": "plant-cacao-bean",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-cocoa-milkshake",
-  "names": {
-   "en": "Cocoa Milkshake"
-  },
-  "level": 11,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-milk",
-    "qty": 2
-   },
-   {
-    "item": "plant-cacao-bean",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-coffee",
-  "names": {
-   "en": "Coffee"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-coffee-beans",
-    "qty": 4
-   }
-  ]
- },
- {
-  "id": "recipe-coffee-latte",
-  "names": {
-   "en": "Coffee Latte"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-milk",
-    "qty": 2
-   },
-   {
-    "item": "item-coffee-beans",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-colorful-egg-feast",
-  "names": {
-   "en": "Colorful Egg Feast"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": []
- },
- {
-  "id": "recipe-colorful-movie-combo",
-  "names": {
-   "en": "Colorful Movie Combo"
-  },
-  "level": 1,
-  "collection": "Dreamlight Cinematics",
-  "ingredients": []
- },
- {
-  "id": "recipe-corn-soup",
-  "names": {
-   "en": "Corn Soup"
-  },
-  "level": 5,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-butter",
-    "qty": 1
-   },
-   {
-    "item": "plant-corn",
-    "qty": 2
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-crayfish-avocado-cup",
-  "names": {
-   "en": "Crayfish Avocado Cup"
-  },
-  "level": 13,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "plant-avocado",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-crayfish-sashimi",
-  "names": {
-   "en": "Crayfish Sashimi"
-  },
-  "level": 8,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "fish-european-crayfish",
-    "qty": 3
-   },
-   {
-    "item": "plant-lettuce",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-creamy-white-radish-soup",
-  "names": {
-   "en": "Creamy White Radish Soup"
-  },
-  "level": 1,
-  "collection": "Winter Frost Season",
-  "ingredients": [
-   {
-    "item": "plant-white-radish",
-    "qty": 2
-   },
-   {
-    "item": "item-butter",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-daisy-tea",
-  "names": {
-   "en": "Daisy Tea"
-  },
-  "level": 12,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "plant-tea-leaf",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-deluxe-seafood-platter",
-  "names": {
-   "en": "Deluxe Seafood Platter"
-  },
-  "level": 6,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "fish-european-crayfish",
-    "qty": 2
-   },
-   {
-    "item": "fish-sea-bass",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-egg",
-  "names": {
-   "en": "Egg"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-milk",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-exquisite-afternoon-tea",
-  "names": {
-   "en": "Exquisite Afternoon Tea"
-  },
-  "level": 12,
-  "collection": "Base Game",
-  "ingredients": []
  },
  {
   "id": "recipe-fish-and-chips",
   "names": {
-   "en": "Fish and Chips"
+   "en": "Fish and Chips",
+   "ko": "피시 앤 칩스"
   },
-  "level": 2,
-  "collection": "Base Game",
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 310,
   "ingredients": [
+   {
+    "item": "any-fish",
+    "qty": 2
+   },
    {
     "item": "plant-potatoes",
     "qty": 2
@@ -1082,165 +270,163 @@
   ]
  },
  {
-  "id": "recipe-fruit-verbena-pie",
+  "id": "recipe-cheese-cake",
   "names": {
-   "en": "Fruit Verbena Pie"
+   "en": "Cheese Cake",
+   "ko": "치즈케이크"
   },
   "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "plant-lemon-verbena",
-    "qty": 1
-   },
-   {
-    "item": "item-butter",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-glasswort-shrimp-fried-rice",
-  "names": {
-   "en": "Glasswort & Shrimp Fried Rice"
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
   },
-  "level": 1,
-  "collection": "Base Game",
+  "price": 480,
   "ingredients": [
    {
-    "item": "fish-common-prawn",
+    "item": "item-cheese",
     "qty": 1
    },
-   {
-    "item": "plant-paddy",
-    "qty": 1
-   },
-   {
-    "item": "item-glasswort",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-grape-jam",
-  "names": {
-   "en": "Grape Jam"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "plant-grape",
-    "qty": 4
-   }
-  ]
- },
- {
-  "id": "recipe-grape-milkshake",
-  "names": {
-   "en": "Grape Milkshake"
-  },
-  "level": 11,
-  "collection": "Base Game",
-  "ingredients": [
    {
     "item": "item-milk",
-    "qty": 2
-   },
-   {
-    "item": "plant-grape",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-grape-verbena-pie",
-  "names": {
-   "en": "Grape Verbena Pie"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "plant-lemon-verbena",
     "qty": 1
    },
-   {
-    "item": "plant-grape",
-    "qty": 1
-   },
-   {
-    "item": "item-butter",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-grass-cake",
-  "names": {
-   "en": "Grass Cake"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
    {
     "item": "plant-wheat",
     "qty": 1
-   },
-   {
-    "item": "item-weed",
-    "qty": 1
-   },
-   {
-    "item": "item-matcha-powder",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
    }
   ]
  },
  {
-  "id": "recipe-green-egg",
+  "id": "recipe-original-roll-cake",
   "names": {
-   "en": "Green Egg"
+   "en": "Original Roll Cake",
+   "ko": "오리지널 롤케이크"
   },
   "level": 1,
-  "collection": "Base Game",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": null,
   "ingredients": [
-   {
-    "item": "plant-lettuce",
-    "qty": 1
-   },
    {
     "item": "item-egg",
     "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "any-sugar",
+    "qty": 2
    }
   ]
  },
  {
-  "id": "recipe-green-milk-tea",
+  "id": "recipe-violet-roll-cake",
   "names": {
-   "en": "Green Milk Tea"
+   "en": "Violet Roll Cake",
+   "ko": "퍼플 롤케이크"
   },
-  "level": 12,
-  "collection": "Base Game",
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 570,
   "ingredients": [
    {
-    "item": "plant-tea-leaf",
-    "qty": 2
+    "item": "item-egg",
+    "qty": 1
    },
    {
     "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-violet-sugar",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-red-roll-cake",
+  "names": {
+   "en": "Red Roll Cake",
+   "ko": "레드 롤케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 570,
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-red-sugar",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-orange-roll-cake",
+  "names": {
+   "en": "Orange Roll Cake",
+   "ko": "오렌지 롤케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 570,
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-orange-sugar",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-yellow-roll-cake",
+  "names": {
+   "en": "Yellow Roll Cake",
+   "ko": "옐로우 롤케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 570,
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-yellow-sugar",
     "qty": 2
    }
   ]
@@ -1248,10 +434,15 @@
  {
   "id": "recipe-green-roll-cake",
   "names": {
-   "en": "Green Roll Cake"
+   "en": "Green Roll Cake",
+   "ko": "그린 롤케이크"
   },
   "level": 1,
-  "collection": "Base Game",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 570,
   "ingredients": [
    {
     "item": "item-egg",
@@ -1268,777 +459,78 @@
   ]
  },
  {
-  "id": "recipe-green-tea",
+  "id": "recipe-blue-roll-cake",
   "names": {
-   "en": "Green Tea"
-  },
-  "level": 12,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "plant-tea-leaf",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-grilled-button-mushroom",
-  "names": {
-   "en": "Grilled Button Mushroom"
+   "en": "Blue Roll Cake",
+   "ko": "스카이 롤케이크"
   },
   "level": 1,
-  "collection": "Base Game",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 570,
   "ingredients": [
    {
-    "item": "item-button-mushroom",
-    "qty": 4
-   }
-  ]
- },
- {
-  "id": "recipe-grilled-mushrooms",
-  "names": {
-   "en": "Grilled Mushrooms"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": []
- },
- {
-  "id": "recipe-grilled-oyster-mushroom",
-  "names": {
-   "en": "Grilled Oyster Mushroom"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-oyster-mushroom",
-    "qty": 4
-   }
-  ]
- },
- {
-  "id": "recipe-grilled-penny-bun",
-  "names": {
-   "en": "Grilled Penny Bun"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-penny-bun",
-    "qty": 4
-   }
-  ]
- },
- {
-  "id": "recipe-grilled-shiitake-mushroom",
-  "names": {
-   "en": "Grilled Shiitake Mushroom"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-shiitake",
-    "qty": 4
-   }
-  ]
- },
- {
-  "id": "recipe-grilled-squid-w-apple-jam",
-  "names": {
-   "en": "Grilled Squid w/ Apple Jam"
-  },
-  "level": 1,
-  "collection": "Call of Whales",
-  "ingredients": [
-   {
-    "item": "fish-japanese-flying-squid",
+    "item": "item-egg",
     "qty": 1
    },
-   {
-    "item": "item-wakame",
-    "qty": 1
-   },
-   {
-    "item": "item-sea-grape",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-grilled-squid-w-blueberry-jam",
-  "names": {
-   "en": "Grilled Squid w/ Blueberry Jam"
-  },
-  "level": 1,
-  "collection": "Call of Whales",
-  "ingredients": [
-   {
-    "item": "fish-japanese-flying-squid",
-    "qty": 1
-   },
-   {
-    "item": "item-sea-grape",
-    "qty": 1
-   },
-   {
-    "item": "item-wakame",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-grilled-squid-w-fruit-jam",
-  "names": {
-   "en": "Grilled Squid w/ Fruit Jam"
-  },
-  "level": 1,
-  "collection": "Call of Whales",
-  "ingredients": [
-   {
-    "item": "item-wakame",
-    "qty": 1
-   },
-   {
-    "item": "fish-japanese-flying-squid",
-    "qty": 1
-   },
-   {
-    "item": "item-sea-grape",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-grilled-squid-w-pineapple-jam",
-  "names": {
-   "en": "Grilled Squid w/ Pineapple Jam"
-  },
-  "level": 1,
-  "collection": "Call of Whales",
-  "ingredients": [
-   {
-    "item": "item-wakame",
-    "qty": 1
-   },
-   {
-    "item": "item-sea-grape",
-    "qty": 1
-   },
-   {
-    "item": "fish-japanese-flying-squid",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-grilled-squid-w-starfruit-jam",
-  "names": {
-   "en": "Grilled Squid w/ Starfruit Jam"
-  },
-  "level": 1,
-  "collection": "Call of Whales",
-  "ingredients": [
-   {
-    "item": "item-wakame",
-    "qty": 1
-   },
-   {
-    "item": "item-sea-grape",
-    "qty": 1
-   },
-   {
-    "item": "fish-japanese-flying-squid",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-grilled-squid-w-strawberry-jam",
-  "names": {
-   "en": "Grilled Squid w/ Strawberry Jam"
-  },
-  "level": 1,
-  "collection": "Call of Whales",
-  "ingredients": [
-   {
-    "item": "item-wakame",
-    "qty": 1
-   },
-   {
-    "item": "fish-japanese-flying-squid",
-    "qty": 1
-   },
-   {
-    "item": "item-sea-grape",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-heart-puppies-con-panna",
-  "names": {
-   "en": "Heart Puppies Con Panna"
-  },
-  "level": 1,
-  "collection": "Maltese",
-  "ingredients": [
    {
     "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-blue-sugar",
     "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-house-salad",
-  "names": {
-   "en": "House Salad"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": []
- },
- {
-  "id": "recipe-iced-cup-coffee",
-  "names": {
-   "en": "Iced-Cup Coffee"
-  },
-  "level": 1,
-  "collection": "Winter Frost Season",
-  "ingredients": [
-   {
-    "item": "item-coffee-beans",
-    "qty": 3
-   },
-   {
-    "item": "item-frosted",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-iced-cup-latte",
-  "names": {
-   "en": "iced-Cup Latte"
-  },
-  "level": 1,
-  "collection": "Winter Frost Season",
-  "ingredients": [
-   {
-    "item": "item-milk",
-    "qty": 2
-   },
-   {
-    "item": "item-coffee-beans",
-    "qty": 1
-   },
-   {
-    "item": "item-frosted",
-    "qty": 1
    }
   ]
  },
  {
   "id": "recipe-indigo-roll-cake",
   "names": {
-   "en": "Indigo Roll Cake"
+   "en": "Indigo Roll Cake",
+   "ko": "블루 롤케이크"
   },
   "level": 1,
-  "collection": "Base Game",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 570,
   "ingredients": [
    {
     "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
     "qty": 1
    },
    {
     "item": "item-indigo-sugar",
     "qty": 2
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
    }
   ]
- },
- {
-  "id": "recipe-kuromi-crepe",
-  "names": {
-   "en": "Kuromi Crepe"
-  },
-  "level": 1,
-  "collection": "SANRIO CHARACTERS",
-  "ingredients": [
-   {
-    "item": "item-butter",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-raspberry",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-maltese-canel",
-  "names": {
-   "en": "Maltese Canelé"
-  },
-  "level": 1,
-  "collection": "Maltese",
-  "ingredients": [
-   {
-    "item": "plant-strawberry",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-maltese-con-panna",
-  "names": {
-   "en": "Maltese Con Panna"
-  },
-  "level": 1,
-  "collection": "Maltese",
-  "ingredients": [
-   {
-    "item": "item-milk",
-    "qty": 3
-   }
-  ]
- },
- {
-  "id": "recipe-mandarin-frosted-pancake",
-  "names": {
-   "en": "Mandarin Frosted Pancake"
-  },
-  "level": 1,
-  "collection": "Winter Frost Season",
-  "ingredients": [
-   {
-    "item": "item-milk",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "item-mandarin",
-    "qty": 1
-   },
-   {
-    "item": "item-frosted",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-mandarin-jam",
-  "names": {
-   "en": "Mandarin Jam"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-mandarin",
-    "qty": 4
-   }
-  ]
- },
- {
-  "id": "recipe-mandarin-milkshake",
-  "names": {
-   "en": "Mandarin Milkshake"
-  },
-  "level": 11,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-mandarin",
-    "qty": 2
-   },
-   {
-    "item": "item-milk",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-mandarin-pearl-cake",
-  "names": {
-   "en": "Mandarin Pearl Cake"
-  },
-  "level": 1,
-  "collection": "Call of Whales",
-  "ingredients": [
-   {
-    "item": "fish-scallop",
-    "qty": 1
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   },
-   {
-    "item": "item-mandarin",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-mandarin-verbena-pie",
-  "names": {
-   "en": "Mandarin Verbena Pie"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "plant-lemon-verbena",
-    "qty": 1
-   },
-   {
-    "item": "item-butter",
-    "qty": 1
-   },
-   {
-    "item": "item-mandarin",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-matcha-green-milk-tea",
-  "names": {
-   "en": "Matcha Green Milk Tea"
-  },
-  "level": 12,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "plant-tea-leaf",
-    "qty": 2
-   },
-   {
-    "item": "item-matcha-powder",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-matcha-milkshake",
-  "names": {
-   "en": "Matcha Milkshake"
-  },
-  "level": 11,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-matcha-powder",
-    "qty": 2
-   },
-   {
-    "item": "item-milk",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-meat-burger",
-  "names": {
-   "en": "Meat Burger"
-  },
-  "level": 8,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "plant-lettuce",
-    "qty": 1
-   },
-   {
-    "item": "item-meat",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-meat-sauce-pasta",
-  "names": {
-   "en": "Meat Sauce Pasta"
-  },
-  "level": 4,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-meat",
-    "qty": 1
-   },
-   {
-    "item": "plant-tomato",
-    "qty": 1
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-cheese",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-mellow-black-tea",
-  "names": {
-   "en": "Mellow Black Tea"
-  },
-  "level": 11,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-tea-leaves",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-mellow-milk-tea",
-  "names": {
-   "en": "Mellow Milk Tea"
-  },
-  "level": 11,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-tea-leaves",
-    "qty": 2
-   },
-   {
-    "item": "item-milk",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-milkshake",
-  "names": {
-   "en": "Milkshake"
-  },
-  "level": 11,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-milk",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-mixed-jam",
-  "names": {
-   "en": "Mixed Jam"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": []
  },
  {
   "id": "recipe-mushroom-pie",
   "names": {
-   "en": "Mushroom Pie"
+   "en": "Mushroom Pie",
+   "ko": "버섯 파이"
   },
   "level": 1,
-  "collection": "Base Game",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 500,
   "ingredients": [
    {
-    "item": "item-egg",
-    "qty": 1
+    "item": "any-mushroom",
+    "qty": 2
    },
    {
     "item": "plant-wheat",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-my-melody-crepe",
-  "names": {
-   "en": "My Melody Crepe"
-  },
-  "level": 1,
-  "collection": "SANRIO CHARACTERS",
-  "ingredients": [
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "item-butter",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-ocean-feast",
-  "names": {
-   "en": "Ocean Feast"
-  },
-  "level": 1,
-  "collection": "Call of Whales",
-  "ingredients": []
- },
- {
-  "id": "recipe-ocean-iced-drink",
-  "names": {
-   "en": "Ocean Iced Drink"
-  },
-  "level": 1,
-  "collection": "Call of Whales",
-  "ingredients": [
-   {
-    "item": "item-spirulina-powder",
-    "qty": 2
-   },
-   {
-    "item": "plant-starfruit",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-onsen-egg",
-  "names": {
-   "en": "Onsen Egg"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-pasteurized-egg",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-orange-egg",
-  "names": {
-   "en": "Orange Egg"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "item-apple",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-orange-roll-cake",
-  "names": {
-   "en": "Orange Roll Cake"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-milk",
-    "qty": 1
-   },
-   {
-    "item": "item-orange-sugar",
-    "qty": 2
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-original-frosted-pancake",
-  "names": {
-   "en": "Original Frosted Pancake"
-  },
-  "level": 1,
-  "collection": "Winter Frost Season",
-  "ingredients": [
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "item-frosted",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-original-roll-cake",
-  "names": {
-   "en": "Original Roll Cake"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-milk",
     "qty": 1
    },
    {
@@ -2050,13 +542,72 @@
  {
   "id": "recipe-oyster-mushroom-pie",
   "names": {
-   "en": "Oyster Mushroom Pie"
+   "en": "Oyster Mushroom Pie",
+   "ko": "느타리버섯 파이"
   },
   "level": 1,
-  "collection": "Base Game",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 500,
   "ingredients": [
    {
     "item": "item-oyster-mushroom",
+    "qty": 2
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-shiitake-pie",
+  "names": {
+   "en": "Shiitake Pie",
+   "ko": "표고버섯 파이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 500,
+  "ingredients": [
+   {
+    "item": "item-shiitake",
+    "qty": 2
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-button-mushroom-pie",
+  "names": {
+   "en": "Button Mushroom Pie",
+   "ko": "양송이버섯 파이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 500,
+  "ingredients": [
+   {
+    "item": "item-button-mushroom",
     "qty": 2
    },
    {
@@ -2072,15 +623,16 @@
  {
   "id": "recipe-penny-bun-pie",
   "names": {
-   "en": "Penny Bun Pie"
+   "en": "Penny Bun Pie",
+   "ko": "그물버섯 파이"
   },
   "level": 1,
-  "collection": "Base Game",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 500,
   "ingredients": [
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
    {
     "item": "item-penny-bun",
     "qty": 2
@@ -2088,224 +640,169 @@
    {
     "item": "plant-wheat",
     "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
    }
   ]
  },
  {
-  "id": "recipe-picnic-set",
+  "id": "recipe-black-truffle-pie",
   "names": {
-   "en": "Picnic Set"
-  },
-  "level": 7,
-  "collection": "Base Game",
-  "ingredients": []
- },
- {
-  "id": "recipe-pillow-shaped-egg-yolk-pork-zongzi",
-  "names": {
-   "en": "Pillow-Shaped Egg Yolk & Pork Zongzi"
+   "en": "Black Truffle Pie",
+   "ko": "검은 트러플 파이"
   },
   "level": 1,
-  "collection": "Midsummer Rhyme",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 830,
   "ingredients": [
    {
-    "item": "plant-paddy",
+    "item": "item-black-truffle",
+    "qty": 2
+   },
+   {
+    "item": "plant-wheat",
     "qty": 1
    },
    {
     "item": "item-egg",
     "qty": 1
-   },
-   {
-    "item": "item-bamboo-leaf",
-    "qty": 1
-   },
-   {
-    "item": "item-meat",
-    "qty": 1
    }
   ]
  },
  {
-  "id": "recipe-pillow-shaped-plain-rice-zongzi",
+  "id": "recipe-grilled-mushrooms",
   "names": {
-   "en": "Pillow-Shaped Plain Rice Zongzi"
+   "en": "Grilled Mushrooms",
+   "ko": "구운 버섯"
   },
   "level": 1,
-  "collection": "Midsummer Rhyme",
-  "ingredients": [
-   {
-    "item": "item-bamboo-leaf",
-    "qty": 1
-   },
-   {
-    "item": "plant-paddy",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-pillow-shaped-red-bean-zongzi",
-  "names": {
-   "en": "Pillow-Shaped Red Bean Zongzi"
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
   },
-  "level": 1,
-  "collection": "Midsummer Rhyme",
+  "price": 180,
   "ingredients": [
    {
-    "item": "item-bamboo-leaf",
-    "qty": 1
-   },
-   {
-    "item": "item-red-bean",
-    "qty": 2
-   },
-   {
-    "item": "plant-paddy",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-pineapple-jam",
-  "names": {
-   "en": "Pineapple Jam"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "plant-pineapple",
+    "item": "any-mushroom",
     "qty": 4
    }
   ]
  },
  {
-  "id": "recipe-pineapple-milkshake",
+  "id": "recipe-grilled-oyster-mushroom",
   "names": {
-   "en": "Pineapple Milkshake"
+   "en": "Grilled Oyster Mushroom",
+   "ko": "구운 느타리버섯"
   },
-  "level": 11,
-  "collection": "Base Game",
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 180,
   "ingredients": [
    {
-    "item": "plant-pineapple",
-    "qty": 2
-   },
-   {
-    "item": "item-milk",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-pineapple-verbena-pie",
-  "names": {
-   "en": "Pineapple Verbena Pie"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "plant-pineapple",
-    "qty": 1
-   },
-   {
-    "item": "item-butter",
-    "qty": 1
-   },
-   {
-    "item": "plant-lemon-verbena",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-purple-egg",
-  "names": {
-   "en": "Purple Egg"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "plant-grape",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-rainbow-heart",
-  "names": {
-   "en": "Rainbow Heart"
-  },
-  "level": 1,
-  "collection": "Rainbow Verse",
-  "ingredients": []
- },
- {
-  "id": "recipe-rainbow-spark",
-  "names": {
-   "en": "Rainbow Spark"
-  },
-  "level": 1,
-  "collection": "Rainbow Verse",
-  "ingredients": []
- },
- {
-  "id": "recipe-raspberry-frosted-pancake",
-  "names": {
-   "en": "Raspberry Frosted Pancake"
-  },
-  "level": 1,
-  "collection": "Winter Frost Season",
-  "ingredients": [
-   {
-    "item": "item-frosted",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "item-raspberry",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-raspberry-jam",
-  "names": {
-   "en": "Raspberry Jam"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-raspberry",
+    "item": "item-oyster-mushroom",
     "qty": 4
    }
   ]
  },
  {
-  "id": "recipe-raspberry-milkshake",
+  "id": "recipe-grilled-shiitake-mushroom",
   "names": {
-   "en": "Raspberry Milkshake"
+   "en": "Grilled Shiitake Mushroom",
+   "ko": "구운 표고버섯"
   },
-  "level": 11,
-  "collection": "Base Game",
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 180,
   "ingredients": [
    {
-    "item": "item-raspberry",
+    "item": "item-shiitake",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-button-mushroom",
+  "names": {
+   "en": "Grilled Button Mushroom",
+   "ko": "구운 양송이버섯"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 180,
+  "ingredients": [
+   {
+    "item": "item-button-mushroom",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-penny-bun",
+  "names": {
+   "en": "Grilled Penny Bun",
+   "ko": "구운 그물버섯"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 180,
+  "ingredients": [
+   {
+    "item": "item-penny-bun",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-coffee",
+  "names": {
+   "en": "Coffee",
+   "ko": "커피"
+  },
+  "level": 2,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 290,
+  "ingredients": [
+   {
+    "item": "item-coffee-beans",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-coffee-latte",
+  "names": {
+   "en": "Coffee Latte",
+   "ko": "카페라떼"
+  },
+  "level": 2,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 300,
+  "ingredients": [
+   {
+    "item": "item-coffee-beans",
     "qty": 2
    },
    {
@@ -2315,23 +812,28 @@
   ]
  },
  {
-  "id": "recipe-raspberry-pearl-cake",
+  "id": "recipe-smoked-fish-bagel",
   "names": {
-   "en": "Raspberry Pearl Cake"
+   "en": "Smoked Fish Bagel",
+   "ko": "훈제 연어 베이글"
   },
-  "level": 1,
-  "collection": "Call of Whales",
+  "level": 2,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 520,
   "ingredients": [
    {
-    "item": "item-milk",
+    "item": "any-fish",
     "qty": 1
    },
    {
-    "item": "fish-scallop",
+    "item": "item-cheese",
     "qty": 1
    },
    {
-    "item": "item-raspberry",
+    "item": "any-vegetable",
     "qty": 1
    },
    {
@@ -2341,147 +843,24 @@
   ]
  },
  {
-  "id": "recipe-raspberry-verbena-pie",
+  "id": "recipe-seafood-risotto",
   "names": {
-   "en": "Raspberry Verbena Pie"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "item-raspberry",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "plant-lemon-verbena",
-    "qty": 1
-   },
-   {
-    "item": "item-butter",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-red-roll-cake",
-  "names": {
-   "en": "Red Roll Cake"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-red-sugar",
-    "qty": 2
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-retriever-canel",
-  "names": {
-   "en": "Retriever Canelé"
-  },
-  "level": 1,
-  "collection": "Maltese",
-  "ingredients": [
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-coffee-beans",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-retriever-con-panna",
-  "names": {
-   "en": "Retriever Con Panna"
-  },
-  "level": 1,
-  "collection": "Maltese",
-  "ingredients": [
-   {
-    "item": "item-coffee-beans",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-romaine-lettuce-taco",
-  "names": {
-   "en": "Romaine Lettuce Taco"
-  },
-  "level": 1,
-  "collection": "Dreamlight Cinematics",
-  "ingredients": [
-   {
-    "item": "item-salsa-sauce",
-    "qty": 1
-   },
-   {
-    "item": "plant-romaine-lettuce",
-    "qty": 2
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-rose-tea",
-  "names": {
-   "en": "Rose Tea"
-  },
-  "level": 12,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "plant-tea-leaf",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-rustic-ratatouille",
-  "names": {
-   "en": "Rustic Ratatouille"
+   "en": "Seafood Risotto",
+   "ko": "씨푸드 덮밥"
   },
   "level": 3,
-  "collection": "Base Game",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 490,
   "ingredients": [
    {
-    "item": "plant-potatoes",
-    "qty": 1
+    "item": "any-seafood",
+    "qty": 2
    },
    {
-    "item": "plant-lettuce",
+    "item": "plant-wheat",
     "qty": 1
    },
    {
@@ -2491,12 +870,519 @@
   ]
  },
  {
-  "id": "recipe-salsa-wavy-potato-chips",
+  "id": "recipe-rustic-ratatouille",
   "names": {
-   "en": "Salsa Wavy Potato Chips"
+   "en": "Rustic Ratatouille",
+   "ko": "컨트리 스튜"
+  },
+  "level": 3,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 640,
+  "ingredients": [
+   {
+    "item": "plant-tomato",
+    "qty": 1
+   },
+   {
+    "item": "plant-potatoes",
+    "qty": 1
+   },
+   {
+    "item": "plant-lettuce",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-black-truffle-cream-pasta",
+  "names": {
+   "en": "Black Truffle Cream Pasta",
+   "ko": "검은 트러플 크림 파스타"
+  },
+  "level": 3,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 900,
+  "ingredients": [
+   {
+    "item": "item-black-truffle",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-seafood-pizza",
+  "names": {
+   "en": "Seafood Pizza",
+   "ko": "씨푸드 피자"
+  },
+  "level": 4,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 780,
+  "ingredients": [
+   {
+    "item": "item-cheese",
+    "qty": 1
+   },
+   {
+    "item": "recipe-tomato-sauce",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "any-fish",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-meat-sauce-pasta",
+  "names": {
+   "en": "Meat Sauce Pasta",
+   "ko": "미트소스 파스타"
+  },
+  "level": 4,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 670,
+  "ingredients": [
+   {
+    "item": "item-meat",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "plant-tomato",
+    "qty": 1
+   },
+   {
+    "item": "item-cheese",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-apple-pie",
+  "names": {
+   "en": "Apple Pie",
+   "ko": "애플파이"
+  },
+  "level": 5,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 730,
+  "ingredients": [
+   {
+    "item": "item-apple",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-carrot-cake",
+  "names": {
+   "en": "Carrot Cake",
+   "ko": "당근 케이크"
+  },
+  "level": 5,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 840,
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "plant-carrot",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-corn-soup",
+  "names": {
+   "en": "Corn Soup",
+   "ko": "콘스프"
+  },
+  "level": 5,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1340,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "plant-corn",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-deluxe-seafood-platter",
+  "names": {
+   "en": "Deluxe Seafood Platter",
+   "ko": "럭셔리 씨푸드 플래터"
+  },
+  "level": 6,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 410,
+  "ingredients": [
+   {
+    "item": "fish-european-crayfish",
+    "qty": 2
+   },
+   {
+    "item": "any-fish",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-tiramisu",
+  "names": {
+   "en": "Tiramisu",
+   "ko": "티라미수"
+  },
+  "level": 6,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 530,
+  "ingredients": [
+   {
+    "item": "item-coffee-beans",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-cheese",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-picnic-set",
+  "names": {
+   "en": "Picnic Set",
+   "ko": "캠핑 세트"
+  },
+  "level": 7,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 2260,
+  "ingredients": [
+   {
+    "item": "any-coffee",
+    "qty": 1
+   },
+   {
+    "item": "recipe-seafood-pizza",
+    "qty": 1
+   },
+   {
+    "item": "recipe-apple-pie",
+    "qty": 1
+   },
+   {
+    "item": "recipe-fish-and-chips",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-afternoon-tea",
+  "names": {
+   "en": "Afternoon Tea",
+   "ko": "잉글리시 애프터눈 티"
+  },
+  "level": 7,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 710,
+  "ingredients": [
+   {
+    "item": "recipe-tiramisu",
+    "qty": 1
+   },
+   {
+    "item": "any-jam",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-meat-burger",
+  "names": {
+   "en": "Meat Burger",
+   "ko": "미트버거"
+  },
+  "level": 8,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1350,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "plant-lettuce",
+    "qty": 1
+   },
+   {
+    "item": "item-meat",
+    "qty": 1
+   },
+   {
+    "item": "recipe-tomato-sauce",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-crayfish-sashimi",
+  "names": {
+   "en": "Crayfish Sashimi",
+   "ko": "랍스터 냉채"
+  },
+  "level": 8,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 850,
+  "ingredients": [
+   {
+    "item": "any-crayfish",
+    "qty": 3
+   },
+   {
+    "item": "plant-lettuce",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-baked-eggplant-w-meat",
+  "names": {
+   "en": "Baked Eggplant w/ Meat",
+   "ko": "미트소스 가지 그라탱"
+  },
+  "level": 9,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1230,
+  "ingredients": [
+   {
+    "item": "plant-eggplant",
+    "qty": 1
+   },
+   {
+    "item": "item-meat",
+    "qty": 1
+   },
+   {
+    "item": "item-cooking-oil",
+    "qty": 1
+   },
+   {
+    "item": "recipe-tomato-sauce",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-candlelight-dinner",
+  "names": {
+   "en": "Candlelight Dinner",
+   "ko": "캔들라이트 디너"
+  },
+  "level": 9,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1760,
+  "ingredients": [
+   {
+    "item": "recipe-house-salad",
+    "qty": 1
+   },
+   {
+    "item": "recipe-smoked-fish-bagel",
+    "qty": 1
+   },
+   {
+    "item": "recipe-seafood-risotto",
+    "qty": 1
+   },
+   {
+    "item": "recipe-tiramisu",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-steamed-king-crab",
+  "names": {
+   "en": "Steamed King Crab",
+   "ko": "킹크랩 찜"
+  },
+  "level": 10,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1987,
+  "ingredients": [
+   {
+    "item": "any-king-crab",
+    "qty": 3
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-savory-popcorn-bucket",
+  "names": {
+   "en": "Savory Popcorn Bucket",
+   "ko": "솔티 팝콘통"
   },
   "level": 1,
-  "collection": "Dreamlight Cinematics",
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 900,
+  "ingredients": [
+   {
+    "item": "plant-corn",
+    "qty": 1
+   },
+   {
+    "item": "any-mushroom",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-caramel-popcorn-bucket",
+  "names": {
+   "en": "Caramel Popcorn Bucket",
+   "ko": "캐러멜 팝콘통"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 820,
+  "ingredients": [
+   {
+    "item": "plant-corn",
+    "qty": 1
+   },
+   {
+    "item": "item-springday-brown-sugar",
+    "qty": 2
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-salsa-wavy-potato-chips",
+  "names": {
+   "en": "Salsa Wavy Potato Chips",
+   "ko": "살사 벌집 웨이브 감자칩"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 280,
   "ingredients": [
    {
     "item": "plant-potatoes",
@@ -2511,212 +1397,187 @@
  {
   "id": "recipe-savory-double-combo-bucket",
   "names": {
-   "en": "Savory Double Combo Bucket"
+   "en": "Savory Double Combo Bucket",
+   "ko": "솔티 듀얼 통"
   },
   "level": 1,
-  "collection": "Dreamlight Cinematics",
-  "ingredients": []
- },
- {
-  "id": "recipe-savory-popcorn-bucket",
-  "names": {
-   "en": "Savory Popcorn Bucket"
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
   },
-  "level": 1,
-  "collection": "Dreamlight Cinematics",
+  "price": 1230,
   "ingredients": [
    {
-    "item": "plant-corn",
+    "item": "recipe-savory-popcorn-bucket",
     "qty": 1
    },
    {
-    "item": "item-butter",
+    "item": "recipe-salsa-wavy-potato-chips",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-sweet-duo-bucket",
+  "names": {
+   "en": "Sweet Duo Bucket",
+   "ko": "스위트 듀얼 통"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 1150,
+  "ingredients": [
+   {
+    "item": "recipe-caramel-popcorn-bucket",
+    "qty": 1
+   },
+   {
+    "item": "recipe-salsa-wavy-potato-chips",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-romaine-lettuce-taco",
+  "names": {
+   "en": "Romaine Lettuce Taco",
+   "ko": "로메인 타코"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 260,
+  "ingredients": [
+   {
+    "item": "plant-romaine-lettuce",
     "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-sea-grape-shiitake-chawanmushi",
-  "names": {
-   "en": "Sea Grape & Shiitake Chawanmushi"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-pasteurized-egg",
-    "qty": 1
    },
    {
-    "item": "item-shiitake",
-    "qty": 1
-   },
-   {
-    "item": "item-sea-grape",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-seafood-pizza",
-  "names": {
-   "en": "Seafood Pizza"
-  },
-  "level": 4,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-cheese",
-    "qty": 1
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-seafood-risotto",
-  "names": {
-   "en": "Seafood Risotto"
-  },
-  "level": 3,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "plant-tomato",
-    "qty": 1
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-seashell-pearl-cake",
-  "names": {
-   "en": "Seashell Pearl Cake"
-  },
-  "level": 1,
-  "collection": "Call of Whales",
-  "ingredients": [
-   {
-    "item": "fish-scallop",
-    "qty": 1
-   },
-   {
-    "item": "item-milk",
-    "qty": 1
-   },
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-shiitake-pie",
-  "names": {
-   "en": "Shiitake Pie"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "plant-wheat",
+    "item": "item-salsa-sauce",
     "qty": 1
    },
    {
     "item": "item-egg",
     "qty": 1
-   },
-   {
-    "item": "item-shiitake",
-    "qty": 2
    }
   ]
  },
  {
-  "id": "recipe-smoked-fish-bagel",
+  "id": "recipe-wild-vegetable-celtuce-taco",
   "names": {
-   "en": "Smoked Fish Bagel"
-  },
-  "level": 2,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "item-cheese",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-springdag-raspberry-black-tea",
-  "names": {
-   "en": "Springdag Raspberry Black Tea"
+   "en": "Wild Vegetable Celtuce Taco",
+   "ko": "나물 로메인 타코"
   },
   "level": 1,
-  "collection": "Dreamlight Cinematics",
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 330,
   "ingredients": [
    {
-    "item": "item-tea-leaves",
-    "qty": 1
-   },
-   {
-    "item": "item-springday-brown-sugar",
+    "item": "any-wild-vegetable",
     "qty": 2
    },
    {
-    "item": "item-raspberry",
+    "item": "recipe-romaine-lettuce-taco",
     "qty": 1
    }
   ]
  },
  {
-  "id": "recipe-springday-apple-black-tea",
+  "id": "recipe-wild-bracken-celtuce-taco",
   "names": {
-   "en": "Springday Apple Black Tea"
+   "en": "Wild Bracken Celtuce Taco",
+   "ko": "야생 고사리 로메인 타코"
   },
   "level": 1,
-  "collection": "Dreamlight Cinematics",
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 330,
   "ingredients": [
    {
-    "item": "item-tea-leaves",
-    "qty": 1
-   },
-   {
-    "item": "item-springday-brown-sugar",
+    "item": "item-fiddlehead",
     "qty": 2
    },
    {
-    "item": "item-apple",
+    "item": "recipe-romaine-lettuce-taco",
     "qty": 1
    }
   ]
  },
  {
-  "id": "recipe-springday-blueberry-black-tea",
+  "id": "recipe-wild-garlic-mustard-celtuce-taco",
   "names": {
-   "en": "Springday Blueberry Black Tea"
+   "en": "Wild Garlic Mustard Celtuce Taco",
+   "ko": "산마늘 로메인 타코"
   },
   "level": 1,
-  "collection": "Dreamlight Cinematics",
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 330,
   "ingredients": [
    {
-    "item": "item-tea-leaves",
-    "qty": 1
-   },
-   {
-    "item": "item-springday-brown-sugar",
+    "item": "item-tall-mustard",
     "qty": 2
    },
    {
-    "item": "item-blueberry",
+    "item": "recipe-romaine-lettuce-taco",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-wild-burdock-celtuce-taco",
+  "names": {
+   "en": "Wild Burdock Celtuce Taco",
+   "ko": "산우엉 로메인 타코"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 330,
+  "ingredients": [
+   {
+    "item": "item-burdock",
+    "qty": 2
+   },
+   {
+    "item": "recipe-romaine-lettuce-taco",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-wild-mustard-greens-celtuce-taco",
+  "names": {
+   "en": "Wild Mustard Greens Celtuce Taco",
+   "ko": "산겨자 로메인 타코"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 330,
+  "ingredients": [
+   {
+    "item": "item-mustard-greens",
+    "qty": 2
+   },
+   {
+    "item": "recipe-romaine-lettuce-taco",
     "qty": 1
    }
   ]
@@ -2724,13 +1585,157 @@
  {
   "id": "recipe-springday-fruit-black-tea",
   "names": {
-   "en": "Springday Fruit Black Tea"
+   "en": "Springday Fruit Black Tea",
+   "ko": "봄날 과일 홍차"
   },
   "level": 1,
-  "collection": "Dreamlight Cinematics",
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 460,
   "ingredients": [
    {
     "item": "item-tea-leaves",
+    "qty": 1
+   },
+   {
+    "item": "any-fruit",
+    "qty": 1
+   },
+   {
+    "item": "item-springday-brown-sugar",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-springday-apple-black-tea",
+  "names": {
+   "en": "Springday Apple Black Tea",
+   "ko": "봄날 사과 홍차"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 480,
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 1
+   },
+   {
+    "item": "item-apple",
+    "qty": 1
+   },
+   {
+    "item": "item-springday-brown-sugar",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-springday-mandarin-black-tea",
+  "names": {
+   "en": "Springday Mandarin Black Tea",
+   "ko": "봄날 오렌지 홍차"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 480,
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 1
+   },
+   {
+    "item": "item-mandarin",
+    "qty": 1
+   },
+   {
+    "item": "item-springday-brown-sugar",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-springday-blueberry-black-tea",
+  "names": {
+   "en": "Springday Blueberry Black Tea",
+   "ko": "봄날 블루베리 홍차"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 460,
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 1
+   },
+   {
+    "item": "item-blueberry",
+    "qty": 1
+   },
+   {
+    "item": "item-springday-brown-sugar",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-springdag-raspberry-black-tea",
+  "names": {
+   "en": "Springdag Raspberry Black Tea",
+   "ko": "봄날 라즈베리 홍차"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 480,
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 1
+   },
+   {
+    "item": "item-raspberry",
+    "qty": 1
+   },
+   {
+    "item": "item-springday-brown-sugar",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-springday-strawberry-black-tea",
+  "names": {
+   "en": "Springday Strawberry Black Tea",
+   "ko": "봄날 딸기 홍차"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 800,
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 1
+   },
+   {
+    "item": "plant-strawberry",
     "qty": 1
    },
    {
@@ -2742,10 +1747,15 @@
  {
   "id": "recipe-springday-grape-black-tea",
   "names": {
-   "en": "Springday Grape Black Tea"
+   "en": "Springday Grape Black Tea",
+   "ko": "봄날 포도 홍차"
   },
   "level": 1,
-  "collection": "Dreamlight Cinematics",
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 910,
   "ingredients": [
    {
     "item": "item-tea-leaves",
@@ -2762,34 +1772,17 @@
   ]
  },
  {
-  "id": "recipe-springday-mandarin-black-tea",
-  "names": {
-   "en": "Springday Mandarin Black Tea"
-  },
-  "level": 1,
-  "collection": "Dreamlight Cinematics",
-  "ingredients": [
-   {
-    "item": "item-springday-brown-sugar",
-    "qty": 2
-   },
-   {
-    "item": "item-tea-leaves",
-    "qty": 1
-   },
-   {
-    "item": "item-mandarin",
-    "qty": 1
-   }
-  ]
- },
- {
   "id": "recipe-springday-pineapple-black-tea",
   "names": {
-   "en": "Springday Pineapple Black Tea"
+   "en": "Springday Pineapple Black Tea",
+   "ko": "봄날 파인애플 홍차"
   },
   "level": 1,
-  "collection": "Dreamlight Cinematics",
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
+  },
+  "price": 480,
   "ingredients": [
    {
     "item": "item-tea-leaves",
@@ -2806,179 +1799,28 @@
   ]
  },
  {
-  "id": "recipe-springday-strawberry-black-tea",
+  "id": "recipe-colorful-movie-combo",
   "names": {
-   "en": "Springday Strawberry Black Tea"
+   "en": "Colorful Movie Combo",
+   "ko": "디럭스 관람 세트"
   },
   "level": 1,
-  "collection": "Dreamlight Cinematics",
-  "ingredients": [
-   {
-    "item": "item-tea-leaves",
-    "qty": 1
-   },
-   {
-    "item": "item-springday-brown-sugar",
-    "qty": 2
-   },
-   {
-    "item": "plant-strawberry",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-starfruit-jam",
-  "names": {
-   "en": "Starfruit Jam"
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
   },
-  "level": 1,
-  "collection": "Call of Whales",
+  "price": 1960,
   "ingredients": [
    {
-    "item": "plant-starfruit",
-    "qty": 4
-   }
-  ]
- },
- {
-  "id": "recipe-starfruit-pearl-cake",
-  "names": {
-   "en": "Starfruit Pearl Cake"
-  },
-  "level": 1,
-  "collection": "Call of Whales",
-  "ingredients": [
-   {
-    "item": "fish-scallop",
+    "item": "recipe-springday-fruit-black-tea",
     "qty": 1
    },
    {
-    "item": "item-milk",
+    "item": "recipe-sweet-duo-bucket",
     "qty": 1
    },
    {
-    "item": "plant-wheat",
-    "qty": 1
-   },
-   {
-    "item": "plant-starfruit",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-steak-w-mashed-white-radish",
-  "names": {
-   "en": "Steak w/ Mashed White Radish"
-  },
-  "level": 1,
-  "collection": "Winter Frost Season",
-  "ingredients": [
-   {
-    "item": "item-butter",
-    "qty": 1
-   },
-   {
-    "item": "plant-white-radish",
-    "qty": 1
-   },
-   {
-    "item": "item-meat",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-steamed-golden-king-crab",
-  "names": {
-   "en": "Steamed Golden King Crab"
-  },
-  "level": 10,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-butter",
-    "qty": 1
-   },
-   {
-    "item": "fish-golden-king-crab",
-    "qty": 3
-   }
-  ]
- },
- {
-  "id": "recipe-steamed-king-crab",
-  "names": {
-   "en": "Steamed King Crab"
-  },
-  "level": 10,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "fish-king-crab",
-    "qty": 3
-   },
-   {
-    "item": "item-butter",
-    "qty": 1
-   }
-  ]
- },
- {
-  "id": "recipe-strawberry-jam",
-  "names": {
-   "en": "Strawberry Jam"
-  },
-  "level": 1,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "plant-strawberry",
-    "qty": 4
-   }
-  ]
- },
- {
-  "id": "recipe-strawberry-milkshake",
-  "names": {
-   "en": "Strawberry Milkshake"
-  },
-  "level": 11,
-  "collection": "Base Game",
-  "ingredients": [
-   {
-    "item": "item-milk",
-    "qty": 2
-   },
-   {
-    "item": "plant-strawberry",
-    "qty": 2
-   }
-  ]
- },
- {
-  "id": "recipe-strawberry-verbena-pie",
-  "names": {
-   "en": "Strawberry Verbena Pie"
-  },
-  "level": 1,
-  "collection": "Modular Streets",
-  "ingredients": [
-   {
-    "item": "plant-lemon-verbena",
-    "qty": 1
-   },
-   {
-    "item": "item-egg",
-    "qty": 1
-   },
-   {
-    "item": "item-butter",
-    "qty": 1
-   },
-   {
-    "item": "plant-strawberry",
+    "item": "recipe-wild-vegetable-celtuce-taco",
     "qty": 1
    }
   ]
@@ -2986,35 +1828,45 @@
  {
   "id": "recipe-supreme-movie-meal",
   "names": {
-   "en": "Supreme Movie Meal"
+   "en": "Supreme Movie Meal",
+   "ko": "프리미엄 관람 세트"
   },
   "level": 1,
-  "collection": "Dreamlight Cinematics",
-  "ingredients": []
- },
- {
-  "id": "recipe-sweet-duo-bucket",
-  "names": {
-   "en": "Sweet Duo Bucket"
+  "collection": {
+   "en": "Dreamlight Cinematics",
+   "ko": "꿈의 명암"
   },
-  "level": 1,
-  "collection": "Dreamlight Cinematics",
-  "ingredients": []
- },
- {
-  "id": "recipe-tiramisu",
-  "names": {
-   "en": "Tiramisu"
-  },
-  "level": 6,
-  "collection": "Base Game",
+  "price": 2370,
   "ingredients": [
    {
-    "item": "item-coffee-beans",
+    "item": "recipe-springday-fruit-black-tea",
     "qty": 1
    },
    {
-    "item": "item-cheese",
+    "item": "recipe-savory-double-combo-bucket",
+    "qty": 1
+   },
+   {
+    "item": "recipe-wild-vegetable-celtuce-taco",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-grass-cake",
+  "names": {
+   "en": "Grass Cake",
+   "ko": "잔디 케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 690,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
     "qty": 1
    },
    {
@@ -3022,69 +1874,1535 @@
     "qty": 1
    },
    {
+    "item": "item-matcha-powder",
+    "qty": 1
+   },
+   {
+    "item": "item-weed",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-colorful-egg-feast",
+  "names": {
+   "en": "Colorful Egg Feast",
+   "ko": "부활절 이스터에그 파티"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1650,
+  "ingredients": [
+   {
+    "item": "recipe-egg",
+    "qty": 1
+   },
+   {
+    "item": "recipe-purple-egg",
+    "qty": 1
+   },
+   {
+    "item": "recipe-green-egg",
+    "qty": 1
+   },
+   {
+    "item": "recipe-orange-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-purple-egg",
+  "names": {
+   "en": "Purple Egg",
+   "ko": "부활절 보라 달걀"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 620,
+  "ingredients": [
+   {
     "item": "item-egg",
     "qty": 1
+   },
+   {
+    "item": "plant-grape",
+    "qty": 1
    }
   ]
  },
  {
-  "id": "recipe-tomato-sauce",
+  "id": "recipe-green-egg",
   "names": {
-   "en": "Tomato Sauce"
+   "en": "Green Egg",
+   "ko": "부활절 초록 달걀"
   },
   "level": 1,
-  "collection": "Base Game",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 570,
   "ingredients": [
    {
-    "item": "plant-tomato",
-    "qty": 4
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-lettuce",
+    "qty": 1
    }
   ]
  },
  {
-  "id": "recipe-tomato-seafood-soup",
+  "id": "recipe-orange-egg",
   "names": {
-   "en": "Tomato Seafood Soup"
+   "en": "Orange Egg",
+   "ko": "부활절 주황 달걀"
   },
   "level": 1,
-  "collection": "Call of Whales",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 190,
   "ingredients": [
    {
-    "item": "item-glasswort",
+    "item": "item-egg",
     "qty": 1
    },
    {
-    "item": "fish-common-prawn",
+    "item": "item-apple",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-egg",
+  "names": {
+   "en": "Egg",
+   "ko": "부활절 달걀"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 190,
+  "ingredients": [
+   {
+    "item": "item-egg",
     "qty": 1
    },
    {
-    "item": "plant-tomato",
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-steamed-golden-king-crab",
+  "names": {
+   "en": "Steamed Golden King Crab",
+   "ko": "황금 킹크랩"
+  },
+  "level": 10,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 2980,
+  "ingredients": [
+   {
+    "item": "recipe-steamed-golden-king-crab",
+    "qty": 3
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-onsen-egg",
+  "names": {
+   "en": "Onsen Egg",
+   "ko": "온천란"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 130,
+  "ingredients": [
+   {
+    "item": "item-pasteurized-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-blue-european-crayfish-sashimi",
+  "names": {
+   "en": "Blue European Crayfish Sashimi",
+   "ko": "북유럽파란가재 냉채"
+  },
+  "level": 8,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1310,
+  "ingredients": [
+   {
+    "item": "fish-blue-european-crayfish",
+    "qty": 3
+   },
+   {
+    "item": "plant-lettuce",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-heart-puppies-con-panna",
+  "names": {
+   "en": "Heart Puppies Con Panna",
+   "ko": "하트 강아지"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Maltese",
+   "ko": "몰티즈"
+  },
+  "price": 760,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "recipe-coffee",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-maltese-canel",
+  "names": {
+   "en": "Maltese Canelé",
+   "ko": "몰티즈 카눌레"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Maltese",
+   "ko": "몰티즈"
+  },
+  "price": 910,
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
     "qty": 1
    },
    {
     "item": "plant-wheat",
     "qty": 1
+   },
+   {
+    "item": "plant-strawberry",
+    "qty": 1
    }
   ]
  },
  {
-  "id": "recipe-triangle-egg-yolk-pork-zongzi",
+  "id": "recipe-maltese-con-panna",
   "names": {
-   "en": "Triangle Egg Yolk & Pork Zongzi"
+   "en": "Maltese Con Panna",
+   "ko": "몰티즈 콘파나"
   },
   "level": 1,
-  "collection": "Midsummer Rhyme",
+  "collection": {
+   "en": "Maltese",
+   "ko": "몰티즈"
+  },
+  "price": 520,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 3
+   },
+   {
+    "item": "recipe-coffee",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-retriever-con-panna",
+  "names": {
+   "en": "Retriever Con Panna",
+   "ko": "리트리버 콘파나"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Maltese",
+   "ko": "몰티즈"
+  },
+  "price": 520,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "item-coffee-beans",
+    "qty": 1
+   },
+   {
+    "item": "recipe-coffee",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-retriever-canel",
+  "names": {
+   "en": "Retriever Canelé",
+   "ko": "리트리버 카눌레"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Maltese",
+   "ko": "몰티즈"
+  },
+  "price": 590,
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-coffee-beans",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-apple-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Apple Shaved Ice",
+   "ko": "브릭 그릇 사과 빙수"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 260,
+  "ingredients": [
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   },
+   {
+    "item": "item-apple",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-blueberry-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Blueberry Shaved Ice",
+   "ko": "브릭 그릇 블루베리 빙수"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 220,
+  "ingredients": [
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   },
+   {
+    "item": "item-blueberry",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-grape-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Grape Shaved Ice",
+   "ko": "브릭 그릇 포도 빙수"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 1110,
+  "ingredients": [
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   },
+   {
+    "item": "plant-grape",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-pineapple-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Pineapple Shaved Ice",
+   "ko": "브릭 그릇 파인애플 빙수"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 260,
+  "ingredients": [
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   },
+   {
+    "item": "plant-pineapple",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-mandarin-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Mandarin Shaved Ice",
+   "ko": "브릭 그릇 오렌지 빙수"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 260,
+  "ingredients": [
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   },
+   {
+    "item": "item-mandarin",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-fruit-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Fruit Shaved Ice",
+   "ko": "브릭 그릇 프루티 빙수"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 210,
+  "ingredients": [
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   },
+   {
+    "item": "any-fruit",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-raspberry-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Raspberry Shaved Ice",
+   "ko": "브릭 그릇 라즈베리 빙수"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 260,
+  "ingredients": [
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   },
+   {
+    "item": "item-raspberry",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-bowl-strawberry-shaved-ice",
+  "names": {
+   "en": "Brick Bowl Strawberry Shaved Ice",
+   "ko": "브릭 그릇 딸기 빙수"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 900,
+  "ingredients": [
+   {
+    "item": "item-condensed-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-ice",
+    "qty": 1
+   },
+   {
+    "item": "plant-strawberry",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-fruit-verbena-pie",
+  "names": {
+   "en": "Fruit Verbena Pie",
+   "ko": "프루티 버베나 스페셜 파이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 360,
+  "ingredients": [
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   },
+   {
+    "item": "any-fruit",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-apple-verbena-pie",
+  "names": {
+   "en": "Apple Verbena Pie",
+   "ko": "사과 버베나 스페셜 파이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 390,
+  "ingredients": [
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   },
+   {
+    "item": "item-apple",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-blueberry-verbena-pie",
+  "names": {
+   "en": "Blueberry Verbena Pie",
+   "ko": "블루베리 버베나 스페셜 파이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 360,
+  "ingredients": [
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   },
+   {
+    "item": "item-blueberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-grape-verbena-pie",
+  "names": {
+   "en": "Grape Verbena Pie",
+   "ko": "포도 버베나 스페셜 파이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 810,
+  "ingredients": [
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   },
+   {
+    "item": "plant-grape",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-pineapple-verbena-pie",
+  "names": {
+   "en": "Pineapple Verbena Pie",
+   "ko": "파인애플 버베나 스페셜 파이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 380,
+  "ingredients": [
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   },
+   {
+    "item": "plant-pineapple",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-raspberry-verbena-pie",
+  "names": {
+   "en": "Raspberry Verbena Pie",
+   "ko": "라즈베리 버베나 스페셜 파이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 380,
+  "ingredients": [
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   },
+   {
+    "item": "item-raspberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-strawberry-verbena-pie",
+  "names": {
+   "en": "Strawberry Verbena Pie",
+   "ko": "딸기 버베나 스페셜 파이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 710,
+  "ingredients": [
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   },
+   {
+    "item": "plant-strawberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-mandarin-verbena-pie",
+  "names": {
+   "en": "Mandarin Verbena Pie",
+   "ko": "오렌지 버베나 스페셜 파이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 360,
+  "ingredients": [
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-lemon-verbena",
+    "qty": 1
+   },
+   {
+    "item": "item-mandarin",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-oyster-mushroom-patty-burger",
+  "names": {
+   "en": "Brick Oyster Mushroom Patty Burger",
+   "ko": "브릭 패티 느타리버섯 버거"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 450,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-meat-patty",
+    "qty": 1
+   },
+   {
+    "item": "item-oyster-mushroom",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-mushroom-patty-burger",
+  "names": {
+   "en": "Brick Mushroom Patty Burger",
+   "ko": "브릭 패티 머시룸 버거"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 450,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-meat-patty",
+    "qty": 1
+   },
+   {
+    "item": "any-mushroom",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-shiitake-patty-burger",
+  "names": {
+   "en": "Brick Shiitake Patty Burger",
+   "ko": "브릭 패티 표고버섯 버거"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 450,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-meat-patty",
+    "qty": 1
+   },
+   {
+    "item": "item-shiitake",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-black-truffle-patty-burger",
+  "names": {
+   "en": "Brick Black Truffle Patty Burger",
+   "ko": "브릭 패티 검은 트러플버섯 버거"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 780,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-meat-patty",
+    "qty": 1
+   },
+   {
+    "item": "item-black-truffle",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-button-mushroom-patty-burger",
+  "names": {
+   "en": "Brick Button Mushroom Patty Burger",
+   "ko": "브릭 패티 양송이버섯 버거"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 450,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-meat-patty",
+    "qty": 1
+   },
+   {
+    "item": "item-button-mushroom",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-fun-combo-set",
+  "names": {
+   "en": "Brick Fun Combo Set",
+   "ko": "브릭 재미 세트"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 1070,
+  "ingredients": [
+   {
+    "item": "any-brick-burger",
+    "qty": 1
+   },
+   {
+    "item": "any-brick-shaved-ice",
+    "qty": 1
+   },
+   {
+    "item": "any-verbena-pie",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-brick-penny-bun-patty-burger",
+  "names": {
+   "en": "Brick Penny Bun Patty Burger",
+   "ko": "브릭 패티 그물버섯 버거"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Modular Streets",
+   "ko": "블록 시가지"
+  },
+  "price": 450,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-brick-meat-patty",
+    "qty": 1
+   },
+   {
+    "item": "item-penny-bun",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-crayfish-avocado-cup",
+  "names": {
+   "en": "Crayfish Avocado Cup",
+   "ko": "새우 아보카도 컵"
+  },
+  "level": 13,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1560,
+  "ingredients": [
+   {
+    "item": "any-crayfish",
+    "qty": 2
+   },
+   {
+    "item": "plant-avocado",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-cheese-crayfish-stuffed-crab-claws",
+  "names": {
+   "en": "Cheese Crayfish Stuffed Crab Claws",
+   "ko": "치즈 새우와 집게발 튀김"
+  },
+  "level": 13,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1440,
+  "ingredients": [
+   {
+    "item": "any-king-crab",
+    "qty": 2
+   },
+   {
+    "item": "any-crayfish",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-exquisite-afternoon-tea",
+  "names": {
+   "en": "Exquisite Afternoon Tea",
+   "ko": "고급 애프터눈 티 세트"
+  },
+  "level": 12,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 2970,
+  "ingredients": [
+   {
+    "item": "recipe-cheese-cake",
+    "qty": 2
+   },
+   {
+    "item": "recipe-mellow-black-tea",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-milkshake",
+  "names": {
+   "en": "Milkshake",
+   "ko": "밀크세이크"
+  },
+  "level": 11,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 400,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "any-fruit",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-blueberry-milkshake",
+  "names": {
+   "en": "Blueberry Milkshake",
+   "ko": "블루베리 밀크세이크"
+  },
+  "level": 11,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 400,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "item-blueberry",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-raspberry-milkshake",
+  "names": {
+   "en": "Raspberry Milkshake",
+   "ko": "라즈베리 밀크세이크"
+  },
+  "level": 11,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 440,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "item-raspberry",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-apple-milkshake",
+  "names": {
+   "en": "Apple Milkshake",
+   "ko": "사과 밀크세이크"
+  },
+  "level": 11,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 450,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "item-apple",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-mandarin-milkshake",
+  "names": {
+   "en": "Mandarin Milkshake",
+   "ko": "오렌지 밀크세이크"
+  },
+  "level": 11,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 450,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "item-mandarin",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-pineapple-milkshake",
+  "names": {
+   "en": "Pineapple Milkshake",
+   "ko": "파인애플 밀크세이크"
+  },
+  "level": 11,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 440,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "plant-pineapple",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-matcha-milkshake",
+  "names": {
+   "en": "Matcha Milkshake",
+   "ko": "말차 밀크세이크"
+  },
+  "level": 11,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 840,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "item-matcha-powder",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-strawberry-milkshake",
+  "names": {
+   "en": "Strawberry Milkshake",
+   "ko": "딸기 밀크세이크"
+  },
+  "level": 11,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1090,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "plant-strawberry",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-grape-milkshake",
+  "names": {
+   "en": "Grape Milkshake",
+   "ko": "포도 밀크세이크"
+  },
+  "level": 11,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1300,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "plant-grape",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-cocoa-milkshake",
+  "names": {
+   "en": "Cocoa Milkshake",
+   "ko": "초코 밀크세이크"
+  },
+  "level": 11,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1000,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "plant-cacao-bean",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-mellow-black-tea",
+  "names": {
+   "en": "Mellow Black Tea",
+   "ko": "진한 홍차"
+  },
+  "level": 11,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 840,
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-mellow-milk-tea",
+  "names": {
+   "en": "Mellow Milk Tea",
+   "ko": "밀크티"
+  },
+  "level": 11,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 840,
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-cocoa-milk-tea",
+  "names": {
+   "en": "Cocoa Milk Tea",
+   "ko": "코코아 밀크티"
+  },
+  "level": 11,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1120,
+  "ingredients": [
+   {
+    "item": "item-tea-leaves",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-cacao-bean",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-green-tea",
+  "names": {
+   "en": "Green Tea",
+   "ko": "상큼한 그린티"
+  },
+  "level": 12,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 500,
+  "ingredients": [
+   {
+    "item": "plant-tea-leaf",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-green-milk-tea",
+  "names": {
+   "en": "Green Milk Tea",
+   "ko": "상큼한 그린 밀크티"
+  },
+  "level": 12,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 500,
+  "ingredients": [
+   {
+    "item": "plant-tea-leaf",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-matcha-green-milk-tea",
+  "names": {
+   "en": "Matcha Green Milk Tea",
+   "ko": "말차 그린 밀크티"
+  },
+  "level": 12,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 700,
+  "ingredients": [
+   {
+    "item": "plant-tea-leaf",
+    "qty": 2
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-matcha-powder",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-daisy-tea",
+  "names": {
+   "en": "Daisy Tea",
+   "ko": "국화차"
+  },
+  "level": 12,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 600,
+  "ingredients": [
+   {
+    "item": "plant-tea-leaf",
+    "qty": 2
+   },
+   {
+    "item": "item-white-daisy",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-rose-tea",
+  "names": {
+   "en": "Rose Tea",
+   "ko": "로즈티"
+  },
+  "level": 12,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 1930,
+  "ingredients": [
+   {
+    "item": "plant-tea-leaf",
+    "qty": 2
+   },
+   {
+    "item": "item-red-rose",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-rainbow-heart",
+  "names": {
+   "en": "Rainbow Heart",
+   "ko": "무지개 하트 캔디"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Rainbow Verse",
+   "ko": "무지개의 진심"
+  },
+  "price": 170,
+  "ingredients": [
+   {
+    "item": "any-fruit",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-rainbow-spark",
+  "names": {
+   "en": "Rainbow Spark",
+   "ko": "무지개 심쿵 젤리"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Rainbow Verse",
+   "ko": "무지개의 진심"
+  },
+  "price": 170,
+  "ingredients": [
+   {
+    "item": "any-fruit",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-pillow-shaped-egg-yolk-pork-zongzi",
+  "names": {
+   "en": "Pillow-Shaped Egg Yolk & Pork Zongzi",
+   "ko": "사각 노른자 고기 쫑즈"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Midsummer Rhyme",
+   "ko": "한여름의 노래"
+  },
+  "price": 460,
   "ingredients": [
    {
     "item": "item-bamboo-leaf",
     "qty": 1
    },
    {
-    "item": "item-egg",
+    "item": "plant-paddy",
     "qty": 1
    },
    {
-    "item": "plant-paddy",
+    "item": "item-egg",
     "qty": 1
    },
    {
@@ -3096,10 +3414,15 @@
  {
   "id": "recipe-triangle-plain-rice-zongzi",
   "names": {
-   "en": "Triangle Plain Rice Zongzi"
+   "en": "Triangle Plain Rice Zongzi",
+   "ko": "삼각 쌀 쫑즈"
   },
   "level": 1,
-  "collection": "Midsummer Rhyme",
+  "collection": {
+   "en": "Midsummer Rhyme",
+   "ko": "한여름의 노래"
+  },
+  "price": 240,
   "ingredients": [
    {
     "item": "item-bamboo-leaf",
@@ -3108,49 +3431,578 @@
    {
     "item": "plant-paddy",
     "qty": 1
+   },
+   {
+    "item": "item-red-bean",
+    "qty": 2
    }
   ]
  },
  {
   "id": "recipe-triangle-red-bean-zongzi",
   "names": {
-   "en": "Triangle Red Bean Zongzi"
+   "en": "Triangle Red Bean Zongzi",
+   "ko": "삼각 통팥 쫑즈"
   },
   "level": 1,
-  "collection": "Midsummer Rhyme",
+  "collection": {
+   "en": "Midsummer Rhyme",
+   "ko": "한여름의 노래"
+  },
+  "price": 260,
   "ingredients": [
    {
     "item": "item-bamboo-leaf",
     "qty": 1
    },
    {
-    "item": "item-red-bean",
-    "qty": 2
-   },
-   {
     "item": "plant-paddy",
     "qty": 1
+   },
+   {
+    "item": "item-red-bean",
+    "qty": 2
    }
   ]
  },
  {
-  "id": "recipe-violet-roll-cake",
+  "id": "recipe-triangle-egg-yolk-pork-zongzi",
   "names": {
-   "en": "Violet Roll Cake"
+   "en": "Triangle Egg Yolk & Pork Zongzi",
+   "ko": "삼각 노른자 고기 쫑즈"
   },
   "level": 1,
-  "collection": "Base Game",
+  "collection": {
+   "en": "Midsummer Rhyme",
+   "ko": "한여름의 노래"
+  },
+  "price": 460,
   "ingredients": [
+   {
+    "item": "item-bamboo-leaf",
+    "qty": 1
+   },
+   {
+    "item": "plant-paddy",
+    "qty": 1
+   },
    {
     "item": "item-egg",
     "qty": 1
    },
    {
-    "item": "item-violet-sugar",
+    "item": "item-meat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-pillow-shaped-plain-rice-zongzi",
+  "names": {
+   "en": "Pillow-Shaped Plain Rice Zongzi",
+   "ko": "사각 쌀 쫑즈"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Midsummer Rhyme",
+   "ko": "한여름의 노래"
+  },
+  "price": 240,
+  "ingredients": [
+   {
+    "item": "item-bamboo-leaf",
+    "qty": 1
+   },
+   {
+    "item": "plant-paddy",
+    "qty": 1
+   },
+   {
+    "item": "item-red-bean",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-pillow-shaped-red-bean-zongzi",
+  "names": {
+   "en": "Pillow-Shaped Red Bean Zongzi",
+   "ko": "사각 팥소 쫑즈"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Midsummer Rhyme",
+   "ko": "한여름의 노래"
+  },
+  "price": 260,
+  "ingredients": [
+   {
+    "item": "item-bamboo-leaf",
+    "qty": 1
+   },
+   {
+    "item": "plant-paddy",
+    "qty": 1
+   },
+   {
+    "item": "item-red-bean",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-tomato-seafood-soup",
+  "names": {
+   "en": "Tomato Seafood Soup",
+   "ko": "토마토 해산물 수프"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of Whales",
+   "ko": "고래 탐사 시즌"
+  },
+  "price": 450,
+  "ingredients": [
+   {
+    "item": "fish-common-prawn",
+    "qty": 1
+   },
+   {
+    "item": "plant-tomato",
+    "qty": 1
+   },
+   {
+    "item": "item-glasswort",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-ocean-iced-drink",
+  "names": {
+   "en": "Ocean Iced Drink",
+   "ko": "오션 에이드"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of Whales",
+   "ko": "고래 탐사 시즌"
+  },
+  "price": 190,
+  "ingredients": [
+   {
+    "item": "item-spirulina-powder",
     "qty": 2
    },
    {
+    "item": "plant-starfruit",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-ocean-feast",
+  "names": {
+   "en": "Ocean Feast",
+   "ko": "바다의 향연"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of Whales",
+   "ko": "고래 탐사 시즌"
+  },
+  "price": 1700,
+  "ingredients": [
+   {
+    "item": "recipe-tomato-seafood-soup",
+    "qty": 1
+   },
+   {
+    "item": "recipe-ocean-iced-drink",
+    "qty": 1
+   },
+   {
+    "item": "any-pearl-cake",
+    "qty": 1
+   },
+   {
+    "item": "any-squid-jam",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-seashell-pearl-cake",
+  "names": {
+   "en": "Seashell Pearl Cake",
+   "ko": "조개 진주 미니케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of Whales",
+   "ko": "고래 탐사 시즌"
+  },
+  "price": 570,
+  "ingredients": [
+   {
+    "item": "fish-scallop",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
     "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "any-fruit",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-starfruit-pearl-cake",
+  "names": {
+   "en": "Starfruit Pearl Cake",
+   "ko": "스타프루트 진주 미니케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of Whales",
+   "ko": "고래 탐사 시즌"
+  },
+  "price": 570,
+  "ingredients": [
+   {
+    "item": "fish-scallop",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-starfruit",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-apple-pearl-cake",
+  "names": {
+   "en": "Apple Pearl Cake",
+   "ko": "사과 진주 미니케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of Whales",
+   "ko": "고래 탐사 시즌"
+  },
+  "price": 590,
+  "ingredients": [
+   {
+    "item": "fish-scallop",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-apple",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-mandarin-pearl-cake",
+  "names": {
+   "en": "Mandarin Pearl Cake",
+   "ko": "오렌지 진주 미니케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of Whales",
+   "ko": "고래 탐사 시즌"
+  },
+  "price": 590,
+  "ingredients": [
+   {
+    "item": "fish-scallop",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-mandarin",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-blueberry-pearl-cake",
+  "names": {
+   "en": "Blueberry Pearl Cake",
+   "ko": "블루베리 진주 미니케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of Whales",
+   "ko": "고래 탐사 시즌"
+  },
+  "price": 570,
+  "ingredients": [
+   {
+    "item": "fish-scallop",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-blueberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-raspberry-pearl-cake",
+  "names": {
+   "en": "Raspberry Pearl Cake",
+   "ko": "라즈베리 진주 미니케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of Whales",
+   "ko": "고래 탐사 시즌"
+  },
+  "price": 590,
+  "ingredients": [
+   {
+    "item": "fish-scallop",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-raspberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-squid-w-fruit-jam",
+  "names": {
+   "en": "Grilled Squid w/ Fruit Jam",
+   "ko": "잼 오징어구이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of Whales",
+   "ko": "고래 탐사 시즌"
+  },
+  "price": 440,
+  "ingredients": [
+   {
+    "item": "fish-japanese-flying-squid",
+    "qty": 1
+   },
+   {
+    "item": "item-sea-grape",
+    "qty": 1
+   },
+   {
+    "item": "item-wakame",
+    "qty": 1
+   },
+   {
+    "item": "any-jam",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-squid-w-apple-jam",
+  "names": {
+   "en": "Grilled Squid w/ Apple Jam",
+   "ko": "사과 잼 오징어구이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of Whales",
+   "ko": "고래 탐사 시즌"
+  },
+  "price": 550,
+  "ingredients": [
+   {
+    "item": "fish-japanese-flying-squid",
+    "qty": 1
+   },
+   {
+    "item": "item-sea-grape",
+    "qty": 1
+   },
+   {
+    "item": "item-wakame",
+    "qty": 1
+   },
+   {
+    "item": "recipe-apple-jam",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-squid-w-blueberry-jam",
+  "names": {
+   "en": "Grilled Squid w/ Blueberry Jam",
+   "ko": "블루베리 잼 오징어구이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of Whales",
+   "ko": "고래 탐사 시즌"
+  },
+  "price": 450,
+  "ingredients": [
+   {
+    "item": "fish-japanese-flying-squid",
+    "qty": 1
+   },
+   {
+    "item": "item-sea-grape",
+    "qty": 1
+   },
+   {
+    "item": "item-wakame",
+    "qty": 1
+   },
+   {
+    "item": "recipe-blueberry-jam",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-squid-w-starfruit-jam",
+  "names": {
+   "en": "Grilled Squid w/ Starfruit Jam",
+   "ko": "스타프루트 잼 오징어구이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of Whales",
+   "ko": "고래 탐사 시즌"
+  },
+  "price": 480,
+  "ingredients": [
+   {
+    "item": "fish-japanese-flying-squid",
+    "qty": 1
+   },
+   {
+    "item": "item-sea-grape",
+    "qty": 1
+   },
+   {
+    "item": "item-wakame",
+    "qty": 1
+   },
+   {
+    "item": "recipe-starfruit-jam",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-squid-w-pineapple-jam",
+  "names": {
+   "en": "Grilled Squid w/ Pineapple Jam",
+   "ko": "파인애플 잼 오징어구이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of Whales",
+   "ko": "고래 탐사 시즌"
+  },
+  "price": 560,
+  "ingredients": [
+   {
+    "item": "fish-japanese-flying-squid",
+    "qty": 1
+   },
+   {
+    "item": "item-sea-grape",
+    "qty": 1
+   },
+   {
+    "item": "item-wakame",
+    "qty": 1
+   },
+   {
+    "item": "recipe-pineapple-jam",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-grilled-squid-w-strawberry-jam",
+  "names": {
+   "en": "Grilled Squid w/ Strawberry Jam",
+   "ko": "딸기 잼 오징어구이"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of Whales",
+   "ko": "고래 탐사 시즌"
+  },
+  "price": 1860,
+  "ingredients": [
+   {
+    "item": "fish-japanese-flying-squid",
+    "qty": 1
+   },
+   {
+    "item": "item-sea-grape",
+    "qty": 1
+   },
+   {
+    "item": "item-wakame",
+    "qty": 1
+   },
+   {
+    "item": "recipe-strawberry-jam",
     "qty": 1
    }
   ]
@@ -3158,96 +4010,1268 @@
  {
   "id": "recipe-wakame-meatball-soup",
   "names": {
-   "en": "Wakame Meatball Soup"
+   "en": "Wakame Meatball Soup",
+   "ko": "미역 완자탕"
   },
   "level": 1,
-  "collection": "Base Game",
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 500,
+  "ingredients": [
+   {
+    "item": "item-wakame",
+    "qty": 2
+   },
+   {
+    "item": "item-meat",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-starfruit-jam",
+  "names": {
+   "en": "Starfruit Jam",
+   "ko": "스타프루트 잼"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 200,
+  "ingredients": [
+   {
+    "item": "plant-starfruit",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-sea-grape-shiitake-chawanmushi",
+  "names": {
+   "en": "Sea Grape & Shiitake Chawanmushi",
+   "ko": "바다포도 표고버섯 달걀찜"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 230,
+  "ingredients": [
+   {
+    "item": "item-sea-grape",
+    "qty": 2
+   },
+   {
+    "item": "item-shiitake",
+    "qty": 1
+   },
+   {
+    "item": "item-pasteurized-egg",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-glasswort-shrimp-fried-rice",
+  "names": {
+   "en": "Glasswort & Shrimp Fried Rice",
+   "ko": "바다 아스파라거스 새우 볶음밥"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 160,
+  "ingredients": [
+   {
+    "item": "plant-paddy",
+    "qty": 1
+   },
+   {
+    "item": "item-glasswort",
+    "qty": 2
+   },
+   {
+    "item": "fish-common-prawn",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-my-melody-crepe",
+  "names": {
+   "en": "My Melody Crepe",
+   "ko": "마이멜로디 크레페"
+  },
+  "level": 1,
+  "collection": {
+   "en": "SANRIO CHARACTERS",
+   "ko": "SANRIO CHARACTERS"
+  },
+  "price": 670,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-cinnamoroll-crepe",
+  "names": {
+   "en": "Cinnamoroll Crepe",
+   "ko": "시나모롤 크레페"
+  },
+  "level": 1,
+  "collection": {
+   "en": "SANRIO CHARACTERS",
+   "ko": "SANRIO CHARACTERS"
+  },
+  "price": 670,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-coffee-beans",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-kuromi-crepe",
+  "names": {
+   "en": "Kuromi Crepe",
+   "ko": "쿠로미 크레페"
+  },
+  "level": 1,
+  "collection": {
+   "en": "SANRIO CHARACTERS",
+   "ko": "SANRIO CHARACTERS"
+  },
+  "price": 670,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-raspberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-iced-cup-coffee",
+  "names": {
+   "en": "Iced-Cup Coffee",
+   "ko": "얼음컵 커피"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Winter Frost Season",
+   "ko": "빙설 시즌"
+  },
+  "price": 280,
+  "ingredients": [
+   {
+    "item": "item-frosted",
+    "qty": 1
+   },
+   {
+    "item": "item-coffee-beans",
+    "qty": 3
+   }
+  ]
+ },
+ {
+  "id": "recipe-iced-cup-latte",
+  "names": {
+   "en": "iced-Cup Latte",
+   "ko": "얼음컵 라떼"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Winter Frost Season",
+   "ko": "빙설 시즌"
+  },
+  "price": 280,
+  "ingredients": [
+   {
+    "item": "item-frosted",
+    "qty": 1
+   },
+   {
+    "item": "item-coffee-beans",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-steak-w-mashed-white-radish",
+  "names": {
+   "en": "Steak w/ Mashed White Radish",
+   "ko": "갈은 무와 스테이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Winter Frost Season",
+   "ko": "빙설 시즌"
+  },
+  "price": 630,
   "ingredients": [
    {
     "item": "item-meat",
     "qty": 2
    },
    {
-    "item": "item-wakame",
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "plant-white-radish",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-creamy-white-radish-soup",
+  "names": {
+   "en": "Creamy White Radish Soup",
+   "ko": "무 크림 수프"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Winter Frost Season",
+   "ko": "빙설 시즌"
+  },
+  "price": 340,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "plant-white-radish",
     "qty": 2
    }
   ]
  },
  {
-  "id": "recipe-wild-bracken-celtuce-taco",
+  "id": "recipe-original-frosted-pancake",
   "names": {
-   "en": "Wild Bracken Celtuce Taco"
+   "en": "Original Frosted Pancake",
+   "ko": "오리지널 슈가파우더 팬케이크"
   },
   "level": 1,
-  "collection": "Dreamlight Cinematics",
+  "collection": {
+   "en": "Winter Frost Season",
+   "ko": "빙설 시즌"
+  },
+  "price": 330,
   "ingredients": [
    {
-    "item": "item-fiddlehead",
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-frosted",
+    "qty": 1
+   },
+   {
+    "item": "item-blueberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-blueberry-frosted-pancake",
+  "names": {
+   "en": "Blueberry Frosted Pancake",
+   "ko": "블루베리 슈가파우더 팬케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Winter Frost Season",
+   "ko": "빙설 시즌"
+  },
+  "price": 330,
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-frosted",
+    "qty": 1
+   },
+   {
+    "item": "item-blueberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-raspberry-frosted-pancake",
+  "names": {
+   "en": "Raspberry Frosted Pancake",
+   "ko": "라즈베리 슈가파우더 팬케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Winter Frost Season",
+   "ko": "빙설 시즌"
+  },
+  "price": 350,
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-frosted",
+    "qty": 1
+   },
+   {
+    "item": "item-raspberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-apple-frosted-pancake",
+  "names": {
+   "en": "Apple Frosted Pancake",
+   "ko": "사과 슈가파우더 팬케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Winter Frost Season",
+   "ko": "빙설 시즌"
+  },
+  "price": 360,
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-frosted",
+    "qty": 1
+   },
+   {
+    "item": "item-apple",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-mandarin-frosted-pancake",
+  "names": {
+   "en": "Mandarin Frosted Pancake",
+   "ko": "오렌지 슈가파우더 팬케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Winter Frost Season",
+   "ko": "빙설 시즌"
+  },
+  "price": 360,
+  "ingredients": [
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-frosted",
+    "qty": 1
+   },
+   {
+    "item": "item-mandarin",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-aurora-banquet",
+  "names": {
+   "en": "Aurora Banquet",
+   "ko": "오로라 만찬"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Winter Frost Season",
+   "ko": "빙설 시즌"
+  },
+  "price": 1630,
+  "ingredients": [
+   {
+    "item": "recipe-steak-w-mashed-white-radish",
+    "qty": 1
+   },
+   {
+    "item": "recipe-creamy-white-radish-soup",
+    "qty": 1
+   },
+   {
+    "item": "recipe-iced-cup-coffee",
+    "qty": 1
+   },
+   {
+    "item": "recipe-apple-frosted-pancake",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-banchos-sea-grape-egg-rice-bowl",
+  "names": {
+   "en": "Bancho's Sea Grape Egg Rice Bowl",
+   "ko": "반쵸 추천 바다포도 계란덮밥"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Dave the Diver",
+   "ko": "데이브 더 다이버"
+  },
+  "price": 310,
+  "ingredients": [
+   {
+    "item": "plant-paddy",
+    "qty": 2
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-sea-grape",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-banchos-shrimp-tempura-sushi",
+  "names": {
+   "en": "Bancho's Shrimp Tempura Sushi",
+   "ko": "반쵸 추천 새우튀김 특초밥"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Dave the Diver",
+   "ko": "데이브 더 다이버"
+  },
+  "price": 430,
+  "ingredients": [
+   {
+    "item": "plant-paddy",
+    "qty": 1
+   },
+   {
+    "item": "item-cooking-oil",
+    "qty": 1
+   },
+   {
+    "item": "fish-oriental-shrimp",
+    "qty": 1
+   },
+   {
+    "item": "fish-common-prawn",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-milky-way-cookies",
+  "names": {
+   "en": "Milky Way Cookies",
+   "ko": "은하수 과자"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Base Game",
+   "ko": "기본"
+  },
+  "price": 830,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 2
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-cooking-oil",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-carrot-bbq",
+  "names": {
+   "en": "Carrot BBQ",
+   "ko": "당근 바비큐"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 710,
+  "ingredients": [
+   {
+    "item": "item-fruitwood-charcoal",
+    "qty": 1
+   },
+   {
+    "item": "item-meat",
+    "qty": 2
+   },
+   {
+    "item": "plant-carrot",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-corn-bbq",
+  "names": {
+   "en": "Corn BBQ",
+   "ko": "옥수수 바비큐"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 1070,
+  "ingredients": [
+   {
+    "item": "item-fruitwood-charcoal",
+    "qty": 1
+   },
+   {
+    "item": "item-meat",
+    "qty": 2
+   },
+   {
+    "item": "plant-corn",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-eggplant-bbq",
+  "names": {
+   "en": "Eggplant BBQ",
+   "ko": "가지 바비큐"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 960,
+  "ingredients": [
+   {
+    "item": "item-fruitwood-charcoal",
+    "qty": 1
+   },
+   {
+    "item": "item-meat",
+    "qty": 2
+   },
+   {
+    "item": "plant-eggplant",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-potato-bbq",
+  "names": {
+   "en": "Potato BBQ",
+   "ko": "감자 바비큐"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 640,
+  "ingredients": [
+   {
+    "item": "item-fruitwood-charcoal",
+    "qty": 1
+   },
+   {
+    "item": "item-meat",
+    "qty": 2
+   },
+   {
+    "item": "plant-potatoes",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-tomato-bbq",
+  "names": {
+   "en": "Tomato BBQ",
+   "ko": "토마토 바비큐"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 580,
+  "ingredients": [
+   {
+    "item": "item-fruitwood-charcoal",
+    "qty": 1
+   },
+   {
+    "item": "item-meat",
+    "qty": 2
+   },
+   {
+    "item": "plant-tomato",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-vegetable-bbq",
+  "names": {
+   "en": "Vegetable BBQ",
+   "ko": "채소 바비큐"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 580,
+  "ingredients": [
+   {
+    "item": "item-fruitwood-charcoal",
+    "qty": 1
+   },
+   {
+    "item": "item-meat",
     "qty": 2
    }
   ]
  },
  {
-  "id": "recipe-wild-burdock-celtuce-taco",
+  "id": "recipe-cactus-black-garfish-soup",
   "names": {
-   "en": "Wild Burdock Celtuce Taco"
+   "en": "Cactus Black Garfish Soup",
+   "ko": "선인장 검은 얼룩 가아피쉬 수프"
   },
   "level": 1,
-  "collection": "Dreamlight Cinematics",
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 400,
   "ingredients": [
    {
-    "item": "item-burdock",
+    "item": "plant-prickly-pear",
+    "qty": 1
+   },
+   {
+    "item": "item-date-syrup",
+    "qty": 2
+   },
+   {
+    "item": "fish-black-garfish",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-cactus-apple-juice",
+  "names": {
+   "en": "Cactus Apple Juice",
+   "ko": "선인장 사과 주스"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 270,
+  "ingredients": [
+   {
+    "item": "plant-prickly-pear",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-apple",
     "qty": 2
    }
   ]
  },
  {
-  "id": "recipe-wild-garlic-mustard-celtuce-taco",
+  "id": "recipe-cactus-blueberry-juice",
   "names": {
-   "en": "Wild Garlic Mustard Celtuce Taco"
+   "en": "Cactus Blueberry Juice",
+   "ko": "선인장 블루베리 주스"
   },
   "level": 1,
-  "collection": "Dreamlight Cinematics",
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 220,
   "ingredients": [
    {
-    "item": "item-tall-mustard",
+    "item": "plant-prickly-pear",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-blueberry",
     "qty": 2
    }
   ]
  },
  {
-  "id": "recipe-wild-mustard-greens-celtuce-taco",
+  "id": "recipe-cactus-fruit-juice",
   "names": {
-   "en": "Wild Mustard Greens Celtuce Taco"
+   "en": "Cactus Fruit Juice",
+   "ko": "선인장 생과일주스"
   },
   "level": 1,
-  "collection": "Dreamlight Cinematics",
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 220,
   "ingredients": [
    {
-    "item": "item-mustard-greens",
+    "item": "plant-prickly-pear",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-cactus-grape-juice",
+  "names": {
+   "en": "Cactus Grape Juice",
+   "ko": "선인장 포도 주스"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 1120,
+  "ingredients": [
+   {
+    "item": "plant-prickly-pear",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-grape",
     "qty": 2
    }
   ]
  },
  {
-  "id": "recipe-wild-vegetable-celtuce-taco",
+  "id": "recipe-cactus-mandarin-juice",
   "names": {
-   "en": "Wild Vegetable Celtuce Taco"
+   "en": "Cactus Mandarin Juice",
+   "ko": "선인장 오렌지 주스"
   },
   "level": 1,
-  "collection": "Dreamlight Cinematics",
-  "ingredients": []
- },
- {
-  "id": "recipe-yellow-roll-cake",
-  "names": {
-   "en": "Yellow Roll Cake"
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
   },
-  "level": 1,
-  "collection": "Base Game",
+  "price": 270,
   "ingredients": [
    {
-    "item": "item-yellow-sugar",
+    "item": "plant-prickly-pear",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-mandarin",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-cactus-pineapple-juice",
+  "names": {
+   "en": "Cactus Pineapple Juice",
+   "ko": "선인장 파인애플 주스"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 260,
+  "ingredients": [
+   {
+    "item": "plant-prickly-pear",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-pineapple",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-cactus-raspberry-juice",
+  "names": {
+   "en": "Cactus Raspberry Juice",
+   "ko": "선인장 라즈베리 주스"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 260,
+  "ingredients": [
+   {
+    "item": "plant-prickly-pear",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-raspberry",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-cactus-strawberry-juice",
+  "names": {
+   "en": "Cactus Strawberry Juice",
+   "ko": "선인장 딸기 주스"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 910,
+  "ingredients": [
+   {
+    "item": "plant-prickly-pear",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-strawberry",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-cactus-pale-gold-garfish-soup",
+  "names": {
+   "en": "Cactus Pale Gold Garfish Soup",
+   "ko": "선인장 연금색 가아피쉬 수프"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 400,
+  "ingredients": [
+   {
+    "item": "plant-prickly-pear",
+    "qty": 1
+   },
+   {
+    "item": "item-date-syrup",
+    "qty": 2
+   },
+   {
+    "item": "fish-pale-gold-garfish",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-cactus-fish-soup",
+  "names": {
+   "en": "Cactus Fish Soup",
+   "ko": "선인장 생선 수프"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 230,
+  "ingredients": [
+   {
+    "item": "plant-prickly-pear",
+    "qty": 1
+   },
+   {
+    "item": "item-date-syrup",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-cactus-brown-garfish-soup",
+  "names": {
+   "en": "Cactus Brown Garfish Soup",
+   "ko": "선인장 갈색 얼룩 가아피쉬 수프"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 400,
+  "ingredients": [
+   {
+    "item": "plant-prickly-pear",
+    "qty": 1
+   },
+   {
+    "item": "item-date-syrup",
+    "qty": 2
+   },
+   {
+    "item": "fish-brown-garfish",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-cactus-silver-garfish-soup",
+  "names": {
+   "en": "Cactus Silver Garfish Soup",
+   "ko": "선인장 은색 가아피쉬 수프"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 400,
+  "ingredients": [
+   {
+    "item": "plant-prickly-pear",
+    "qty": 1
+   },
+   {
+    "item": "item-date-syrup",
+    "qty": 2
+   },
+   {
+    "item": "fish-silver-garfish",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-primal-flavor-set",
+  "names": {
+   "en": "Primal Flavor Set",
+   "ko": "원시의 맛 세트"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 1300,
+  "ingredients": [
+   {
+    "item": "any-cactus-juice",
+    "qty": 2
+   },
+   {
+    "item": "any-bbq",
+    "qty": 1
+   },
+   {
+    "item": "any-cactus-soup",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-cactus-golden-garfish-soup",
+  "names": {
+   "en": "Cactus Golden Garfish Soup",
+   "ko": "선인장 황금 가아피쉬 수프"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Call of the Wild",
+   "ko": "원시의 부름"
+  },
+  "price": 500,
+  "ingredients": [
+   {
+    "item": "plant-prickly-pear",
+    "qty": 1
+   },
+   {
+    "item": "item-date-syrup",
+    "qty": 2
+   },
+   {
+    "item": "fish-golden-garfish",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-saucy-crispy-wings",
+  "names": {
+   "en": "Saucy Crispy Wings",
+   "ko": "소스 듬뿍 크리스피 윙"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Burger Temptation",
+   "ko": "버거운맛의 유혹"
+  },
+  "price": 450,
+  "ingredients": [
+   {
+    "item": "item-ace-chicken",
+    "qty": 3
+   },
+   {
+    "item": "item-cooking-oil",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-double-chicken-burger",
+  "names": {
+   "en": "Double Chicken Burger",
+   "ko": "더블 치킨버거"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Burger Temptation",
+   "ko": "버거운맛의 유혹"
+  },
+  "price": 1210,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 2
+   },
+   {
+    "item": "item-ace-chicken",
+    "qty": 1
+   },
+   {
+    "item": "plant-lettuce",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-juicy-7-layer-burger",
+  "names": {
+   "en": "Juicy 7-Layer Burger",
+   "ko": "육즙 폭발 7단 버거"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Burger Temptation",
+   "ko": "버거운맛의 유혹"
+  },
+  "price": 1220,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-ace-beef",
+    "qty": 2
+   },
+   {
+    "item": "plant-lettuce",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-moon-rabbit-melt-away-mini-cake",
+  "names": {
+   "en": "Moon Rabbit Melt-Away Mini Cake",
+   "ko": "달토끼의 사르르 미니케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Bountiful Autumn",
+   "ko": "풍성한 가을"
+  },
+  "price": 350,
+  "ingredients": [
+   {
+    "item": "item-rice-flour",
+    "qty": 2
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-osmanthus-jam",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-osmanthus-roasted-milk-tea",
+  "names": {
+   "en": "Osmanthus Roasted Milk Tea",
+   "ko": "계화 로스팅 밀크티"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Bountiful Autumn",
+   "ko": "풍성한 가을"
+  },
+  "price": 570,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "item-osmanthus-jam",
+    "qty": 1
+   },
+   {
+    "item": "item-tea-leaves",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-jade-rabbit-snowy-mooncake",
+  "names": {
+   "en": "Jade Rabbit Snowy Mooncake",
+   "ko": "옥토끼 아이스 월병"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Bountiful Autumn",
+   "ko": "풍성한 가을"
+  },
+  "price": 250,
+  "ingredients": [
+   {
+    "item": "item-rice-flour",
     "qty": 2
    },
    {
@@ -3255,7 +5279,1054 @@
     "qty": 1
    },
    {
+    "item": "item-red-bean",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-jade-rabbit-snowy-mooncake-box",
+  "names": {
+   "en": "Jade Rabbit Snowy Mooncake Box",
+   "ko": "대용량 옥토끼 아이스 월병"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Bountiful Autumn",
+   "ko": "풍성한 가을"
+  },
+  "price": 1100,
+  "ingredients": [
+   {
+    "item": "recipe-jade-rabbit-snowy-mooncake",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "recipe-mooncake",
+  "names": {
+   "en": "Mooncake",
+   "ko": "월병"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Bountiful Autumn",
+   "ko": "풍성한 가을"
+  },
+  "price": 820,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 2
+   },
+   {
     "item": "item-egg",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-creamy-custard-mooncake",
+  "names": {
+   "en": "Creamy Custard Mooncake",
+   "ko": "크리미 커스터드 월병"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Bountiful Autumn",
+   "ko": "풍성한 가을"
+  },
+  "price": 2610,
+  "ingredients": [
+   {
+    "item": "recipe-mooncake",
+    "qty": 3
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-chocolate-mooncake",
+  "names": {
+   "en": "Chocolate Mooncake",
+   "ko": "초콜릿 월병"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Bountiful Autumn",
+   "ko": "풍성한 가을"
+  },
+  "price": 1050,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 2
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "plant-cacao-bean",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-chocolate-mooncake-box",
+  "names": {
+   "en": "Chocolate Mooncake Box",
+   "ko": "대용량 초콜릿 월병"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Bountiful Autumn",
+   "ko": "풍성한 가을"
+  },
+  "price": 3300,
+  "ingredients": [
+   {
+    "item": "recipe-chocolate-mooncake",
+    "qty": 3
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-physalis-hot-cocoa",
+  "names": {
+   "en": "Physalis Hot Cocoa",
+   "ko": "꽈리향 핫코코아"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 240,
+  "ingredients": [
+   {
+    "item": "plant-physalis",
+    "qty": 1
+   },
+   {
+    "item": "item-cinnamon-cocoa",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "any-fruit",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-apple-physalis-hot-cocoa",
+  "names": {
+   "en": "Apple & Physalis Hot Cocoa",
+   "ko": "사과&꽈리 핫코코아"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 260,
+  "ingredients": [
+   {
+    "item": "plant-physalis",
+    "qty": 1
+   },
+   {
+    "item": "item-cinnamon-cocoa",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-apple",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-mandarin-physalis-hot-cocoa",
+  "names": {
+   "en": "Mandarin & Physalis Hot Cocoa",
+   "ko": "오렌지&꽈리 핫코코아"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 260,
+  "ingredients": [
+   {
+    "item": "plant-physalis",
+    "qty": 1
+   },
+   {
+    "item": "item-cinnamon-cocoa",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-mandarin",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-blueberry-physalis-hot-cocoa",
+  "names": {
+   "en": "Blueberry & Physalis Hot Cocoa",
+   "ko": "블루베리&꽈리 핫코코아"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 240,
+  "ingredients": [
+   {
+    "item": "plant-physalis",
+    "qty": 1
+   },
+   {
+    "item": "item-cinnamon-cocoa",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-blueberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-raspberry-physalis-hot-cocoa",
+  "names": {
+   "en": "Raspberry & Physalis Hot Cocoa",
+   "ko": "라즈베리&꽈리 핫코코아"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 260,
+  "ingredients": [
+   {
+    "item": "plant-physalis",
+    "qty": 1
+   },
+   {
+    "item": "item-cinnamon-cocoa",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-raspberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-strawberry-physalis-hot-cocoa",
+  "names": {
+   "en": "Strawberry & Physalis Hot Cocoa",
+   "ko": "딸기&꽈리 핫코코아"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 580,
+  "ingredients": [
+   {
+    "item": "plant-physalis",
+    "qty": 1
+   },
+   {
+    "item": "item-cinnamon-cocoa",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-strawberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-grape-physalis-hot-cocoa",
+  "names": {
+   "en": "Grape & Physalis Hot Cocoa",
+   "ko": "포도&꽈리 핫코코아"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 690,
+  "ingredients": [
+   {
+    "item": "plant-physalis",
+    "qty": 1
+   },
+   {
+    "item": "item-cinnamon-cocoa",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-grape",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-pineapple-physalis-hot-cocoa",
+  "names": {
+   "en": "Pineapple & Physalis Hot Cocoa",
+   "ko": "파인애플&꽈리 핫코코아"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": null,
+  "ingredients": [
+   {
+    "item": "plant-physalis",
+    "qty": 1
+   },
+   {
+    "item": "item-cinnamon-cocoa",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-pineapple",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-pumpkin-cream-mushroom-soup",
+  "names": {
+   "en": "Pumpkin Cream Mushroom Soup",
+   "ko": "호박 크림 버섯 수프"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 240,
+  "ingredients": [
+   {
+    "item": "item-honey-mushroom",
+    "qty": 1
+   },
+   {
+    "item": "plant-pumpkin",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-pumpkin-cream-potato-soup",
+  "names": {
+   "en": "Pumpkin Cream Potato Soup",
+   "ko": "호박 크림 감자 수프"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 300,
+  "ingredients": [
+   {
+    "item": "item-honey-mushroom",
+    "qty": 1
+   },
+   {
+    "item": "plant-pumpkin",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-potatoes",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-pumpkin-cream-corn-soup",
+  "names": {
+   "en": "Pumpkin Cream Corn Soup",
+   "ko": "호박 크림 콘수프"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 730,
+  "ingredients": [
+   {
+    "item": "item-honey-mushroom",
+    "qty": 1
+   },
+   {
+    "item": "plant-pumpkin",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-corn",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-pumpkin-cream-tomato-soup",
+  "names": {
+   "en": "Pumpkin Cream Tomato Soup",
+   "ko": "호박 크림 토마토 수프"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 240,
+  "ingredients": [
+   {
+    "item": "item-honey-mushroom",
+    "qty": 1
+   },
+   {
+    "item": "plant-pumpkin",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-tomato",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-pumpkin-cream-carrot-soup",
+  "names": {
+   "en": "Pumpkin Cream Carrot Soup",
+   "ko": "호박 크림 당근 수프"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 370,
+  "ingredients": [
+   {
+    "item": "item-honey-mushroom",
+    "qty": 1
+   },
+   {
+    "item": "plant-pumpkin",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-carrot",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-pumpkin-cream-eggplant-soup",
+  "names": {
+   "en": "Pumpkin Cream Eggplant Soup",
+   "ko": "호박 크림 가지 수프"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 620,
+  "ingredients": [
+   {
+    "item": "item-honey-mushroom",
+    "qty": 1
+   },
+   {
+    "item": "plant-pumpkin",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-eggplant",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-tom-yum-cuttlefish-noodles",
+  "names": {
+   "en": "Tom Yum Cuttlefish Noodles",
+   "ko": "똠얌꿍 갑오징어면"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 290,
+  "ingredients": [
+   {
+    "item": "item-tom-yum-sauce",
+    "qty": 1
+   },
+   {
+    "item": "plant-pumpkin",
+    "qty": 1
+   },
+   {
+    "item": "any-cuttlefish",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-tom-yum-iron-cuttlefish-noodles",
+  "names": {
+   "en": "Tom Yum Iron Cuttlefish Noodles",
+   "ko": "똠얌꿍 쇠갑오징어면"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 290,
+  "ingredients": [
+   {
+    "item": "item-tom-yum-sauce",
+    "qty": 1
+   },
+   {
+    "item": "plant-pumpkin",
+    "qty": 1
+   },
+   {
+    "item": "fish-iron-cuttlefish",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-tom-yum-tiger-cuttlefish-noodles",
+  "names": {
+   "en": "Tom Yum Tiger Cuttlefish Noodles",
+   "ko": "똠얌꿍 호랑무늬갑오징어면"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 290,
+  "ingredients": [
+   {
+    "item": "item-tom-yum-sauce",
+    "qty": 1
+   },
+   {
+    "item": "plant-pumpkin",
+    "qty": 1
+   },
+   {
+    "item": "fish-tiger-cuttlefish",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-tom-yum-common-cuttlefish-noodles",
+  "names": {
+   "en": "Tom Yum Common Cuttlefish Noodles",
+   "ko": "똠얌꿍 참갑오징어면"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 290,
+  "ingredients": [
+   {
+    "item": "item-tom-yum-sauce",
+    "qty": 1
+   },
+   {
+    "item": "plant-pumpkin",
+    "qty": 1
+   },
+   {
+    "item": "fish-common-cuttlefish",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-silent-forest-mystery-set",
+  "names": {
+   "en": "Silent Forest Mystery Set",
+   "ko": "정적의 숲 미스터리 세트"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Night Fortune Fair",
+   "ko": "밤의 점술회"
+  },
+  "price": 1060,
+  "ingredients": [
+   {
+    "item": "any-physalis-cocoa",
+    "qty": 2
+   },
+   {
+    "item": "any-pumpkin-soup",
+    "qty": 1
+   },
+   {
+    "item": "any-tom-yum",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-white-bandage-ghost-drink",
+  "names": {
+   "en": "White Bandage Ghost Drink",
+   "ko": "흰 붕대 고스트 음료"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Trick or Treat",
+   "ko": "트릭 오어 트릿"
+  },
+  "price": 280,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "any-sugar",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-black-bandage-ghost-drink",
+  "names": {
+   "en": "Black Bandage Ghost Drink",
+   "ko": "검은 붕대 고스트 음료"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Trick or Treat",
+   "ko": "트릭 오어 트릿"
+  },
+  "price": 280,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-violet-sugar",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-mummy-cat-drink",
+  "names": {
+   "en": "Mummy Cat Drink",
+   "ko": "미라 고양이 음료"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Trick or Treat",
+   "ko": "트릭 오어 트릿"
+  },
+  "price": 330,
+  "ingredients": [
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-yellow-sugar",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-ghostly-cheese-pumpkin-noodles",
+  "names": {
+   "en": "Ghostly Cheese Pumpkin Noodles",
+   "ko": "유령 치즈 호박 누들"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Trick or Treat",
+   "ko": "트릭 오어 트릿"
+  },
+  "price": 310,
+  "ingredients": [
+   {
+    "item": "plant-pumpkin",
+    "qty": 2
+   },
+   {
+    "item": "item-cheese",
+    "qty": 1
+   },
+   {
+    "item": "item-cooking-oil",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-pumpkin-kitty-cookies",
+  "names": {
+   "en": "Pumpkin Kitty Cookies",
+   "ko": "호박냥 쿠키"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Trick or Treat",
+   "ko": "트릭 오어 트릿"
+  },
+  "price": 670,
+  "ingredients": [
+   {
+    "item": "plant-pumpkin",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-cheese",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-giggling-pumpkin-tart",
+  "names": {
+   "en": "Giggling Pumpkin Tart",
+   "ko": "낄낄 호박 타르트"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Trick or Treat",
+   "ko": "트릭 오어 트릿"
+  },
+  "price": 620,
+  "ingredients": [
+   {
+    "item": "plant-pumpkin",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-butter",
+    "qty": 1
+   },
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-ghost-pumpkin-chocolate",
+  "names": {
+   "en": "Ghost Pumpkin Chocolate",
+   "ko": "유령 호박 초콜릿"
+  },
+  "level": 1,
+  "collection": {
+   "en": "Trick or Treat",
+   "ko": "트릭 오어 트릿"
+  },
+  "price": 1610,
+  "ingredients": [
+   {
+    "item": "plant-pumpkin",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 2
+   },
+   {
+    "item": "recipe-chocolate-sauce",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-twilight-sparkle-cupcake",
+  "names": {
+   "en": "Twilight Sparkle Cupcake",
+   "ko": "트와일라잇 스파클 컵케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "My Little Pony",
+   "ko": "마이 리틀 포니 따스한 우정"
+  },
+  "price": 1020,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-grape",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-fluttershy-cupcake",
+  "names": {
+   "en": "Fluttershy Cupcake",
+   "ko": "플러터샤이 컵케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "My Little Pony",
+   "ko": "마이 리틀 포니 따스한 우정"
+  },
+  "price": 590,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "plant-pineapple",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-rainbow-dash-cupcake",
+  "names": {
+   "en": "Rainbow Dash Cupcake",
+   "ko": "레인보우 대쉬 컵케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "My Little Pony",
+   "ko": "마이 리틀 포니 따스한 우정"
+  },
+  "price": 570,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-blueberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-rarity-cupcake",
+  "names": {
+   "en": "Rarity Cupcake",
+   "ko": "레리티 컵케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "My Little Pony",
+   "ko": "마이 리틀 포니 따스한 우정"
+  },
+  "price": 590,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 2
+   }
+  ]
+ },
+ {
+  "id": "recipe-pinkie-pie-cupcake",
+  "names": {
+   "en": "Pinkie Pie Cupcake",
+   "ko": "핑키 파이 컵케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "My Little Pony",
+   "ko": "마이 리틀 포니 따스한 우정"
+  },
+  "price": 590,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-raspberry",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "id": "recipe-applejack-cupcake",
+  "names": {
+   "en": "Applejack Cupcake",
+   "ko": "애플잭 컵케이크"
+  },
+  "level": 1,
+  "collection": {
+   "en": "My Little Pony",
+   "ko": "마이 리틀 포니 따스한 우정"
+  },
+  "price": 590,
+  "ingredients": [
+   {
+    "item": "plant-wheat",
+    "qty": 1
+   },
+   {
+    "item": "item-egg",
+    "qty": 1
+   },
+   {
+    "item": "item-milk",
+    "qty": 1
+   },
+   {
+    "item": "item-apple",
     "qty": 1
    }
   ]

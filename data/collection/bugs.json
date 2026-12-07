@@ -2,955 +2,1167 @@
  {
   "id": "bug-agrias-butterfly",
   "names": {
-   "en": "Agrias Butterfly"
+   "en": "Agrias Butterfly",
+   "ko": "클라우디나아그리아스나비"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲 점핑 플랫폼 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-apollo",
   "names": {
-   "en": "Apollo"
+   "en": "Apollo",
+   "ko": "아폴로모시나비"
   },
   "how": {
-   "en": "[EVENT] Bait the Insects · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Bait the Insects · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 곤충 유인사건 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-asparagus-beetle",
   "names": {
-   "en": "Asparagus Beetle"
+   "en": "Asparagus Beetle",
+   "ko": "아스파라거스벌레"
   },
   "how": {
-   "en": "Windmill Flower Field · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Windmill Flower Field · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "꽃밭 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-blue-brick-large-red-damselfly",
   "names": {
-   "en": "Blue Brick Large Red Damselfly"
+   "en": "Blue Brick Large Red Damselfly",
+   "ko": "파란색 브릭 큰고추잠자리"
   },
   "how": {
-   "en": "Deer Tower · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Deer Tower · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "숲 순록탑 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-blue-milkweed-beetle",
   "names": {
-   "en": "Blue Milkweed Beetle"
+   "en": "Blue Milkweed Beetle",
+   "ko": "청남색잎벌레"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲속 섬 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-brown-rhinoceros-beetle",
   "names": {
-   "en": "Brown Rhinoceros Beetle"
+   "en": "Brown Rhinoceros Beetle",
+   "ko": "갈색 무늬 코뿔소딱정벌레"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "온천산 유적 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-cabbage-white",
   "names": {
-   "en": "Cabbage White"
+   "en": "Cabbage White",
+   "ko": "배추흰나비"
   },
   "how": {
-   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "어촌 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-colorful-brick-large-red-damselfly",
   "names": {
-   "en": "Colorful Brick Large Red Damselfly"
+   "en": "Colorful Brick Large Red Damselfly",
+   "ko": "컬러풀 브릭 큰고추잠자리"
   },
   "how": {
-   "en": "Special Brick Insect Event · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Special Brick Insect Event · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 특수 브릭 벌레 사건 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-common-brimstone",
   "names": {
-   "en": "Common Brimstone"
+   "en": "Common Brimstone",
+   "ko": "멧노랑나비"
   },
   "how": {
-   "en": "Suburbs · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Suburbs · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "도시 근교 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-european-firebug",
   "names": {
-   "en": "European Firebug"
+   "en": "European Firebug",
+   "ko": "별노린재"
   },
   "how": {
-   "en": "Residential Area · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Residential Area · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "홈 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-frostspore-mother-of-pearl",
   "names": {
-   "en": "Frostspore Mother-of-Pearl"
+   "en": "Frostspore Mother-of-Pearl",
+   "ko": "얼음 결정 진주네발나비"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest, [EVENT] Frostspore Butterfly, Forest Jump Puzzle · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Spirit-Oak Pine Forest, [EVENT] Frostspore Butterfly, Forest Jump Puzzle · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "숲 점핑 플랫폼 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-frostspore-postman-butterfly",
   "names": {
-   "en": "Frostspore Postman Butterfly"
+   "en": "Frostspore Postman Butterfly",
+   "ko": "얼음 결정 멜포메네길쭉나비"
   },
   "how": {
-   "en": "[EVENT] Frostspore Butterfly · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Frostspore Butterfly · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 얼음 결정 나비 사건 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-frostspore-purple-spotted-swallowtail",
   "names": {
-   "en": "Frostspore Purple Spotted Swallowtail"
+   "en": "Frostspore Purple Spotted Swallowtail",
+   "ko": "얼음 결정 삼색청띠제비나비"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest, [EVENT] Frostspore Butterfly · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Spirit-Oak Pine Forest, [EVENT] Frostspore Butterfly · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "영혼의 참나무 숲 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-frostspore-queen-alexandra-s-birdwing",
   "names": {
-   "en": "Frostspore Queen Alexandra's Birdwing"
+   "en": "Frostspore Queen Alexandra's Birdwing",
+   "ko": "얼음 결정 알렉산더비단나비"
   },
   "how": {
-   "en": "[EVENT] Frostspore Butterfly, Deer Tower · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Frostspore Butterfly, Deer Tower · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "숲 순록탑 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-frostspore-sulkowsky-s-morpho",
   "names": {
-   "en": "Frostspore Sulkowsky's Morpho"
+   "en": "Frostspore Sulkowsky's Morpho",
+   "ko": "얼음 결정 슬코스키몰포나비"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest, [EVENT] Frostspore Butterfly, Deer Tower, Forest Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Spirit-Oak Pine Forest, [EVENT] Frostspore Butterfly, Deer Tower, Forest Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "숲 순록탑 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-gold-grasshopper",
   "names": {
-   "en": "Gold Grasshopper"
+   "en": "Gold Grasshopper",
+   "ko": "오아시스메뚜기"
   },
   "how": {
-   "en": "Onsen Mountain Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Onsen Mountain Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-golden-script-supervisor-bumblebee",
   "names": {
-   "en": "Golden Script Supervisor Bumblebee"
+   "en": "Golden Script Supervisor Bumblebee",
+   "ko": "스크립터 금색 호박벌"
   },
   "how": {
-   "en": "[EVENT] Script Supervisor Bee · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Script Supervisor Bee · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 스크립터 벌 사건 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-green-flower-chafer",
   "names": {
-   "en": "Green Flower Chafer"
+   "en": "Green Flower Chafer",
+   "ko": "초록 꽃무지"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲 순록탑 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-green-script-supervisor-bumblebee",
   "names": {
-   "en": "Green Script Supervisor Bumblebee"
+   "en": "Green Script Supervisor Bumblebee",
+   "ko": "스크립터 초록 호박벌"
   },
   "how": {
-   "en": "Amethyst Beach · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Amethyst Beach · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "꽃밭 보라빛 해변 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-grey-horned-firefly",
   "names": {
-   "en": "Grey-horned Firefly"
+   "en": "Grey-horned Firefly",
+   "ko": "회색더듬이 반딧불이"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "풍차꽃밭 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-iridescent-rhinoceros-beetle",
   "names": {
-   "en": "Iridescent Rhinoceros Beetle"
+   "en": "Iridescent Rhinoceros Beetle",
+   "ko": "오색 코뿔소딱정벌레"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "이벤트: 오색 딱정벌레 사건 (추가 3단계) · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-large-red-damselfly",
   "names": {
-   "en": "Large Red Damselfly"
+   "en": "Large Red Damselfly",
+   "ko": "큰고추잠자리"
   },
   "how": {
-   "en": "Lake, River · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Lake, River · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "물가 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-mandarin-dung-beetle",
   "names": {
-   "en": "Mandarin Dung Beetle"
+   "en": "Mandarin Dung Beetle",
+   "ko": "오렌지 쇠똥구리"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "영혼의 참나무 숲 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-morpho-luna",
   "names": {
-   "en": "Morpho Luna"
+   "en": "Morpho Luna",
+   "ko": "키세이스태양모르포나비"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "이벤트: 길 잃은 벌레 사건(추가 3단계) · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-old-world-swallowtail",
   "names": {
-   "en": "Old World Swallowtail"
+   "en": "Old World Swallowtail",
+   "ko": "호랑나비"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest, Forest Lake · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Spirit-Oak Pine Forest, Forest Lake · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "숲 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-orange-tip",
   "names": {
-   "en": "Orange-Tip"
+   "en": "Orange-Tip",
+   "ko": "유럽갈고리나비"
   },
   "how": {
-   "en": "Central Square · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Central Square · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "도시 도심 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-pink-brick-large-red-damselfly",
   "names": {
-   "en": "Pink Brick Large Red Damselfly"
+   "en": "Pink Brick Large Red Damselfly",
+   "ko": "분홍색 브릭 큰고추잠자리"
   },
   "how": {
-   "en": "Forest Jump Puzzle · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Forest Jump Puzzle · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "숲 점핑 플랫폼 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-pink-script-supervisor-bumblebee",
   "names": {
-   "en": "Pink Script Supervisor Bumblebee"
+   "en": "Pink Script Supervisor Bumblebee",
+   "ko": "스크립터 분홍 호박벌"
   },
   "how": {
-   "en": "Windmill Flower Field · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Windmill Flower Field · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "풍차꽃밭 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-pink-horned-firefly",
   "names": {
-   "en": "Pink-horned Firefly"
+   "en": "Pink-horned Firefly",
+   "ko": "분홍더듬이 반딧불이"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "꽃밭 보랏빛 해변 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-postman-butterfly",
   "names": {
-   "en": "Postman Butterfly"
+   "en": "Postman Butterfly",
+   "ko": "붉은고리호랑나비"
   },
   "how": {
-   "en": "[EVENT] Bait the Insects · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Bait the Insects · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 곤충 유인사건 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-pumpkin-dung-beetle",
   "names": {
-   "en": "Pumpkin Dung Beetle"
+   "en": "Pumpkin Dung Beetle",
+   "ko": "호박 쇠똥구리"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "영혼의 참나무 숲 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-purple-brick-large-red-damselfly",
   "names": {
-   "en": "Purple Brick Large Red Damselfly"
+   "en": "Purple Brick Large Red Damselfly",
+   "ko": "보라색 브릭 큰고추잠자리"
   },
   "how": {
-   "en": "Forest Island · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Forest Island · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "숲속 섬 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-purple-script-supervisor-bumblebee",
   "names": {
-   "en": "Purple Script Supervisor Bumblebee"
+   "en": "Purple Script Supervisor Bumblebee",
+   "ko": "스크립터 보라 호박벌"
   },
   "how": {
-   "en": "Windmill Flower Field · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Windmill Flower Field · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "풍차꽃밭 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-purple-horned-firefly",
   "names": {
-   "en": "Purple-horned Firefly"
+   "en": "Purple-horned Firefly",
+   "ko": "보라더듬이 반딧불이"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "꽃밭 고래산 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-red-script-supervisor-bumblebee",
   "names": {
-   "en": "Red Script Supervisor Bumblebee"
+   "en": "Red Script Supervisor Bumblebee",
+   "ko": "스크립터 빨강 호박벌"
   },
   "how": {
-   "en": "Whale Mountain · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Whale Mountain · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "꽃밭 고래산 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-shiitake-dung-beetle",
   "names": {
-   "en": "Shiitake Dung Beetle"
+   "en": "Shiitake Dung Beetle",
+   "ko": "표고버섯 쇠똥구리"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲 점핑 플랫폼 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-strawberry-dung-beetle",
   "names": {
-   "en": "Strawberry Dung Beetle"
+   "en": "Strawberry Dung Beetle",
+   "ko": "딸기 쇠똥구리"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲 순록탑 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-sulkowsky-s-morpho",
   "names": {
-   "en": "Sulkowsky’s Morpho"
+   "en": "Sulkowsky’s Morpho",
+   "ko": "슬코스키몰포나비"
   },
   "how": {
-   "en": "Inflatable Insect Attractor · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Inflatable Insect Attractor · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "에어 꿀벌 유인기 특산품 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-truffle-dung-beetle",
   "names": {
-   "en": "Truffle Dung Beetle"
+   "en": "Truffle Dung Beetle",
+   "ko": "트러플 쇠똥구리"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "숲 남쪽 곤충 채집 사건 구역 (탐색 단계) · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-white-banded-erebus-moth",
   "names": {
-   "en": "White-banded Erebus Moth"
+   "en": "White-banded Erebus Moth",
+   "ko": "흰줄눈무늬밤나방"
   },
   "how": {
-   "en": "Lv.1"
+   "en": "Lv.1",
+   "ko": "영혼의 참나무 숲 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-yellow-brick-large-red-damselfly",
   "names": {
-   "en": "Yellow Brick Large Red Damselfly"
+   "en": "Yellow Brick Large Red Damselfly",
+   "ko": "노란색 브릭 큰고추잠자리"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest · Lv.1 · Day, Dawn, Dusk, Night"
+   "en": "Spirit-Oak Pine Forest · Lv.1 · Day, Dawn, Dusk, Night",
+   "ko": "영혼의 참나무 숲 · Lv.1 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-amethyst-flower-beetle",
   "names": {
-   "en": "Amethyst Flower Beetle"
+   "en": "Amethyst Flower Beetle",
+   "ko": "파란꽃풍뎅이"
   },
   "how": {
-   "en": "Residential Area · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Residential Area · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "홈 · Lv.2 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-bumblebee",
   "names": {
-   "en": "Bumblebee"
+   "en": "Bumblebee",
+   "ko": "호박벌"
   },
   "how": {
-   "en": "Windmill Flower Field · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Windmill Flower Field · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "꽃밭 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-common-blue-butterfly",
   "names": {
-   "en": "Common Blue Butterfly"
+   "en": "Common Blue Butterfly",
+   "ko": "연푸른부전나비"
   },
   "how": {
-   "en": "Central Square, Art Street, Garden Street, Residential Street · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Central Square, Art Street, Garden Street, Residential Street · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "도시 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-four-spotted-skimmer",
   "names": {
-   "en": "Four-Spotted Skimmer"
+   "en": "Four-Spotted Skimmer",
+   "ko": "넉점박이잠자리"
   },
   "how": {
-   "en": "Suburban Lake · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Suburban Lake · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "호수 근교 호숫가 · Lv.2 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-green-tiger-beetle",
   "names": {
-   "en": "Green Tiger Beetle"
+   "en": "Green Tiger Beetle",
+   "ko": "녹색호랑풍뎅이"
   },
   "how": {
-   "en": "Onsen, Onsen Mountain Lake, Crater Lake, Ruins · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Onsen, Onsen Mountain Lake, Crater Lake, Ruins · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-seven-spotted-ladybug",
   "names": {
-   "en": "Seven-Spotted Ladybug"
+   "en": "Seven-Spotted Ladybug",
+   "ko": "칠성 무당벌레"
   },
   "how": {
-   "en": "Suburbs · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Suburbs · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "도시 근교 · Lv.2 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-siberian-grasshopper",
   "names": {
-   "en": "Siberian Grasshopper"
+   "en": "Siberian Grasshopper",
+   "ko": "망치다리메뚜기"
   },
   "how": {
-   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "어촌 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-wasp-beetle",
   "names": {
-   "en": "Wasp Beetle"
+   "en": "Wasp Beetle",
+   "ko": "말벌호랑하늘소"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest, Forest Lake · Lv.2 · Day, Dawn, Dusk, Night"
+   "en": "Spirit-Oak Pine Forest, Forest Lake · Lv.2 · Day, Dawn, Dusk, Night",
+   "ko": "숲 · Lv.2 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-ant",
   "names": {
-   "en": "Ant"
+   "en": "Ant",
+   "ko": "개미"
   },
   "how": {
-   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "East Pier of Fishing Village, Fishing Village Square · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "어촌 광장 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-fire-colored-beetle",
   "names": {
-   "en": "Fire-Colored Beetle"
+   "en": "Fire-Colored Beetle",
+   "ko": "홍날개"
   },
   "how": {
-   "en": "Onsen, Onsen Mountain Lake, Crater Lake, Ruins · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "Onsen, Onsen Mountain Lake, Crater Lake, Ruins · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 온천 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-katydid",
   "names": {
-   "en": "Katydid"
+   "en": "Katydid",
+   "ko": "여치"
   },
   "how": {
-   "en": "Amethyst Beach · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "Amethyst Beach · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "꽃밭 보라빛 해변 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-mini-moon-moth",
   "names": {
-   "en": "Mini Moon Moth"
+   "en": "Mini Moon Moth",
+   "ko": "긴꼬리산누에나방"
   },
   "how": {
-   "en": "Suburbs · Lv.3 · Day, Dawn, Dusk"
+   "en": "Suburbs · Lv.3 · Day, Dawn, Dusk",
+   "ko": "도시 근교 · Lv.3 · 시간 6~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-pink-katydid",
   "names": {
-   "en": "Pink Katydid"
+   "en": "Pink Katydid",
+   "ko": "분홍색 철써기"
   },
   "how": {
-   "en": "[EVENT] Bait the Insects · Lv.3 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Bait the Insects · Lv.3 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 곤충 유인사건 · Lv.3 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-purple-emperor",
   "names": {
-   "en": "Purple Emperor"
+   "en": "Purple Emperor",
+   "ko": "보라네발나비"
   },
   "how": {
-   "en": "Whale Mountain · Lv.3 · Day, Dusk, Night"
+   "en": "Whale Mountain · Lv.3 · Day, Dusk, Night",
+   "ko": "꽃밭 고래산 · Lv.3 · 시간 0~6 / 12~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-rajah-brooke-s-birdwing",
   "names": {
-   "en": "Rajah Brooke’s Birdwing"
+   "en": "Rajah Brooke’s Birdwing",
+   "ko": "붉은목제비나비"
   },
   "how": {
-   "en": "Residential Area · Lv.3 · Dawn, Dusk, Night"
+   "en": "Residential Area · Lv.3 · Dawn, Dusk, Night",
+   "ko": "홈 · Lv.3 · 시간 0~12 / 18~24시 · 날씨 상시"
   }
  },
  {
   "id": "bug-waroona-cuckoo-bee",
   "names": {
-   "en": "Waroona Cuckoo Bee"
+   "en": "Waroona Cuckoo Bee",
+   "ko": "흰점꼬리털벌"
   },
   "how": {
-   "en": "Deer Tower · Lv.3 · Day, Dawn, Dusk"
+   "en": "Deer Tower · Lv.3 · Day, Dawn, Dusk",
+   "ko": "숲 순록탑 · Lv.3 · 시간 6~24시 · 날씨 상시"
   }
  },
  {
   "id": "bug-beautiful-leopard",
   "names": {
-   "en": "Beautiful Leopard"
+   "en": "Beautiful Leopard",
+   "ko": "표범무늬네발나비"
   },
   "how": {
-   "en": "Wharf · Lv.4 · Dawn, Dusk, Night"
+   "en": "Wharf · Lv.4 · Dawn, Dusk, Night",
+   "ko": "어촌 부두 · Lv.4 · 시간 0~12 / 18~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-cicada",
   "names": {
-   "en": "Cicada"
+   "en": "Cicada",
+   "ko": "매미"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest · Lv.4 · Day, Dusk, Night"
+   "en": "Spirit-Oak Pine Forest · Lv.4 · Day, Dusk, Night",
+   "ko": "영혼의 참나무 숲 · Lv.4 · 시간 0~6 / 12~24시 · 날씨 상시"
   }
  },
  {
   "id": "bug-common-whitetail",
   "names": {
-   "en": "Common Whitetail"
+   "en": "Common Whitetail",
+   "ko": "밀잠자리"
   },
   "how": {
-   "en": "River · Lv.4 · Day, Dawn, Dusk, Night"
+   "en": "River · Lv.4 · Day, Dawn, Dusk, Night",
+   "ko": "강변 · Lv.4 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-four-spotted-ladybug",
   "names": {
-   "en": "Four-Spotted Ladybug"
+   "en": "Four-Spotted Ladybug",
+   "ko": "사성 무당벌레"
   },
   "how": {
-   "en": "Crater Lake · Lv.4 · Day, Dawn, Dusk, Night"
+   "en": "Crater Lake · Lv.4 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 화산 호수 · Lv.4 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-large-banded-grasshopper",
   "names": {
-   "en": "Large Banded Grasshopper"
+   "en": "Large Banded Grasshopper",
+   "ko": "큰줄무늬메뚜기"
   },
   "how": {
-   "en": "Suburbs · Lv.4 · Day, Dusk, Night"
+   "en": "Suburbs · Lv.4 · Day, Dusk, Night",
+   "ko": "도시 근교 · Lv.4 · 시간 0~6 / 12~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-mediterranean-mantis",
   "names": {
-   "en": "Mediterranean Mantis"
+   "en": "Mediterranean Mantis",
+   "ko": "무지개사마귀"
   },
   "how": {
-   "en": "Stone Cliff · Lv.4 · Day, Dusk, Night"
+   "en": "Stone Cliff · Lv.4 · Day, Dusk, Night",
+   "ko": "온천산 바위절벽 · Lv.4 · 시간 0~6 / 12~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-alpine-longhorn-beetle",
   "names": {
-   "en": "Alpine Longhorn Beetle"
+   "en": "Alpine Longhorn Beetle",
+   "ko": "고산수염하늘소"
   },
   "how": {
-   "en": "Forest Island · Lv.5 · Day, Dawn, Dusk, Night"
+   "en": "Forest Island · Lv.5 · Day, Dawn, Dusk, Night",
+   "ko": "숲속 섬 · Lv.5 · 시간 상시 · 날씨 무지개"
   }
  },
  {
   "id": "bug-asian-lady-beetle",
   "names": {
-   "en": "Asian Lady Beetle"
+   "en": "Asian Lady Beetle",
+   "ko": "이색무당벌레"
   },
   "how": {
-   "en": "Deer Tower, Forest Lake · Lv.5 · Day, Dusk, Night"
+   "en": "Deer Tower, Forest Lake · Lv.5 · Day, Dusk, Night",
+   "ko": "숲 순록탑 · Lv.5 · 시간 0~6 / 12~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-giant-asian-mantis",
   "names": {
-   "en": "Giant Asian Mantis"
+   "en": "Giant Asian Mantis",
+   "ko": "파푸아사마귀"
   },
   "how": {
-   "en": "Ruins · Lv.5 · Day, Dawn, Dusk, Night"
+   "en": "Ruins · Lv.5 · Day, Dawn, Dusk, Night",
+   "ko": "온천산 유적 · Lv.5 · 시간 상시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-mourning-cloak",
   "names": {
-   "en": "Mourning Cloak"
+   "en": "Mourning Cloak",
+   "ko": "신선나비"
   },
   "how": {
-   "en": "Onsen · Lv.5 · Day, Dawn, Night"
+   "en": "Onsen · Lv.5 · Day, Dawn, Night",
+   "ko": "온천산 온천 · Lv.5 · 시간 0~18시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-peacock-butterfly",
   "names": {
-   "en": "Peacock Butterfly"
+   "en": "Peacock Butterfly",
+   "ko": "공작나비"
   },
   "how": {
-   "en": "Windmill Flower Field · Lv.5 · Day, Dawn, Dusk, Night"
+   "en": "Windmill Flower Field · Lv.5 · Day, Dawn, Dusk, Night",
+   "ko": "풍차꽃밭 · Lv.5 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-splay-footed-carpenter",
   "names": {
-   "en": "Splay-Footed Carpenter"
+   "en": "Splay-Footed Carpenter",
+   "ko": "보라벌"
   },
   "how": {
-   "en": "Whale Mountain · Lv.5 · Day, Dawn, Dusk, Night"
+   "en": "Whale Mountain · Lv.5 · Day, Dawn, Dusk, Night",
+   "ko": "꽃밭 고래산 · Lv.5 · 시간 상시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-white-witch",
   "names": {
-   "en": "White Witch"
+   "en": "White Witch",
+   "ko": "흰마녀밤나방"
   },
   "how": {
-   "en": "[EVENT] Bait the Insects · Lv.5 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Bait the Insects · Lv.5 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 곤충 유인사건 · Lv.5 · 시간 상시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-beautiful-demoiselle",
   "names": {
-   "en": "Beautiful Demoiselle"
+   "en": "Beautiful Demoiselle",
+   "ko": "물잠자리"
   },
   "how": {
-   "en": "Forest Lake · Lv.6 · Day, Dawn, Dusk, Night"
+   "en": "Forest Lake · Lv.6 · Day, Dawn, Dusk, Night",
+   "ko": "숲속 호수 · Lv.6 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-blue-shieldbug",
   "names": {
-   "en": "Blue Shieldbug"
+   "en": "Blue Shieldbug",
+   "ko": "파란노린재"
   },
   "how": {
-   "en": "Lighthouse · Lv.6 · Day, Dawn"
+   "en": "Lighthouse · Lv.6 · Day, Dawn",
+   "ko": "어촌 등대 · Lv.6 · 시간 6~18시 · 날씨 상시"
   }
  },
  {
   "id": "bug-green-birdwing",
   "names": {
-   "en": "Green Birdwing"
+   "en": "Green Birdwing",
+   "ko": "녹색날개호랑나비"
   },
   "how": {
-   "en": "Suburbs · Lv.6 · Dusk, Night"
+   "en": "Suburbs · Lv.6 · Dusk, Night",
+   "ko": "도시 근교 · Lv.6 · 시간 0~6 / 18~24시 · 날씨 상시"
   }
  },
  {
   "id": "bug-silver-jewel-scarab",
   "names": {
-   "en": "Silver Jewel Scarab"
+   "en": "Silver Jewel Scarab",
+   "ko": "은빛보석풍뎅이"
   },
   "how": {
-   "en": "Stone Cliff · Lv.6 · Day, Dawn, Night"
+   "en": "Stone Cliff · Lv.6 · Day, Dawn, Night",
+   "ko": "온천산 바위절벽 · Lv.6 · 시간 0~18시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-stag-beetle",
   "names": {
-   "en": "Stag Beetle"
+   "en": "Stag Beetle",
+   "ko": "산악사슴벌레"
   },
   "how": {
-   "en": "Forest Jump Puzzle · Lv.6 · Day, Dawn, Dusk"
+   "en": "Forest Jump Puzzle · Lv.6 · Day, Dawn, Dusk",
+   "ko": "숲 점핑 플랫폼 · Lv.6 · 시간 6~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-blue-morpho",
   "names": {
-   "en": "Blue Morpho"
+   "en": "Blue Morpho",
+   "ko": "메넬라우스나비"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest · Lv.7 · Day, Dawn, Dusk"
+   "en": "Spirit-Oak Pine Forest · Lv.7 · Day, Dawn, Dusk",
+   "ko": "영혼의 참나무 숲 · Lv.7 · 시간 6~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-chestnut-tiger",
   "names": {
-   "en": "Chestnut Tiger"
+   "en": "Chestnut Tiger",
+   "ko": "왕나비"
   },
   "how": {
-   "en": "[EVENT] Bait the Insects · Lv.7 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Bait the Insects · Lv.7 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 곤충 유인사건 · Lv.7 · 시간 상시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-crimson-marsh-glider",
   "names": {
-   "en": "Crimson Marsh Glider"
+   "en": "Crimson Marsh Glider",
+   "ko": "찔레잠자리"
   },
   "how": {
-   "en": "Onsen Mountain Lake · Lv.7 · Day, Dusk, Night"
+   "en": "Onsen Mountain Lake · Lv.7 · Day, Dusk, Night",
+   "ko": "온천산 호수 · Lv.7 · 시간 0~6 / 12~24시 · 날씨 무지개"
   }
  },
  {
   "id": "bug-elegant-flower-beetle",
   "names": {
-   "en": "Elegant Flower Beetle"
+   "en": "Elegant Flower Beetle",
+   "ko": "보석꽃풍뎅이"
   },
   "how": {
-   "en": "Whale Mountain · Lv.7 · Day, Dawn"
+   "en": "Whale Mountain · Lv.7 · Day, Dawn",
+   "ko": "꽃밭 고래산 · Lv.7 · 시간 6~18시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-golden-jewel-scarab",
   "names": {
-   "en": "Golden Jewel Scarab"
+   "en": "Golden Jewel Scarab",
+   "ko": "황금보석풍뎅이"
   },
   "how": {
-   "en": "Forest Jump Puzzle · Lv.7 · Day, Dusk"
+   "en": "Forest Jump Puzzle · Lv.7 · Day, Dusk",
+   "ko": "숲 점핑 플랫폼 · Lv.7 · 시간 12~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-minotaur-beetle",
   "names": {
-   "en": "Minotaur Beetle"
+   "en": "Minotaur Beetle",
+   "ko": "티폰쇠똥구리"
   },
   "how": {
-   "en": "Ruins · Lv.7 · Day, Dawn, Night"
+   "en": "Ruins · Lv.7 · Day, Dawn, Night",
+   "ko": "온천산 유적 · Lv.7 · 시간 0~18시 · 날씨 상시"
   }
  },
  {
   "id": "bug-comet-moth",
   "names": {
-   "en": "Comet Moth"
+   "en": "Comet Moth",
+   "ko": "혜성꼬리나방"
   },
   "how": {
-   "en": "Suburbs · Lv.8 · Dusk, Night"
+   "en": "Suburbs · Lv.8 · Dusk, Night",
+   "ko": "도시 근교 · Lv.8 · 시간 0~6 / 18~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-horned-beetle",
   "names": {
-   "en": "Horned Beetle"
+   "en": "Horned Beetle",
+   "ko": "장수풍뎅이"
   },
   "how": {
-   "en": "East Pier of Fishing Village · Lv.8 · Dusk, Night"
+   "en": "East Pier of Fishing Village · Lv.8 · Dusk, Night",
+   "ko": "어촌 동쪽 부두 · Lv.8 · 시간 0~6 / 18~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-picasso-bug",
   "names": {
-   "en": "Picasso Bug"
+   "en": "Picasso Bug",
+   "ko": "피카소노린재"
   },
   "how": {
-   "en": "Amethyst Beach · Lv.8 · Dusk, Night"
+   "en": "Amethyst Beach · Lv.8 · Dusk, Night",
+   "ko": "꽃밭 보라빛 해변 · Lv.8 · 시간 0~6 / 18~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-spanish-moon-moth",
   "names": {
-   "en": "Spanish Moon Moth"
+   "en": "Spanish Moon Moth",
+   "ko": "이사벨라나방"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest · Lv.8 · Day, Dusk"
+   "en": "Spirit-Oak Pine Forest · Lv.8 · Day, Dusk",
+   "ko": "영혼의 참나무 숲 · Lv.8 · 시간 12~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-cerulean-carpenter",
   "names": {
-   "en": "Cerulean Carpenter"
+   "en": "Cerulean Carpenter",
+   "ko": "푸른목수벌"
   },
   "how": {
-   "en": "Fishing Village Square · Lv.9 · Dusk, Night"
+   "en": "Fishing Village Square · Lv.9 · Dusk, Night",
+   "ko": "어촌 광장 · Lv.9 · 시간 0~6 / 18~24시 · 날씨 무지개"
   }
  },
  {
   "id": "bug-conehead-mantis",
   "names": {
-   "en": "Conehead Mantis"
+   "en": "Conehead Mantis",
+   "ko": "악마꽃사마귀"
   },
   "how": {
-   "en": "Ruins · Lv.9 · Day, Dusk"
+   "en": "Ruins · Lv.9 · Day, Dusk",
+   "ko": "온천산 유적 · Lv.9 · 시간 12~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-golden-stag-beetle",
   "names": {
-   "en": "Golden Stag Beetle"
+   "en": "Golden Stag Beetle",
+   "ko": "황금귀신사슴벌레"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest · Lv.9 · Dusk, Night"
+   "en": "Spirit-Oak Pine Forest · Lv.9 · Dusk, Night",
+   "ko": "영혼의 참나무 숲 · Lv.9 · 시간 0~6 / 18~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-mother-of-pearl",
   "names": {
-   "en": "Mother-Of-Pearl"
+   "en": "Mother-Of-Pearl",
+   "ko": "진주네발나비"
   },
   "how": {
-   "en": "Windmill Flower Field · Lv.9 · Dawn, Night"
+   "en": "Windmill Flower Field · Lv.9 · Dawn, Night",
+   "ko": "풍차꽃밭 · Lv.9 · 시간 0~12시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-rainbow-stag-beetle",
   "names": {
-   "en": "Rainbow Stag Beetle"
+   "en": "Rainbow Stag Beetle",
+   "ko": "무지개사슴벌레"
   },
   "how": {
-   "en": "[EVENT] Bait the Insects, Ruins · Lv.9 · Day, Dawn, Dusk, Night"
+   "en": "[EVENT] Bait the Insects, Ruins · Lv.9 · Day, Dawn, Dusk, Night",
+   "ko": "이벤트: 곤충 유인사건 · Lv.9 · 시간 상시 · 날씨 상시"
   }
  },
  {
   "id": "bug-bagworm-moth",
   "names": {
-   "en": "Bagworm Moth"
+   "en": "Bagworm Moth",
+   "ko": "나선주머니나방"
   },
   "how": {
-   "en": "Deer Tower · Lv.10 · Dusk, Night"
+   "en": "Deer Tower · Lv.10 · Dusk, Night",
+   "ko": "숲 순록탑 · Lv.10 · 시간 0~6 / 18~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-hercules-beetle",
   "names": {
-   "en": "Hercules Beetle"
+   "en": "Hercules Beetle",
+   "ko": "헤라클레스풍뎅이"
   },
   "how": {
-   "en": "Onsen Mountain Lake, Crater Lake · Lv.10 · Day, Dusk"
+   "en": "Onsen Mountain Lake, Crater Lake · Lv.10 · Day, Dusk",
+   "ko": "온천산 화산 호수 · Lv.10 · 시간 12~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-morpho-helena",
   "names": {
-   "en": "Morpho Helena"
+   "en": "Morpho Helena",
+   "ko": "헬레나몰포나비"
   },
   "how": {
-   "en": "Amethyst Beach · Lv.10 · Day, Dawn"
+   "en": "Amethyst Beach · Lv.10 · Day, Dawn",
+   "ko": "꽃밭 보라빛 해변 · Lv.10 · 시간 6~18시 · 날씨 무지개"
   }
  },
  {
   "id": "bug-sunset-morpho",
   "names": {
-   "en": "Sunset Morpho"
+   "en": "Sunset Morpho",
+   "ko": "헤쿠바몰포나비"
   },
   "how": {
-   "en": "Deer Tower · Lv.10 · Day, Dawn"
+   "en": "Deer Tower · Lv.10 · Day, Dawn",
+   "ko": "숲 순록탑 · Lv.10 · 시간 6~18시 · 날씨 무지개"
   }
  },
  {
   "id": "bug-atlas-beetle",
   "names": {
-   "en": "Atlas Beetle"
+   "en": "Atlas Beetle",
+   "ko": "아틀라스 풍뎅이"
   },
   "how": {
-   "en": "Spirit-Oak Pine Forest · Lv.11 · Day, Dusk, Night"
+   "en": "Spirit-Oak Pine Forest · Lv.11 · Day, Dusk, Night",
+   "ko": "영혼의 참나무 숲 · Lv.11 · 시간 0~6/12~24시 · 날씨 무지개"
   }
  },
  {
   "id": "bug-greater-asian-lady-beetle",
   "names": {
-   "en": "Greater Asian Lady Beetle"
+   "en": "Greater Asian Lady Beetle",
+   "ko": "십삼성 무당벌레"
   },
   "how": {
-   "en": "Whale Mountain · Lv.11 · Day, Dusk"
+   "en": "Whale Mountain · Lv.11 · Day, Dusk",
+   "ko": "꽃밭 고래산 · Lv.11 · 시간 12~24시 · 날씨 무지개"
   }
  },
  {
   "id": "bug-orchid-mantis",
   "names": {
-   "en": "Orchid Mantis"
+   "en": "Orchid Mantis",
+   "ko": "난초사마귀"
   },
   "how": {
-   "en": "Ruins · Lv.11 · Day, Dawn"
+   "en": "Ruins · Lv.11 · Day, Dawn",
+   "ko": "온천산 유적 · Lv.11 · 시간 6~18시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-queen-alexandra-s-birdwing",
   "names": {
-   "en": "Queen Alexandra's Birdwing"
+   "en": "Queen Alexandra's Birdwing",
+   "ko": "알렉산더 비단나비"
   },
   "how": {
-   "en": "Suburban Lake · Lv.11 · Dusk, Night"
+   "en": "Suburban Lake · Lv.11 · Dusk, Night",
+   "ko": "호수 근교 호숫가 · Lv.11 · 시간 0~6 / 18~24시 · 날씨 해/무지개"
   }
  },
  {
   "id": "bug-flamer-skimmer",
   "names": {
-   "en": "Flamer Skimmer"
+   "en": "Flamer Skimmer",
+   "ko": "불꽃날개 잠자리"
   },
   "how": {
-   "en": "Meadow Lake · Lv.12 · Day, Dawn"
+   "en": "Meadow Lake · Lv.12 · Day, Dawn",
+   "ko": "초원 호숫가 · Lv.12 · 시간 6~18시 · 날씨 무지개"
   }
  },
  {
   "id": "bug-goliath-beetle",
   "names": {
-   "en": "Goliath Beetle"
+   "en": "Goliath Beetle",
+   "ko": "골리앗 대왕꽃무지"
   },
   "how": {
-   "en": "Deer Tower · Lv.12 · Dusk, Night"
+   "en": "Deer Tower · Lv.12 · Dusk, Night",
+   "ko": "숲 순록 탑 · Lv.12 · 시간 0~6 / 18-24시 · 날씨 무지개"
   }
  },
  {
   "id": "bug-purple-spotted-swallowtail",
   "names": {
-   "en": "Purple Spotted Swallowtail"
+   "en": "Purple Spotted Swallowtail",
+   "ko": "삼색청띠 제비나비"
   },
   "how": {
-   "en": "Windmill Flower Field · Lv.12 · Dawn, Dusk, Night"
+   "en": "Windmill Flower Field · Lv.12 · Dawn, Dusk, Night",
+   "ko": "풍차꽃밭 · Lv.12 · 시간 0~12 / 18~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-red-milkweed-locust",
   "names": {
-   "en": "Red Milkweed Locust"
+   "en": "Red Milkweed Locust",
+   "ko": "박주가리 메뚜기"
   },
   "how": {
-   "en": "Onsen Mountain Lake · Lv.12 · Day, Dawn"
+   "en": "Onsen Mountain Lake · Lv.12 · Day, Dawn",
+   "ko": "온천산 온천 · Lv.12 · 시간 6~18시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-green-metalwing",
   "names": {
-   "en": "Green Metalwing"
+   "en": "Green Metalwing",
+   "ko": "차이넨시스 물잠자리"
   },
   "how": {
-   "en": "Suburban Lake · Lv.13 · Day, Dusk"
+   "en": "Suburban Lake · Lv.13 · Day, Dusk",
+   "ko": "근교호수 · Lv.13 · 시간 12~24시 · 날씨 비/무지개"
   }
  },
  {
   "id": "bug-scarce-morpho",
   "names": {
-   "en": "Scarce Morpho"
+   "en": "Scarce Morpho",
+   "ko": "데이다미아 몰포나비"
   },
   "how": {
-   "en": "Crater Lake · Lv.13 · Day, Dusk"
+   "en": "Crater Lake · Lv.13 · Day, Dusk",
+   "ko": "온천산 화산호수 · Lv.13 · 시간 12~24시 · 날씨 무지개"
   }
  },
  {
   "id": "bug-glasswing-butterfly",
   "names": {
-   "en": "Glasswing Butterfly"
+   "en": "Glasswing Butterfly",
+   "ko": "유리날개나비"
   },
   "how": {
-   "en": "Whale Mountain · Lv.14 · Day, Dusk"
+   "en": "Whale Mountain · Lv.14 · Day, Dusk",
+   "ko": "꽃밭 고래산 · Lv.14 · 시간 12~24시 · 날씨 무지개"
   }
  },
  {
   "id": "bug-green-snail",
   "names": {
-   "en": "Green Snail"
+   "en": "Green Snail",
+   "ko": "푸른민달팽이"
   },
   "how": {
-   "en": "Forest Island · Lv.14 · Day, Dawn, Dusk, Night"
+   "en": "Forest Island · Lv.14 · Day, Dawn, Dusk, Night",
+   "ko": "숲속 섬 · Lv.14 · 시간 상시 · 날씨 비/무지개"
   }
  }
 ]

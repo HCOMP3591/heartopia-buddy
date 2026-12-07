@@ -16,8 +16,9 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   const clickTab = async (i) => { await js(`document.querySelectorAll('.tab')[${i}].click()`); await wait(300); };
   const step = (n) => console.log('  ✓', n);
 
-  // 1. boot
+  // 1. boot (force English so the test does not depend on the machine's locale)
   await waitFor("document.querySelector('.tabs')");
+  if (store.get('lang', null) !== 'en') { store.set('lang', 'en'); await reload(); await waitFor("document.querySelector('.tabs')"); }
   assert.strictEqual(await js("return document.querySelectorAll('.tab').length"), 5);
   assert.match(await js("return document.querySelector('.name').textContent"), /Heartopia Buddy/);
   step('boots with 5 tabs in English');
@@ -45,16 +46,23 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   await js("document.querySelector('.item input').click()");
   await wait(300);
   assert.strictEqual(Object.keys(store.get('found', {})).length, 1);
-  await js("const s=document.querySelector('input[type=text]');s.value='tuna';s.dispatchEvent(new Event('input'))");
+  await js("const s=document.querySelector('input[type=search]');s.value='tuna';s.dispatchEvent(new Event('input'))");
   await wait(300);
   const filtered = await js("return document.querySelectorAll('.item').length");
   assert.ok(filtered > 0 && filtered < 10, 'search narrows list: ' + filtered);
-  await js("[...document.querySelectorAll('.chip')].find(c=>c.textContent==='Recipes').click(); await new Promise(r=>setTimeout(r,200));const s=document.querySelector('input[type=text]');s.value='pie';s.dispatchEvent(new Event('input'))");
+  await js("const s=document.querySelector('input[type=search]');s.value='다랑어';s.dispatchEvent(new Event('input'))");
   await wait(300);
-  await js("document.querySelector('.btn.mint').click()");
+  assert.ok(await js("return document.querySelectorAll('.item').length") > 0, 'Korean search works in English mode');
+  await js("[...document.querySelectorAll('.chip')].find(c=>c.textContent==='Recipes').click(); await new Promise(r=>setTimeout(r,200));const s=document.querySelector('input[type=search]');s.value='pie';s.dispatchEvent(new Event('input'))");
   await wait(300);
-  assert.ok(await js("return document.body.textContent.includes('You need')"), 'shopping list appears');
-  step('collection: filter, found, search, recipe shopping list');
+  await js("document.querySelector('.item.recipe .stepper .btn.mint').click()");
+  await wait(300);
+  assert.ok(await js("return !!document.querySelector('.cart')"), 'shopping list appears');
+  const needs = await js("return [...document.querySelectorAll('.cart .need')].map(n=>n.textContent)");
+  assert.ok(needs.length > 0 && needs.every((n) => /×\d+/.test(n)), 'ingredients with amounts: ' + needs.join(' | '));
+  assert.ok(await js("return document.querySelectorAll('.cart .need .how').length") > 0, 'ingredients show where to get them');
+  assert.strictEqual(store.get('recipeSel', []).length, 1);
+  step(`collection: filter, found, search (EN + KO), recipe plan with ${needs.length} ingredients and sources`);
 
   // 4. piano (auto mode with logging input backend)
   const midi = `const vlq=n=>{const o=[n&127];while((n>>=7))o.unshift((n&127)|128);return o};
@@ -80,9 +88,32 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   assert.ok(Date.now() - t0 > 1500);
   step('piano: load MIDI, save to library, countdown, 4 notes pressed & released');
 
-  // 5. pixel art with auto-draw
+  // 4b. audio -> MIDI with the built-in transcription model (synthetic C-E-G-C' piano-like tones as a WAV)
+  const wav = `const SR=16000,dur=4,n=SR*dur,y=new Float32Array(n);
+    [[60,.5],[64,1.2],[67,1.9],[72,2.6]].forEach(([m,s])=>{const f=440*2**((m-69)/12);for(let i=0;i<SR*1.2;i++){const t=i/SR,e=Math.exp(-t*3)*Math.min(1,t/.004);let v=0;for(let h=1;h<8;h++)v+=.6**(h-1)*Math.sin(2*Math.PI*f*h*t);y[Math.floor(s*SR)+i]+=.25*e*v;}});
+    const b=new DataView(new ArrayBuffer(44+n*2));const w=(o,s)=>[...s].forEach((c,i)=>b.setUint8(o+i,c.charCodeAt(0)));
+    w(0,'RIFF');b.setUint32(4,36+n*2,true);w(8,'WAVE');w(12,'fmt ');b.setUint32(16,16,true);b.setUint16(20,1,true);b.setUint16(22,1,true);
+    b.setUint32(24,SR,true);b.setUint32(28,SR*2,true);b.setUint16(32,2,true);b.setUint16(34,16,true);w(36,'data');b.setUint32(40,n*2,true);
+    for(let i=0;i<n;i++)b.setInt16(44+i*2,Math.max(-1,Math.min(1,y[i]))*32000,true);
+    const dt=new DataTransfer();dt.items.add(new File([b.buffer],'chord.wav',{type:'audio/wav'}));
+    const inp=document.querySelector('input[type=file]');inp.files=dt.files;inp.dispatchEvent(new Event('change'));`;
+  const songsBefore = store.get('songs', []).length;
+  await js(wav);
+  await waitFor("document.querySelector('.drop').textContent.includes('(AI).mid')", 60000);
+  const ai = store.get('songs', []).at(-1);
+  assert.strictEqual(store.get('songs', []).length, songsBefore + 1, 'converted song saved to library');
+  const { parseMidi } = require('../../src/core/midi');
+  const got = parseMidi(Buffer.from(ai.b64, 'base64')).tracks.flatMap((tr) => tr.notes);
+  const pitches = [...new Set(got.map((n) => n.midi))].sort((a, b) => a - b);
+  for (const m of [60, 64, 67, 72]) assert.ok(pitches.includes(m), `found ${m} in ${pitches}`);
+  for (const [m, s] of [[60, 500], [64, 1200], [67, 1900], [72, 2600]]) {
+    assert.ok(got.some((n) => n.midi === m && Math.abs(n.startMs - s) < 40), `onset of ${m} near ${s} ms`);
+  }
+  step(`piano: WAV → AI transcription → MIDI with ${got.length} notes (C4 E4 G4 C5 at the right times)`);
+
+  // 5. pixel art with auto-draw (unknown canvas id -> use the seeded 6x6 grid)
   inputLog().length = 0;
-  store.set('pixelCols', 6); store.set('pixelRows', 6); store.set('pixelStep', 30); store.set('pixelDither', false);
+  store.set('pixelCanvas', 'test-6x6'); store.set('pixelCols', 6); store.set('pixelRows', 6); store.set('pixelStep', 30); store.set('pixelDither', false);
   await reload();
   await clickTab(3);
   const img = `const c=document.createElement('canvas');c.width=c.height=60;const g=c.getContext('2d');
@@ -92,13 +123,16 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   await js(img);
   await waitFor("document.querySelectorAll('.swatch').length>=2");
   const nSwatch = await js("return document.querySelectorAll('.swatch').length");
-  // calibration data normally comes from clicking on screen; seed it
-  const palId = 'placeholder-cozy-24';
-  const colors = await js("return [...document.querySelectorAll('.swatch i')].map(i=>i.title||i.style.background)");
-  const pal = (await js("return window.hb.getData().then(d=>d.bundle.palettes[0].colors)"));
-  const usedHex = await js("return [...document.querySelectorAll('.swatch')].map(s=>s.title)");
-  const pos = {}; usedHex.forEach((hex, k) => { const c = pal.find((x) => x.hex === hex); pos[c.id] = { x: 900 + k * 20, y: 800 }; });
-  store.set('calib', { rect: { x0: 100, y0: 100, x1: 400, y1: 400 }, colors: { [palId]: pos } });
+  assert.ok(await js("return /\\d+ \\/ \\d+ · \\d+-\\d+/.test(document.querySelector('.now .code').textContent)"), 'follow card shows colour code');
+  // follow mode: Done moves to the next colour and is remembered
+  await js("document.querySelector('.now .btn.mint').click()");
+  await wait(200);
+  assert.strictEqual(Object.keys(store.get('pixelDone', {})).length, 1);
+  // calibration normally comes from clicking on screen; seed it: canvas + group tabs (y=800) + shade slots (y=850)
+  const codes = await js("return [...document.querySelectorAll('.swatch')].map(s=>s.textContent.split(' · ')[0])");
+  const groups = {}, shades = {};
+  codes.forEach((code) => { const [g, s] = code.split('-').map(Number); groups[g] = { x: 900 + g * 20, y: 800 }; shades[s] = { x: 900 + s * 20, y: 850 }; });
+  store.set('calib2', { rect: { x0: 100, y0: 100, x1: 400, y1: 400 }, groups, shades });
   await reload(); await clickTab(3);
   await js(img); await waitFor("document.querySelectorAll('.swatch').length>=2");
   await js("[...document.querySelectorAll('.btn.primary')].find(b=>b.textContent==='Auto-draw').click()");
@@ -109,10 +143,10 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   const downs = log.filter((e) => e.t === 'btn' && !e.up).length;
   const ups = log.filter((e) => e.t === 'btn' && e.up).length;
   assert.strictEqual(downs, ups, 'every press released');
-  assert.ok(downs >= 36 + nSwatch, `pixels drawn: ${downs} presses (expected >= ${36 + nSwatch})`);
+  assert.ok(downs >= 36 + 2 * nSwatch, `pixels drawn: ${downs} presses (expected >= ${36 + 2 * nSwatch})`);
   const moves = log.filter((e) => e.t === 'move');
-  assert.ok(moves.every((m) => (m.x >= 100 && m.x <= 400 && m.y >= 100 && m.y <= 400) || m.y === 800), 'moves stay inside canvas or swatches');
-  step(`pixel: image → ${nSwatch} colours → auto-draw sent ${downs} balanced clicks inside the canvas`);
+  assert.ok(moves.every((m) => (m.x >= 100 && m.x <= 400 && m.y >= 100 && m.y <= 400) || m.y === 800 || m.y === 850), 'moves stay inside canvas or palette');
+  step(`pixel: image → ${nSwatch} colours → follow mode → auto-draw sent ${downs} balanced clicks (group tab + shade + cells)`);
 
   // 5b. on-screen picking and guide window plumbing
   const { BrowserWindow } = require('electron');
@@ -196,7 +230,7 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   store.set('tab', 'collection'); store.set('collCat', 'fish'); store.set('lang', 'en');
   await reload();
   await waitFor("document.body.textContent.includes('9.9.9')", 5000);
-  await js("const s=document.querySelector('input[type=text]');s.value='E2E Test';s.dispatchEvent(new Event('input'))");
+  await js("const s=document.querySelector('input[type=search]');s.value='E2E Test';s.dispatchEvent(new Event('input'))");
   await wait(300);
   assert.ok(await js("return document.body.textContent.includes('E2E Test Fish')"), 'remote data shows the new fish');
   await clickTab(4);
@@ -204,7 +238,7 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   // offline next start still has it from the cache
   srv.close(); process.env.HB_DATA_URL = 'http://127.0.0.1:9';
   store.set('tab', 'collection'); await reload();
-  await js("const s=document.querySelector('input[type=text]');s.value='E2E Test';s.dispatchEvent(new Event('input'))");
+  await js("const s=document.querySelector('input[type=search]');s.value='E2E Test';s.dispatchEvent(new Event('input'))");
   await wait(300);
   assert.ok(await js("return document.body.textContent.includes('E2E Test Fish')"), 'cached data used when offline');
   step('remote data update, update-available notice, offline cache');

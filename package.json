@@ -13,7 +13,8 @@
     "e2e": "bash scripts/run-e2e.sh"
   },
   "dependencies": {
-    "koffi": "^2.16.4"
+    "koffi": "^2.16.4",
+    "onnxruntime-node": "1.22"
   },
   "devDependencies": {
     "electron": "^45.6.1",
@@ -26,14 +27,20 @@
     "files": [
       "src/**",
       "data/**",
+      "models/**",
       "build/icon.png",
+      "!node_modules/onnxruntime-node/bin/napi-v*/{darwin,linux}/**",
+      "!node_modules/onnxruntime-node/bin/napi-v*/win32/arm64/**",
+      "!node_modules/onnxruntime-node/bin/napi-v*/win32/x64/{DirectML,dxcompiler,dxil}.dll",
       "package.json",
       "!node_modules/koffi/build/koffi/{darwin_*,freebsd_*,linux_*,musl_*,openbsd_*}/**",
       "!node_modules/koffi/{doc,src}/**"
     ],
     "asar": true,
+    "afterPack": "build/afterPack.js",
     "asarUnpack": [
-      "**/node_modules/koffi/build/**"
+      "**/node_modules/koffi/build/**",
+      "**/node_modules/onnxruntime-node/bin/**"
     ],
     "directories": {
       "buildResources": "build",

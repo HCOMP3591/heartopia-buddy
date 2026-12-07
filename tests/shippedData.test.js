@@ -28,5 +28,5 @@ test('shopping list works on real recipes', () => {
 test('ids are unique across the whole bundle and use stable prefixes', () => {
   const all = [...bundle.plants, ...bundle.items, ...Object.values(bundle.collections).flat(), ...bundle.recipes].map((e) => e.id);
   assert.strictEqual(new Set(all).size, all.length);
-  assert.ok(all.every((id) => /^(fish|bug|bird|plant|item|recipe)-[a-z0-9-]+$/.test(id)));
+  assert.ok(all.every((id) => /^(fish|bug|bird|plant|item|recipe|any)-[a-z0-9-]+$/.test(id)));
 });
