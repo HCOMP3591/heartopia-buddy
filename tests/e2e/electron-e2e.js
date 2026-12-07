@@ -208,6 +208,15 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   assert.strictEqual(win.getBounds().width, before.width);
   step('click-through toggles, collapse/expand restores size');
 
+  // mouse wheel scrolls the content to the bottom even though no scrollbar is drawn
+  await clickTab(1);
+  await wait(300);
+  for (let i = 0; i < 4; i++) { wc.sendInputEvent({ type: 'mouseWheel', x: 200, y: 400, deltaX: 0, deltaY: -300, canScroll: true }); await wait(100); }
+  await wait(300);
+  assert.ok(await js("return document.querySelector('.content').scrollTop") > 0, 'wheel scrolls the content');
+  assert.strictEqual(await js("return document.documentElement.scrollHeight <= innerHeight"), true, 'page itself never scrolls');
+  step('mouse wheel scrolls the content (no scrollbar shown)');
+
   assert.deepStrictEqual(errors, [], 'no renderer console errors');
   step('no renderer errors');
 
