@@ -26,3 +26,4 @@ jobs:
         with:
           files: dist/*.exe
           generate_release_notes: true
+          overwrite_files: false

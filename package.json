@@ -53,11 +53,15 @@
       "icon": "build/icon.png"
     },
     "portable": {
-      "artifactName": "HeartopiaBuddy-${version}.exe"
+      "artifactName": "HeartopiaBuddy.exe"
     }
   },
   "heartopia": {
-    "dataBaseUrl": "https://OWNER.github.io/heartopia-buddy/data",
-    "repo": "OWNER/heartopia-buddy"
+    "dataBaseUrl": "https://hcomp3591.github.io/heartopia-buddy/data",
+    "repo": "HCOMP3591/heartopia-buddy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HCOMP3591/heartopia-buddy.git"
   }
 }
