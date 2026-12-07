@@ -83,5 +83,9 @@
   "settings.windowed": "提示：请用窗口或无边框窗口模式运行游戏，否则看不到悬浮窗。",
   "settings.admin": "如果按键无法传到游戏，请以管理员身份运行本程序。",
   "settings.autoNotice": "自动演奏和自动绘制会代替你发送键盘和鼠标输入，请自行承担使用风险。",
-  "settings.unofficial": "这是粉丝制作的非官方工具，与游戏开发商和发行商无关。"
+  "settings.unofficial": "这是粉丝制作的非官方工具，与游戏开发商和发行商无关。",
+  "cat.recipes": "食谱",
+  "collection.emptyHint": "这个列表还在整理中。在数据文件里添加条目后就会显示在这里。",
+  "piano.guideMode": "仅提示（我自己按键）",
+  "pixel.calibHint": "提示：把参考图对准游戏内画布，每种颜色只需设置一次。随时可按停止快捷键。"
 }

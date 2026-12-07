@@ -8,4 +8,4 @@ function cellCenter(calib, col, row) {
     y: Math.round(calib.y0 + ch * (row + 0.5)),
   };
 }
-module.exports = { cellCenter };
+Object.assign(typeof module !== 'undefined' ? module.exports : (globalThis.HB = globalThis.HB || {}), { cellCenter });

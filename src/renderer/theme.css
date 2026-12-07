@@ -1,0 +1,27 @@
+/* Shared by the app and the download site: cozy, warm, rounded. */
+@font-face {
+  font-family: "Nunito";
+  src: url("fonts/nunito.woff2") format("woff2");
+  font-weight: 200 1000;
+  font-display: swap;
+}
+:root {
+  --cream: #fff8ee;
+  --paper: #fffdf8;
+  --peach: #ffd9c7;
+  --peach-deep: #ffb8a3;
+  --pink: #ffd6e0;
+  --coral: #ff8fa3;
+  --coral-deep: #f2677f;
+  --mint: #c8ecd8;
+  --mint-deep: #7fcfa6;
+  --sky: #d3e9ff;
+  --lavender: #e6dcff;
+  --butter: #ffeab0;
+  --ink: #6b4a3a;
+  --ink-soft: #a78672;
+  --line: #ffe3d3;
+  --shadow: 0 6px 18px rgba(176, 108, 84, 0.18);
+  --radius: 22px;
+  --font: "Nunito", "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", "Yu Gothic UI", "Hiragino Maru Gothic ProN", "Microsoft YaHei UI", system-ui, sans-serif;
+}

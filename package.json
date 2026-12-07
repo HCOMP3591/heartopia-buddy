@@ -11,7 +11,7 @@
     "dist": "electron-builder --win portable --publish never"
   },
   "dependencies": {
-    "koffi": "^3.4.1"
+    "koffi": "^2.16.4"
   },
   "devDependencies": {
     "electron": "^45.6.1",
@@ -20,9 +20,24 @@
   "build": {
     "appId": "io.github.heartopia-buddy",
     "productName": "HeartopiaBuddy",
-    "files": ["src/**", "data/**", "package.json"],
+    "files": [
+      "src/**",
+      "data/**",
+      "package.json"
+    ],
     "asar": true,
-    "win": { "target": ["portable"], "artifactName": "HeartopiaBuddy-${version}.exe" },
-    "portable": { "artifactName": "HeartopiaBuddy-${version}.exe" }
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "artifactName": "HeartopiaBuddy-${version}.exe"
+    },
+    "portable": {
+      "artifactName": "HeartopiaBuddy-${version}.exe"
+    }
+  },
+  "heartopia": {
+    "dataBaseUrl": "https://OWNER.github.io/heartopia-buddy/data",
+    "repo": "OWNER/heartopia-buddy"
   }
 }

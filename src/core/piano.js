@@ -39,4 +39,4 @@ function mapToLayout(notes, layout, opts = {}) {
   return { events, folded, dropped: 0 };
 }
 
-module.exports = { mapToLayout, MIN_HOLD_MS };
+Object.assign(typeof module !== 'undefined' ? module.exports : (globalThis.HB = globalThis.HB || {}), { mapToLayout, MIN_HOLD_MS });

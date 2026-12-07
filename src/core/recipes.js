@@ -19,4 +19,4 @@ function shoppingList(recipes, selection) {
   for (const s of selection) add(s.id, s.qty, []);
   return [...totals.entries()].map(([itemId, qty]) => ({ itemId, qty }));
 }
-module.exports = { shoppingList };
+Object.assign(typeof module !== 'undefined' ? module.exports : (globalThis.HB = globalThis.HB || {}), { shoppingList });

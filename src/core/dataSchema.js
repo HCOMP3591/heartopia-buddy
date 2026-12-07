@@ -38,4 +38,4 @@ function validateData(bundle) {
   return { ok: errors.length === 0, errors };
 }
 
-module.exports = { SCHEMA_VERSION, validateData };
+Object.assign(typeof module !== 'undefined' ? module.exports : (globalThis.HB = globalThis.HB || {}), { SCHEMA_VERSION, validateData });

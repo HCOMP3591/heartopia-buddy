@@ -24,4 +24,4 @@ function lastWeeklyReset(nowMs, cfg = {}) {
 const needsReset = (lastCheckedMs, nowMs, cfg) => lastCheckedMs < lastReset(nowMs, cfg);
 const needsWeeklyReset = (lastCheckedMs, nowMs, cfg) => lastCheckedMs < lastWeeklyReset(nowMs, cfg);
 
-module.exports = { lastReset, lastWeeklyReset, needsReset, needsWeeklyReset };
+Object.assign(typeof module !== 'undefined' ? module.exports : (globalThis.HB = globalThis.HB || {}), { lastReset, lastWeeklyReset, needsReset, needsWeeklyReset });

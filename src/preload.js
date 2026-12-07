@@ -1,0 +1,26 @@
+'use strict';
+const { contextBridge, ipcRenderer } = require('electron');
+
+const invoke = (ch, ...a) => ipcRenderer.invoke(ch, ...a);
+contextBridge.exposeInMainWorld('hb', {
+  getData: () => invoke('data:get'),
+  storeGet: (k, d) => invoke('store:get', k, d),
+  storeSet: (k, v) => invoke('store:set', k, v),
+  checkUpdate: () => invoke('app:checkUpdate'),
+  openExternal: (url) => invoke('app:openExternal', url),
+  setClickThrough: (on) => invoke('overlay:setClickThrough', on),
+  setOpacity: (v) => invoke('overlay:setOpacity', v),
+  setShortcuts: (s) => invoke('overlay:setShortcuts', s),
+  collapse: (on) => invoke('overlay:collapse', on),
+  runSequence: (items, opts) => invoke('input:run', items, opts),
+  stopSequence: () => invoke('input:stop'),
+  pickPoint: (hint) => invoke('screen:pickPoint', hint),
+  showGuide: (payload) => invoke('guide:show', payload),
+  hideGuide: () => invoke('guide:hide'),
+  onEvent: (cb) => {
+    const h = (_e, name, payload) => cb(name, payload);
+    ipcRenderer.on('hb:event', h);
+    return () => ipcRenderer.removeListener('hb:event', h);
+  },
+  platform: process.platform,
+});

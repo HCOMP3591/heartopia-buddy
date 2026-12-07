@@ -83,5 +83,9 @@
   "settings.windowed": "Tip: play Heartopia in windowed or borderless mode, otherwise the overlay can't be seen.",
   "settings.admin": "If keys don't reach the game, run this app as administrator.",
   "settings.autoNotice": "Auto-play and auto-draw send keyboard and mouse input for you. Use at your own risk.",
-  "settings.unofficial": "Fan-made and unofficial. Not affiliated with the game's developer or publisher."
+  "settings.unofficial": "Fan-made and unofficial. Not affiliated with the game's developer or publisher.",
+  "cat.recipes": "Recipes",
+  "collection.emptyHint": "This list is still being collected. Add items in the data files and they will show up here.",
+  "piano.guideMode": "Guide only (I will press the keys myself)",
+  "pixel.calibHint": "Tip: line the guide up with the in-game canvas, and set each colour once. Press the stop shortcut any time."
 }

@@ -86,4 +86,4 @@ function drawOrder(indices, w, h) {
   return [...groups.entries()].sort((a, b) => a[0] - b[0]).map(([color, cells]) => ({ color, cells }));
 }
 
-module.exports = { quantize, resizeBox, drawOrder, nearest };
+Object.assign(typeof module !== 'undefined' ? module.exports : (globalThis.HB = globalThis.HB || {}), { quantize, resizeBox, drawOrder, nearest });

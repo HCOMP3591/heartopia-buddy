@@ -1,5 +1,5 @@
 {
-  "app.title": "하트피아 버디",
+  "app.title": "두근두근타운 버디",
   "app.tagline": "포근한 작은 도우미",
   "tab.tasks": "오늘",
   "tab.collection": "도감",
@@ -83,5 +83,9 @@
   "settings.windowed": "팁: 두근두근타운을 창모드 또는 테두리 없는 창모드로 실행해야 오버레이가 보여요.",
   "settings.admin": "게임에 키가 전달되지 않으면 이 앱을 관리자 권한으로 실행해 주세요.",
   "settings.autoNotice": "자동 연주와 자동 그리기는 키보드·마우스 입력을 대신 보내요. 사용에 따른 책임은 본인에게 있어요.",
-  "settings.unofficial": "팬이 만든 비공식 프로그램이며, 게임 개발사·배급사와 관련이 없어요."
+  "settings.unofficial": "팬이 만든 비공식 프로그램이며, 게임 개발사·배급사와 관련이 없어요.",
+  "cat.recipes": "레시피",
+  "collection.emptyHint": "이 목록은 아직 모으는 중이에요. 데이터 파일에 항목을 추가하면 여기에 나타나요.",
+  "piano.guideMode": "가이드만 (내가 직접 연주할래요)",
+  "pixel.calibHint": "팁: 도안을 게임 캔버스에 맞추고, 색상은 한 번만 지정하면 돼요. 정지 단축키로 언제든 멈출 수 있어요."
 }

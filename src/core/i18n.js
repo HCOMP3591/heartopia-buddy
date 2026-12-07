@@ -32,4 +32,4 @@ function missingKeys(dicts) {
   return out;
 }
 
-module.exports = { LANGS, detectLang, createI18n, missingKeys };
+Object.assign(typeof module !== 'undefined' ? module.exports : (globalThis.HB = globalThis.HB || {}), { LANGS, detectLang, createI18n, missingKeys });

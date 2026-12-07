@@ -93,4 +93,4 @@ function parseMidi(bytes) {
 
 const round = (x) => Math.round(x * 1000) / 1000;
 
-module.exports = { parseMidi };
+Object.assign(typeof module !== 'undefined' ? module.exports : (globalThis.HB = globalThis.HB || {}), { parseMidi });
