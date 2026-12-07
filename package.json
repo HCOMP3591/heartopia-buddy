@@ -8,7 +8,8 @@
     "start": "electron .",
     "test": "node --test \"tests/*.test.js\"",
     "validate-data": "node scripts/validate-data.js",
-    "dist": "electron-builder --win portable --publish never"
+    "dist": "electron-builder --win portable --publish never",
+    "site:sync": "node scripts/sync-site.js"
   },
   "dependencies": {
     "koffi": "^2.16.4"
@@ -20,17 +21,28 @@
   "build": {
     "appId": "io.github.heartopia-buddy",
     "productName": "HeartopiaBuddy",
+    "copyright": "Fan-made, unofficial",
     "files": [
       "src/**",
       "data/**",
-      "package.json"
+      "build/icon.png",
+      "package.json",
+      "!node_modules/koffi/build/koffi/{darwin_*,freebsd_*,linux_*,musl_*,openbsd_*}/**",
+      "!node_modules/koffi/{doc,src}/**"
     ],
     "asar": true,
+    "asarUnpack": [
+      "**/node_modules/koffi/build/**"
+    ],
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
     "win": {
       "target": [
         "portable"
       ],
-      "artifactName": "HeartopiaBuddy-${version}.exe"
+      "icon": "build/icon.png"
     },
     "portable": {
       "artifactName": "HeartopiaBuddy-${version}.exe"
