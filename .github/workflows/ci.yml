@@ -13,3 +13,14 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run validate-data
+  e2e:
+    # drives the real Electron app on a virtual display; informational until it has proven stable on the runner
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: sudo apt-get update && sudo apt-get install -y xvfb libgtk-3-0 libnss3 libasound2t64 libgbm1
+      - run: npm ci
+      - run: npm run e2e

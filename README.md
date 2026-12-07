@@ -12,6 +12,7 @@ Download the single `.exe` from **Releases**, run it, play the game in windowed 
 npm install
 npm test               # pure-logic tests (MIDI, piano map, quantizer, resets, data updater, i18n)
 npm run validate-data  # schema + translation checks for data/
+npm run e2e            # drives the real app on a virtual display (Linux, needs xvfb)
 npm start              # run the overlay (needs a desktop)
 npm run dist           # build dist/HeartopiaBuddy-<version>.exe (portable, no installer)
 ```
@@ -34,7 +35,10 @@ Rules: ids never change once released; `names.en` is required (other languages f
 ### Releasing the exe
 Set `repository`, `heartopia.repo` and `heartopia.dataBaseUrl` in `package.json` and `site/config.js`, then `git tag v0.1.0 && git push --tags`. GitHub Actions builds the portable exe, boots it with `--smoke-test`, and attaches it to the release.
 
+### Data credits
+The collection, recipe and crop lists were compiled from public community guides (mainly heartopia.life) and are unverified; item names are English-only for now (other languages fall back to English). Fixes and translations are welcome — see "Updating game data".
+
 ### Known gaps (v0.1)
 - Piano key layout, pixel-art palette and in-game canvas sizes are **best guesses** (flagged `verified: false`) — verify in game.
-- Collection / plants / recipes lists are empty until real data is filled in.
+- Collection / recipe data is community-compiled (English names only, places may be wrong). The shipped piano layout and palette are still guesses.
 - Not code-signed, so Windows SmartScreen may warn on first run.
