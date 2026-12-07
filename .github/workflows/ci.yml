@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   pull_request:
+env:
+  ONNXRUNTIME_NODE_INSTALL: skip  # CPU binaries ship in the package; skip the optional GPU download
 jobs:
   test:
     runs-on: ubuntu-latest
