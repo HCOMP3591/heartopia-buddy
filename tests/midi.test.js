@@ -19,7 +19,7 @@ const end = [0, 0xff, 0x2f, 0];
 
 test('single note at 120bpm lasts 500ms per quarter', () => {
   const m = parseMidi(file(0, 480, [track([...on(0, 60), ...off(480, 60), ...end])]));
-  assert.deepStrictEqual(m.tracks[0].notes, [{ midi: 60, startMs: 0, durMs: 500 }]);
+  assert.deepStrictEqual(m.tracks[0].notes, [{ midi: 60, startMs: 0, durMs: 500, ch: 0, prog: 0 }]);
   assert.strictEqual(m.durationMs, 500);
 });
 
@@ -27,7 +27,7 @@ test('tempo change halves duration after it', () => {
   const m = parseMidi(file(0, 480, [track([
     ...tempo(0, 500000), ...on(0, 60), ...off(480, 60),
     ...tempo(0, 250000), ...on(0, 62), ...off(480, 62), ...end])]));
-  assert.deepStrictEqual(m.tracks[0].notes[1], { midi: 62, startMs: 500, durMs: 250 });
+  assert.deepStrictEqual(m.tracks[0].notes[1], { midi: 62, startMs: 500, durMs: 250, ch: 0, prog: 0 });
 });
 
 test('running status and velocity-0 note-off', () => {
@@ -35,8 +35,8 @@ test('running status and velocity-0 note-off', () => {
   const m = parseMidi(file(0, 480, [track(bytes)]));
   const n = m.tracks[0].notes.sort((a, b) => a.midi - b.midi);
   assert.strictEqual(n.length, 2);
-  assert.deepStrictEqual(n[0], { midi: 60, startMs: 0, durMs: 1000 });
-  assert.deepStrictEqual(n[1], { midi: 62, startMs: 500, durMs: 500 });
+  assert.deepStrictEqual(n[0], { midi: 60, startMs: 0, durMs: 1000, ch: 0, prog: 0 });
+  assert.deepStrictEqual(n[1], { midi: 62, startMs: 500, durMs: 500, ch: 0, prog: 0 });
 });
 
 test('multiple tracks keep names; empty track has no notes', () => {
@@ -51,4 +51,11 @@ test('multiple tracks keep names; empty track has no notes', () => {
 
 test('garbage input throws a readable error', () => {
   assert.throws(() => parseMidi(Uint8Array.from([1, 2, 3])), /MIDI/);
+});
+
+test('notes remember their channel and instrument program', () => {
+  const prog = (dt, ch, p) => [...vlq(dt), 0xc0 | ch, p];
+  const bytes = [...prog(0, 1, 24), ...vlq(0), 0x91, 52, 80, ...vlq(480), 0x81, 52, 0, ...vlq(0), 0x90, 72, 80, ...vlq(480), 0x80, 72, 0, ...end];
+  const n = parseMidi(file(0, 480, [track(bytes)])).tracks[0].notes;
+  assert.deepStrictEqual(n.map((x) => [x.midi, x.ch, x.prog]), [[52, 1, 24], [72, 0, 0]]);
 });

@@ -24,6 +24,7 @@ window.HB_TOUR = {
       { id: 'piano', icon: '♪', name: 'Piano', img: 'piano', items: [
         ['🎹', 'Real in-game key layouts', '37-key, 22-key and 15-key pianos, laid out exactly like the game, black keys included.'],
         ['🎼', 'MIDI auto-play', 'Drop in a MIDI file, pick a track, change the key and speed, then press play.'],
+        ['🎻', 'Ensemble with friends', 'Each player picks a part (by track, or melody / harmony / bass) and joins one code. Every PC syncs to internet time and starts on the same instant.'],
         ['🎧', 'MP3 → MIDI, built in', 'Drop in a piano recording (MP3, WAV, M4A…). A piano transcription AI turns it into MIDI right on your PC, no internet needed.'],
         ['🪄', 'Notes always fit', 'Notes that are too high or low for your piano are moved into range automatically.'],
         ['✨', 'Guide mode', 'Rather play yourself? The keys light up so you can follow along.'],
@@ -75,6 +76,7 @@ window.HB_TOUR = {
       { id: 'piano', icon: '♪', name: '피아노', img: 'piano', items: [
         ['🎹', '게임과 똑같은 건반 배열', '37건반, 22건반, 15건반을 게임 그대로, 검은 건반까지 배치했어요.'],
         ['🎼', 'MIDI 자동 연주', 'MIDI 파일을 넣고 트랙, 키, 속도를 고른 뒤 재생만 누르세요.'],
+        ['🎻', '친구와 합주', '각자 파트(트랙별, 또는 멜로디·화음·베이스)를 고르고 같은 코드로 참가. 모든 PC가 인터넷 시간에 맞춰 같은 순간에 시작해요.'],
         ['🎧', 'MP3 → MIDI 변환 내장', '피아노 녹음(MP3, WAV, M4A…)을 넣으면 피아노 채보 AI가 내 PC에서 바로 MIDI로 바꿔 줘요. 인터넷 필요 없어요.'],
         ['🪄', '음역 자동 맞춤', '건반보다 너무 높거나 낮은 음은 알아서 범위 안으로 옮겨요.'],
         ['✨', '가이드 모드', '직접 치고 싶다면 칠 건반이 반짝여서 따라 칠 수 있어요.'],
@@ -126,6 +128,7 @@ window.HB_TOUR = {
       { id: 'piano', icon: '♪', name: '钢琴', img: 'piano', items: [
         ['🎹', '与游戏一致的键位', '37 键、22 键、15 键钢琴，连黑键都和游戏一模一样。'],
         ['🎼', 'MIDI 自动演奏', '导入 MIDI，选择音轨、调整音高和速度，按下播放。'],
+        ['🎻', '和朋友合奏', '每人选一个声部（按音轨，或旋律·和声·低音），用同一个代码加入。所有电脑按网络时间同步，同一时刻开始。'],
         ['🎧', '内置 MP3 → MIDI', '导入钢琴录音（MP3、WAV、M4A…），钢琴扒谱 AI 在本机直接转成 MIDI，无需联网。'],
         ['🪄', '音域自动适配', '超出琴键范围的音会自动移到范围内。'],
         ['✨', '引导模式', '想自己弹？要按的键会发光，跟着弹就好。'],
@@ -177,6 +180,7 @@ window.HB_TOUR = {
       { id: 'piano', icon: '♪', name: 'ピアノ', img: 'piano', items: [
         ['🎹', 'ゲームと同じ鍵盤配列', '37鍵・22鍵・15鍵を黒鍵までゲームそのままに再現。'],
         ['🎼', 'MIDI 自動演奏', 'MIDI を入れてトラック、キー、速さを選んで再生するだけ。'],
+        ['🎻', '友だちと合奏', 'それぞれパート（トラック別、またはメロディ・ハーモニー・ベース）を選び、同じコードで参加。全PCがネット時刻に合わせて同時にスタート。'],
         ['🎧', 'MP3 → MIDI 変換を内蔵', 'ピアノ録音（MP3・WAV・M4A…）を入れると、ピアノ採譜 AI が PC 上で MIDI に変換。ネット不要。'],
         ['🪄', '音域を自動調整', '鍵盤に収まらない高すぎ・低すぎる音は自動で範囲内に移動。'],
         ['✨', 'ガイドモード', '自分で弾きたいときは、押す鍵盤が光ってお手本に。'],

@@ -28,6 +28,7 @@ function parseMidi(bytes) {
     let tick = 0, status = 0, name = '';
     const open = new Map();
     const notes = [];
+    const program = new Map();
     while (p < endP) {
       tick += vlq();
       let s = b[p];
@@ -47,17 +48,18 @@ function parseMidi(bytes) {
         const d1 = u8();
         const d2 = (kind === 0xc0 || kind === 0xd0) ? 0 : u8();
         if (ch === 9) continue; // skip drums
+        if (kind === 0xc0) { program.set(ch, d1); continue; }
         const k = `${ch}:${d1}`;
         if (kind === 0x90 && d2 > 0) {
           if (!open.has(k)) open.set(k, []);
           open.get(k).push(tick);
         } else if (kind === 0x80 || (kind === 0x90 && d2 === 0)) {
           const st = open.get(k);
-          if (st && st.length) notes.push({ midi: d1, a: st.shift(), b: tick });
+          if (st && st.length) notes.push({ midi: d1, a: st.shift(), b: tick, ch, prog: program.get(ch) ?? 0 });
         }
       }
     }
-    for (const [k, st] of open) for (const a of st) notes.push({ midi: +k.split(':')[1], a, b: Math.max(a, endTickOf(notes, a)) });
+    for (const [k, st] of open) for (const a of st) { const ch = +k.split(':')[0]; notes.push({ midi: +k.split(':')[1], a, b: Math.max(a, endTickOf(notes, a)), ch, prog: program.get(ch) ?? 0 }); }
     p = endP;
     raw.push({ name, notes });
   }
@@ -84,7 +86,7 @@ function parseMidi(bytes) {
   const tracks = raw.map((r) => ({
     name: r.name,
     notes: r.notes
-      .map((n) => ({ midi: n.midi, startMs: round(toMs(n.a)), durMs: round(toMs(n.b) - toMs(n.a)) }))
+      .map((n) => ({ midi: n.midi, startMs: round(toMs(n.a)), durMs: round(toMs(n.b) - toMs(n.a)), ch: n.ch, prog: n.prog }))
       .sort((x, y) => x.startMs - y.startMs || x.midi - y.midi),
   }));
   for (const t of tracks) for (const n of t.notes) durationMs = Math.max(durationMs, n.startMs + n.durMs);

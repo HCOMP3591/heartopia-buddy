@@ -14,6 +14,8 @@ contextBridge.exposeInMainWorld('hb', {
   collapse: (on) => invoke('overlay:collapse', on),
   runSequence: (items, opts) => invoke('input:run', items, opts),
   stopSequence: () => invoke('input:stop'),
+  syncClock: () => invoke('clock:sync'),
+  clockNow: () => invoke('clock:now'),
   pickPoint: (hint) => invoke('screen:pickPoint', hint),
   showGuide: (payload) => invoke('guide:show', payload),
   hideGuide: () => invoke('guide:hide'),

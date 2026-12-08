@@ -88,6 +88,36 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   assert.ok(Date.now() - t0 > 1500);
   step('piano: load MIDI, save to library, countdown, 4 notes pressed & released');
 
+  // 4a. ensemble: a two-channel MIDI splits into two parts; joining a code plays only my part at the agreed instant
+  inputLog().length = 0;
+  const duo = `const vlq=n=>{const o=[n&127];while((n>>=7))o.unshift((n&127)|128);return o};
+    const ev=[];const on=(dt,ch,m)=>ev.push(...vlq(dt),0x90|ch,m,90),off=(dt,ch,m)=>ev.push(...vlq(dt),0x80|ch,m,0);
+    ev.push(0,0xc1,32);on(0,0,72);on(0,1,48);off(240,0,72);off(0,1,48);on(0,0,76);on(0,1,52);off(240,0,76);off(0,1,52);on(0,0,79);off(240,0,79);
+    const trk=[...ev,0,0xff,0x2f,0];const u32=n=>[(n>>>24)&255,(n>>>16)&255,(n>>>8)&255,n&255];
+    const bytes=Uint8Array.from([0x4d,0x54,0x68,0x64,0,0,0,6,0,0,0,1,1,0xe0,0x4d,0x54,0x72,0x6b,...u32(trk.length),...trk]);
+    const dt=new DataTransfer();dt.items.add(new File([bytes],'duo.mid'));
+    const inp=document.querySelector('input[type=file]');inp.files=dt.files;inp.dispatchEvent(new Event('change'));`;
+  await js(duo);
+  await waitFor("document.querySelector('.drop').textContent==='duo.mid'");
+  await js("[...document.querySelectorAll('label')].find(l=>l.textContent==='Play one part with friends').querySelector('input').click()");
+  await waitFor("document.body.textContent.includes('Clock synced')||document.body.textContent.includes('Clock sync failed')", 15000);
+  const opts = await js("const s=[...document.querySelectorAll('select')].find(x=>[...x.options].some(o=>o.textContent.includes('notes')));return [...s.options].map(o=>o.textContent)");
+  assert.strictEqual(opts.length, 2, 'two parts: ' + opts.join(' | '));
+  assert.ok(opts[1].includes('Bass') && opts[1].includes('2 notes'), opts[1]);
+  await js("const s=[...document.querySelectorAll('select')].find(x=>[...x.options].some(o=>o.textContent.includes('notes')));s.value=s.options[1].value;s.dispatchEvent(new Event('change'))");
+  const code = await js("const now=await window.hb.clockNow();const p=document.querySelector('.muted').textContent;const fp=[...document.body.querySelectorAll('.muted')].map(e=>e.textContent).find(x=>/^Song /.test(x)).slice(5,10);return HB.makeCode({fp,transpose:0,startAt:Math.ceil((now+3000)/1000)*1000})");
+  await js(`const i=[...document.querySelectorAll('input')].find(x=>x.placeholder==="Paste a friend's code");i.value=${JSON.stringify(code)};[...document.querySelectorAll('.btn')].find(b=>b.textContent==='Join').click()`);
+  await waitFor("/Starts in/.test(document.body.textContent)", 3000);
+  const startAt = require('../../src/core/ensemble').parseCode(code).startAt;
+  await js("[...document.querySelectorAll('.btn.primary')].find(b=>b.textContent==='Play').click()");
+  await waitFor("document.body.textContent.includes('Waiting for the start')", 3000);
+  await wait(Math.max(0, startAt - Date.now()) + 1500);
+  const ek = inputLog().filter((e) => e.t === 'key');
+  assert.strictEqual(ek.filter((e) => !e.up).length, 2, 'only my 2 bass notes are played');
+  assert.strictEqual(ek.filter((e) => e.up).length, 2);
+  await js("[...document.querySelectorAll('label')].find(l=>l.textContent==='Play one part with friends').querySelector('input').click()");
+  step(`ensemble: 2 parts found, joined code ${code}, played only my part (2 notes) at the agreed time`);
+
   // 4b. audio -> MIDI with the built-in transcription model (synthetic C-E-G-C' piano-like tones as a WAV)
   const wav = `const SR=16000,dur=4,n=SR*dur,y=new Float32Array(n);
     [[60,.5],[64,1.2],[67,1.9],[72,2.6]].forEach(([m,s])=>{const f=440*2**((m-69)/12);for(let i=0;i<SR*1.2;i++){const t=i/SR,e=Math.exp(-t*3)*Math.min(1,t/.004);let v=0;for(let h=1;h<8;h++)v+=.6**(h-1)*Math.sin(2*Math.PI*f*h*t);y[Math.floor(s*SR)+i]+=.25*e*v;}});

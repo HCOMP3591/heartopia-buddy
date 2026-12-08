@@ -150,8 +150,20 @@ function wireIpc() {
     if (on && !collapsedPrev) { collapsedPrev = win.getBounds(); win.setMinimumSize(1, 1); win.setBounds({ ...collapsedPrev, width: 76, height: 76 }); }
     else if (!on && collapsedPrev) { win.setMinimumSize(360, 420); win.setBounds(collapsedPrev); collapsedPrev = null; }
   });
+  let clockOffset = 0;
+  ipcMain.handle('clock:sync', async () => {
+    const r = await require('./ntp').syncClock();
+    if (r) clockOffset = r.offsetMs;
+    return r;
+  });
+  ipcMain.handle('clock:now', () => Date.now() + clockOffset);
   ipcMain.handle('input:run', async (_e, items, opts = {}) => {
     if (sequencer) sequencer.stop();
+    // Ensemble: start at an agreed internet-time moment. Shift every item by the wait so stop() still works while waiting.
+    if (opts.startAt) {
+      const wait = Math.max(0, opts.startAt + (opts.offsetMs || 0) - (Date.now() + clockOffset));
+      items = items.map((it) => ({ ...it, atMs: it.atMs + wait * (opts.speed || 1) }));
+    }
     sequencer = createSequencer({
       now: () => performance.now(), sleep: preciseSleep, exec: (it) => input.exec(it), cleanup: () => input.releaseAll(),
     });

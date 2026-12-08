@@ -3,6 +3,7 @@
 A free, cozy **overlay helper** for Heartopia (두근두근타운) on Windows. English · 한국어 · 简体中文 · 日本語.
 
 - **Piano**: MIDI auto-play on the real in-game 37 / 22 / 15-key layouts, guide mode, song library, `.mid` export, and a built-in **piano MP3/WAV → MIDI** converter (AI transcription that runs offline on your PC).
+- **Ensemble**: split a song into parts (by MIDI track/channel, or melody / harmony / bass) so several players each play one part. Everyone shares one key (transposed to avoid sharps on the white-key layouts) and starts together from an ensemble code; each PC syncs its clock with internet time (SNTP).
 - **Pixel art**: any picture → the game's 125-colour palette, every board / clothing / furniture canvas size, paint-along one colour at a time ("group N, shade M" + cell counts + 5/10 grid), on-screen guide, PNG export and auto-draw.
 - **Today**: daily / weekly to-dos with server-time resets, custom to-dos, timers.
 - **Collection**: 390+ fish, bugs, birds, crops and flowers with where / level / time / weather (Korean names and places from the Korean game), and 240 recipes that add up every raw ingredient, what to cook first and where to get each one.
