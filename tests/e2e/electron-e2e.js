@@ -128,25 +128,36 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   await js("document.querySelector('.now .btn.mint').click()");
   await wait(200);
   assert.strictEqual(Object.keys(store.get('pixelDone', {})).length, 1);
-  // calibration normally comes from clicking on screen; seed it: canvas + group tabs (y=800) + shade slots (y=850)
-  const codes = await js("return [...document.querySelectorAll('.swatch')].map(s=>s.textContent.split(' · ')[0])");
-  const groups = {}, shades = {};
-  codes.forEach((code) => { const [g, s] = code.split('-').map(Number); groups[g] = { x: 900 + g * 20, y: 800 }; shades[s] = { x: 900 + s * 20, y: 850 }; });
-  store.set('calib2', { rect: { x0: 100, y0: 100, x1: 400, y1: 400 }, groups, shades });
+  // calibration normally comes from clicking on screen. A half-finished setup is kept and offered to continue.
+  store.set('calib3', { rect: { x0: 100, y0: 100, x1: 400, y1: 400 }, next: { x: 950, y: 780 }, prev: null, slots: {} });
   await reload(); await clickTab(3);
+  assert.ok(await js("return document.body.textContent.includes('Setup 3/14') && [...document.querySelectorAll('.btn.mint')].some(b=>b.textContent==='Continue setup')"), 'partial setup resumes');
+  // finished setup: canvas, < > arrows (y=780), ten colour slots (y=850); the game palette is on group 1
+  const slots = {}; for (let k = 1; k <= 10; k++) slots[k] = { x: 900 + k * 20, y: 850 };
+  store.set('calib3', { rect: { x0: 100, y0: 100, x1: 400, y1: 400 }, next: { x: 950, y: 780 }, prev: { x: 900, y: 780 }, slots });
+  store.set('pixelPalGroup', 1);
+  await reload(); await clickTab(3);
+  assert.ok(await js("return document.body.textContent.includes('Setup complete')"), 'setup shows complete');
   await js(img); await waitFor("document.querySelectorAll('.swatch').length>=2");
+  const codes = await js("return [...document.querySelectorAll('.swatch')].map(s=>s.textContent.split(' · ')[0])");
+  const usedGroups = codes.map((c) => +c.split('-')[0]);
   await js("[...document.querySelectorAll('.btn.primary')].find(b=>b.textContent==='Auto-draw').click()");
   await waitFor("document.body.textContent.includes('Starting in')", 3000);
   await waitFor("!document.body.textContent.includes('Starting in')", 6000);
-  await wait(5000);
+  await waitFor("[...document.querySelectorAll('.btn.primary')].some(b=>b.textContent==='Auto-draw')", 15000);
   const log = inputLog();
   const downs = log.filter((e) => e.t === 'btn' && !e.up).length;
   const ups = log.filter((e) => e.t === 'btn' && e.up).length;
   assert.strictEqual(downs, ups, 'every press released');
-  assert.ok(downs >= 36 + 2 * nSwatch, `pixels drawn: ${downs} presses (expected >= ${36 + 2 * nSwatch})`);
   const moves = log.filter((e) => e.t === 'move');
-  assert.ok(moves.every((m) => (m.x >= 100 && m.x <= 400 && m.y >= 100 && m.y <= 400) || m.y === 800 || m.y === 850), 'moves stay inside canvas or palette');
-  step(`pixel: image → ${nSwatch} colours → follow mode → auto-draw sent ${downs} balanced clicks (group tab + shade + cells)`);
+  const rights = moves.filter((m) => m.x === 950 && m.y === 780).length;
+  const lastGroup = Math.max(...usedGroups);
+  assert.strictEqual(rights, lastGroup - 1, `paged right from group 1 to ${lastGroup}`);
+  assert.strictEqual(moves.filter((m) => m.x === 900 && m.y === 780).length, 0, 'no left paging needed');
+  assert.ok(downs >= 36 + nSwatch + rights, `pixels drawn: ${downs} presses`);
+  assert.ok(moves.every((m) => (m.x >= 100 && m.x <= 400 && m.y >= 100 && m.y <= 400) || m.y === 780 || m.y === 850), 'moves stay inside canvas or palette');
+  assert.strictEqual(store.get('pixelPalGroup'), lastGroup, 'remembers the group the game palette ended on');
+  step(`pixel: image → ${nSwatch} colours → follow mode → auto-draw sent ${downs} balanced clicks (${rights} page arrows + slots + cells), setup resumes`);
 
   // 5b. on-screen picking and guide window plumbing
   const { BrowserWindow } = require('electron');

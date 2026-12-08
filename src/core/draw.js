@@ -11,15 +11,31 @@ function buildDrawSequence(groups, rect, colorPos, opts = {}) {
 
   const center = (cell) => HB_cellCenter(rect, cell.col, cell.row);
 
+  const click = (q, gap) => {
+    at(0, { action: 'move', x: q.x, y: q.y });
+    at(1, { action: 'down' }); at(41, { action: 'up' });
+    T += gap;
+  };
+  // Palette paging: the game shows one colour group at a time and pages with < > arrows.
+  // opts.nav = { next, prev, start, groupOf: {color: group}, pageMs }
+  const nav = opts.nav;
+  let curGroup = nav ? (nav.start || 1) : 0;
+
   for (const grp of groups) {
     const p = colorPos[grp.color];
     if (!p) throw new Error(`No position set for colour ${grp.color}`);
+    if (nav) {
+      const target = nav.groupOf[grp.color];
+      if (!target) throw new Error(`No group for colour ${grp.color}`);
+      const arrow = target > curGroup ? nav.next : nav.prev;
+      for (let k = Math.abs(target - curGroup); k > 0; k--) click(arrow, nav.pageMs || 300);
+      if (target !== curGroup) T += 150; // let the page settle before picking the slot
+      curGroup = target;
+    }
     // A colour can need several clicks (e.g. palette group tab, then shade slot).
     for (const q of Array.isArray(p) ? p : [p]) {
       if (!q) throw new Error(`No position set for colour ${grp.color}`);
-      at(0, { action: 'move', x: q.x, y: q.y });
-      at(1, { action: 'down' }); at(41, { action: 'up' });
-      T += 200;
+      click(q, 200);
     }
     if (!drag) {
       for (const cell of grp.cells) {
@@ -43,6 +59,7 @@ function buildDrawSequence(groups, rect, colorPos, opts = {}) {
       }
     }
   }
+  if (nav) items.endGroup = curGroup;
   return items;
 }
 

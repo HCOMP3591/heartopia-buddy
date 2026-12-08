@@ -40,3 +40,22 @@ test('missing colour position throws with the colour index', () => {
 test('empty input gives empty sequence', () => {
   assert.deepStrictEqual(buildDrawSequence([], rect, {}, {}), []);
 });
+
+test('palette paging: arrow clicks move from the start group to each colour group', () => {
+  const next = { x: 900, y: 50 }, prev = { x: 800, y: 50 };
+  const gs = [{ color: 0, cells: [{ col: 0, row: 0 }] }, { color: 1, cells: [{ col: 1, row: 0 }] }, { color: 2, cells: [{ col: 2, row: 0 }] }];
+  const pos = { 0: { x: 500, y: 500 }, 1: { x: 520, y: 500 }, 2: { x: 500, y: 520 } };
+  const items = buildDrawSequence(gs, rect, pos, { stepMs: 50, nav: { next, prev, start: 3, groupOf: { 0: 5, 1: 5, 2: 2 } } });
+  check(items);
+  const clicks = items.filter((i) => i.action === 'move').map((m) => (m.x === 900 ? '>' : m.x === 800 ? '<' : m.y < 100 ? 'cell' : 'slot'));
+  // start on group 3: two > to reach group 5, slot, cell, slot, cell (same group), three < to group 2, slot, cell
+  assert.deepStrictEqual(clicks, ['>', '>', 'slot', 'cell', 'slot', 'cell', '<', '<', '<', 'slot', 'cell']);
+  assert.strictEqual(items.endGroup, 2);
+  // arrow presses are spaced out so the game can turn the page
+  const arrowTimes = items.filter((i) => i.action === 'down' && items[items.indexOf(i) - 1].x === 900).map((i) => i.atMs);
+  assert.ok(arrowTimes[1] - arrowTimes[0] >= 250);
+});
+
+test('palette paging without a group for a colour throws', () => {
+  assert.throws(() => buildDrawSequence(groups, rect, colorPos, { nav: { next: { x: 1, y: 1 }, prev: { x: 2, y: 2 }, groupOf: { 0: 1 } } }), /group for colour 2/);
+});
