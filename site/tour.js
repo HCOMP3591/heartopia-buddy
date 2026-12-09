@@ -3,7 +3,7 @@
 window.HB_TOUR = {
   en: {
     title: 'Every feature, tab by tab',
-    sub: 'Five tabs, one small window. Here is everything inside.',
+    sub: 'Six tabs, one small window. Here is everything inside.',
     keys: [['F8', 'Show / hide'], ['F9', 'Stop auto-play & auto-draw'], ['F10', 'Click-through on / off']],
     tabs: [
       { id: 'tasks', icon: '✓', name: 'Today', img: 'tasks', items: [
@@ -41,6 +41,12 @@ window.HB_TOUR = {
         ['🤖', 'Auto draw', 'Click the two canvas corners and the palette arrows and colour slots once, and it paints for you. F9 stops it any time.'],
         ['📤', 'Save as PNG', 'Export the pattern to share or print.'],
       ] },
+      { id: 'build', icon: '⌂', name: 'Build', img: 'build', items: [
+        ['📋', 'Materials checklist', 'List the furniture and materials your house needs, with how many. Count what you have with + and −.'],
+        ['🙈', "Skip what you can't get", 'Mark an item as skipped. It drops out of the progress, and so does every step that only uses it.'],
+        ['🪜', 'Step-by-step guide', 'Write the build order, tag the items each step uses and add a reference picture. Then follow it one step at a time in the overlay.'],
+        ['🔗', 'Share a plan code', 'Send your whole plan to friends as one code. They paste it in and get the same list and steps.'],
+      ] },
       { id: 'overlay', icon: '☁', name: 'Overlay', img: null, items: [
         ['🫧', 'Floats over your game', 'Stays on top of Heartopia in windowed or borderless mode.'],
         ['🌫️', 'See-through', 'Set how transparent the window is.'],
@@ -55,7 +61,7 @@ window.HB_TOUR = {
   },
   ko: {
     title: '탭별로 보는 모든 기능',
-    sub: '작은 창 하나, 탭 다섯 개. 안에 든 걸 전부 보여 드릴게요.',
+    sub: '작은 창 하나, 탭 여섯 개. 안에 든 걸 전부 보여 드릴게요.',
     keys: [['F8', '보이기 / 숨기기'], ['F9', '자동 연주·그리기 정지'], ['F10', '클릭 통과 켜기 / 끄기']],
     tabs: [
       { id: 'tasks', icon: '✓', name: '오늘', img: 'tasks', items: [
@@ -93,6 +99,12 @@ window.HB_TOUR = {
         ['🤖', '자동 그리기', '캔버스 두 모서리와 팔레트 화살표·색 칸만 한 번 찍어 두면 알아서 칠해 줘요. F9로 언제든 정지.'],
         ['📤', 'PNG 저장', '도안을 이미지로 저장해서 공유하거나 출력하세요.'],
       ] },
+      { id: 'build', icon: '⌂', name: '건축', img: 'build', items: [
+        ['📋', '재료 체크리스트', '집에 필요한 가구와 재료를 개수와 함께 적고, 가진 수량을 + / −로 체크해요.'],
+        ['🙈', '못 구하는 건 생략', '생략한 재료는 진행률에서 빠지고, 그 재료만 쓰는 단계도 같이 빠져요.'],
+        ['🪜', '단계별 가이드', '짓는 순서를 적고, 단계마다 쓰는 재료와 참고 이미지를 붙여요. 오버레이에서 한 단계씩 따라 지어요.'],
+        ['🔗', '설계 코드 공유', '설계 전체를 코드 하나로 친구에게 보내요. 붙여넣으면 같은 목록과 순서가 생겨요.'],
+      ] },
       { id: 'overlay', icon: '☁', name: '오버레이', img: null, items: [
         ['🫧', '게임 위에 둥둥', '창모드나 테두리 없는 창모드의 두근두근타운 위에 항상 떠 있어요.'],
         ['🌫️', '투명도 조절', '창이 얼마나 비칠지 마음대로 정하세요.'],
@@ -107,7 +119,7 @@ window.HB_TOUR = {
   },
   zh: {
     title: '按页面看全部功能',
-    sub: '一个小窗口，五个页面。里面的功能全在这里。',
+    sub: '一个小窗口，六个页面。里面的功能全在这里。',
     keys: [['F8', '显示 / 隐藏'], ['F9', '停止自动演奏和绘制'], ['F10', '点击穿透 开 / 关']],
     tabs: [
       { id: 'tasks', icon: '✓', name: '今日', img: 'tasks', items: [
@@ -145,6 +157,12 @@ window.HB_TOUR = {
         ['🤖', '自动绘画', '只需点一次画布两个角、调色板翻组箭头和色块，它就会帮你画。随时按 F9 停止。'],
         ['📤', '保存 PNG', '导出图样，方便分享或打印。'],
       ] },
+      { id: 'build', icon: '⌂', name: '建造', img: 'build', items: [
+        ['📋', '材料清单', '列出房子需要的家具和材料及数量，用 + / − 记录已有数量。'],
+        ['🙈', '拿不到就跳过', '跳过的材料不计入进度，只用到它的步骤也会一起略过。'],
+        ['🪜', '分步指引', '写下建造顺序，为每一步标注所用材料并附上参考图，然后在悬浮窗里一步步完成。'],
+        ['🔗', '分享方案代码', '用一个代码把整个方案发给朋友，粘贴后就能得到相同的清单和步骤。'],
+      ] },
       { id: 'overlay', icon: '☁', name: '悬浮窗', img: null, items: [
         ['🫧', '悬浮在游戏上方', '游戏以窗口或无边框模式运行时始终显示在最上层。'],
         ['🌫️', '透明度', '自由调整窗口透明程度。'],
@@ -159,7 +177,7 @@ window.HB_TOUR = {
   },
   ja: {
     title: 'タブごとに見る全機能',
-    sub: '小さなウィンドウに5つのタブ。中身をぜんぶ紹介します。',
+    sub: '小さなウィンドウに6つのタブ。中身をぜんぶ紹介します。',
     keys: [['F8', '表示 / 非表示'], ['F9', '自動演奏・自動描画を停止'], ['F10', 'クリック透過 オン / オフ']],
     tabs: [
       { id: 'tasks', icon: '✓', name: 'きょう', img: 'tasks', items: [
@@ -196,6 +214,12 @@ window.HB_TOUR = {
         ['🪟', '画面に図案を表示', 'ゲームのキャンバスの上に半透明の図案を重ねられます。'],
         ['🤖', '自動お絵かき', 'キャンバスの2つの角、パレットの矢印と色マスを一度クリックするだけで自動で塗ります。F9 でいつでも停止。'],
         ['📤', 'PNG で保存', '図案を画像で書き出して、共有や印刷に。'],
+      ] },
+      { id: 'build', icon: '⌂', name: '建築', img: 'build', items: [
+        ['📋', '素材チェックリスト', '家に必要な家具と素材を数と一緒に書き出し、持っている数を + / − で記録。'],
+        ['🙈', '手に入らないものは省略', '省略した素材は進捗から外れ、それだけを使う手順も一緒に外れます。'],
+        ['🪜', 'ステップガイド', '建てる順番を書き、手順ごとに使う素材と参考画像を付けて、オーバーレイで一つずつ進めます。'],
+        ['🔗', 'プランコードを共有', 'プラン全体をコード一つで友達に送れます。貼り付けると同じリストと手順になります。'],
       ] },
       { id: 'overlay', icon: '☁', name: 'オーバーレイ', img: null, items: [
         ['🫧', 'ゲームの上にふわり', 'ウィンドウ／ボーダーレスのハートピアの上に常に表示。'],

@@ -2,26 +2,30 @@
 // Runs inside the Electron main process (see scripts/run-e2e.sh). Drives the real UI and asserts on results.
 const assert = require('node:assert');
 
-module.exports = async function e2e({ win, store, inputLog, reload, setClickThrough }) {
+module.exports = async function e2e({ win, store, inputLog, reload: reloadPage, setClickThrough }) {
   const wc = win.webContents;
   const errors = [];
   wc.on('console-message', (e, level, msg) => { const lv = e.level ?? level; if (lv === 'error' || lv === 3) errors.push(e.message || msg); });
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
-  const js = (code) => wc.executeJavaScript(`(async()=>{${code}})()`);
+  const js = (code) => wc.executeJavaScript(`(async()=>{${code}})()`).catch((e) => { throw new Error(`${e.message}
+    in: ${code.slice(0, 160)}`); });
   const waitFor = async (code, ms = 8000) => {
     const t0 = Date.now();
     while (Date.now() - t0 < ms) { if (await js(`return !!(${code})`)) return; await wait(100); }
     throw new Error('timeout waiting for: ' + code);
   };
-  const clickTab = async (i) => { await js(`document.querySelectorAll('.tab')[${i}].click()`); await wait(300); };
+  // The packaged app renders a little later than `npm start`, so wait for the UI instead of sleeping.
+  const reload = async () => { await reloadPage(); await waitFor("document.querySelectorAll('.tab').length > 0"); };
+  const clickTab = async (i) => { await waitFor(`document.querySelectorAll('.tab')[${i}]`); await js(`document.querySelectorAll('.tab')[${i}].click()`); await wait(300); };
+  const playBtn = "[...document.querySelectorAll('.btn.primary')].find(b=>b.textContent==='Play')";
   const step = (n) => console.log('  ✓', n);
 
   // 1. boot (force English so the test does not depend on the machine's locale)
   await waitFor("document.querySelector('.tabs')");
   if (store.get('lang', null) !== 'en') { store.set('lang', 'en'); await reload(); await waitFor("document.querySelector('.tabs')"); }
-  assert.strictEqual(await js("return document.querySelectorAll('.tab').length"), 5);
+  assert.strictEqual(await js("return document.querySelectorAll('.tab').length"), 6);
   assert.match(await js("return document.querySelector('.name').textContent"), /Heartopia Buddy/);
-  step('boots with 5 tabs in English');
+  step('boots with 6 tabs in English');
 
   // 2. tasks
   await js("document.querySelector('.todo input').click()");
@@ -77,7 +81,7 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   await js("[...document.querySelectorAll('.btn')].find(b=>b.textContent==='Save to my songs').click()");
   await wait(300);
   assert.strictEqual(store.get('songs', []).length, 1);
-  await js("[...document.querySelectorAll('.btn.primary')].find(b=>b.textContent==='Play').click()");
+  await waitFor(playBtn); await js(playBtn + '.click()');
   await waitFor("document.body.textContent.includes('Starting in')", 3000);
   const t0 = Date.now();
   await waitFor("!document.body.textContent.includes('Starting in')", 6000);
@@ -105,11 +109,11 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   assert.strictEqual(opts.length, 2, 'two parts: ' + opts.join(' | '));
   assert.ok(opts[1].includes('Bass') && opts[1].includes('2 notes'), opts[1]);
   await js("const s=[...document.querySelectorAll('select')].find(x=>[...x.options].some(o=>o.textContent.includes('notes')));s.value=s.options[1].value;s.dispatchEvent(new Event('change'))");
-  const code = await js("const now=await window.hb.clockNow();const p=document.querySelector('.muted').textContent;const fp=[...document.body.querySelectorAll('.muted')].map(e=>e.textContent).find(x=>/^Song /.test(x)).slice(5,10);return HB.makeCode({fp,transpose:0,startAt:Math.ceil((now+3000)/1000)*1000})");
+  const code = await js("const now=await window.hb.clockNow();const p=document.querySelector('.muted').textContent;const fp=[...document.body.querySelectorAll('.muted')].map(e=>e.textContent).find(x=>/^Song /.test(x)).slice(5,10);return HB.makeCode({fp,transpose:0,startAt:Math.ceil((now+6000)/1000)*1000})");
   await js(`const i=[...document.querySelectorAll('input')].find(x=>x.placeholder==="Paste a friend's code");i.value=${JSON.stringify(code)};[...document.querySelectorAll('.btn')].find(b=>b.textContent==='Join').click()`);
   await waitFor("/Starts in/.test(document.body.textContent)", 3000);
   const startAt = require('../../src/core/ensemble').parseCode(code).startAt;
-  await js("[...document.querySelectorAll('.btn.primary')].find(b=>b.textContent==='Play').click()");
+  await waitFor(playBtn); await js(playBtn + '.click()');
   await waitFor("document.body.textContent.includes('Waiting for the start')", 3000);
   await wait(Math.max(0, startAt - Date.now()) + 1500);
   const ek = inputLog().filter((e) => e.t === 'key');
@@ -171,6 +175,7 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   await js(img); await waitFor("document.querySelectorAll('.swatch').length>=2");
   const codes = await js("return [...document.querySelectorAll('.swatch')].map(s=>s.textContent.split(' · ')[0])");
   const usedGroups = codes.map((c) => +c.split('-')[0]);
+  await waitFor("[...document.querySelectorAll('.btn.primary')].some(b=>b.textContent==='Auto-draw')");
   await js("[...document.querySelectorAll('.btn.primary')].find(b=>b.textContent==='Auto-draw').click()");
   await waitFor("document.body.textContent.includes('Starting in')", 3000);
   await waitFor("!document.body.textContent.includes('Starting in')", 6000);
@@ -192,17 +197,19 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   // 5b. on-screen picking and guide window plumbing
   const { BrowserWindow } = require('electron');
   const png = await js("const c=document.createElement('canvas');c.width=c.height=4;return c.toDataURL('image/png')");
+  const otherWindow = async () => {
+    for (let i = 0; i < 50; i++) { const w = BrowserWindow.getAllWindows().find((x) => x !== win); if (w && !w.webContents.isLoading()) return w; await wait(100); }
+    return null;
+  };
   const picked = wc.executeJavaScript("window.hb.pickPoint('test')");
-  await wait(800);
-  const picker = BrowserWindow.getAllWindows().find((w) => w !== win);
+  const picker = await otherWindow();
   assert.ok(picker, 'picker window opened');
   picker.webContents.executeJavaScript("document.title='PICK:120,130'").catch(() => {}); // window closes itself
   const pt = await picked;
   assert.deepStrictEqual({ x: pt.x, y: pt.y }, { x: 120, y: 130 });
   assert.strictEqual(BrowserWindow.getAllWindows().length, 1, 'picker closed after pick');
   const cancelled = wc.executeJavaScript("window.hb.pickPoint('test')");
-  await wait(800);
-  BrowserWindow.getAllWindows().find((w) => w !== win).webContents.executeJavaScript("document.title='CANCEL'").catch(() => {});
+  (await otherWindow()).webContents.executeJavaScript("document.title='CANCEL'").catch(() => {});
   assert.strictEqual(await cancelled, null);
   await js(`await window.hb.showGuide({ rect: { x0: 50, y0: 50, x1: 250, y1: 250 }, dataUrl: ${JSON.stringify(png)} })`);
   await wait(600);
@@ -223,8 +230,45 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   assert.ok(l2.some((e) => e.t === 'btn' && e.up), 'held mouse button released on stop');
   step('stop releases held key and mouse button');
 
-  // 6. settings: language + click-through + collapse
+  // 5b. build planner: materials, skip, steps, guide, share code
   await clickTab(4);
+  const typeIn = (sel, v) => js(`const i=document.querySelector(${JSON.stringify(sel)});i.value=${JSON.stringify(v)};i.dispatchEvent(new Event('input'))`);
+  const clickBtn = (text) => js(`[...document.querySelectorAll('button')].find(b=>b.textContent.trim()===${JSON.stringify(text)}).click()`);
+  await typeIn('input[placeholder="Plan name"]', 'Seaside cottage'); await clickBtn('New plan'); await wait(300);
+  for (const [n, q] of [['Wooden chair', 2], ['Rose lamp', 1], ['Fountain', 1]]) {
+    await typeIn('input[list=build-names]', n); await typeIn('input[type=number]', String(q)); await clickBtn('Add'); await wait(150);
+  }
+  assert.strictEqual(store.get('build').plans[0].items.length, 3);
+  await js("[...document.querySelectorAll('.item')].find(r=>r.textContent.includes('Wooden chair')).querySelectorAll('.stepper .btn')[1].click()"); await wait(150);
+  await js("[...document.querySelectorAll('.item')].find(r=>r.textContent.includes('Wooden chair')).querySelectorAll('.stepper .btn')[1].click()"); await wait(150);
+  await js("[...document.querySelectorAll('.item')].find(r=>r.textContent.includes('Fountain')).querySelector('.chip').click()"); await wait(150);
+  assert.ok(await js("return document.body.textContent.includes('2/3 ready')"), 'progress counts only kept items');
+  await clickBtn('Steps'); await wait(200);
+  const addStep = async (text, tags) => {
+    for (const tg of tags) { await js(`[...document.querySelectorAll('.chip.small')].find(c=>c.textContent===${JSON.stringify(tg)}).click()`); await wait(100); }
+    await typeIn('input.step-in', text); await clickBtn('Add'); await wait(150);
+  };
+  await addStep('Chairs by the window', ['Wooden chair']);
+  await addStep('Fountain in the yard', ['Fountain']);
+  await addStep('Lamp corner', ['Rose lamp']);
+  assert.strictEqual(store.get('build').plans[0].steps.length, 3);
+  assert.ok(await js("return document.body.textContent.includes('its materials are skipped')"));
+  await clickBtn('Guide'); await wait(200);
+  assert.ok(await js("return document.body.textContent.includes('Step 1 of 2')"), 'skipped fountain step left out');
+  await clickBtn('Done, next'); await wait(200);
+  assert.ok(await js("return document.body.textContent.includes('Not enough materials yet')"), 'lamp is still missing');
+  await clickBtn('Done, next'); await wait(200);
+  assert.ok(await js("return document.body.textContent.includes('All built!')"));
+  await clickBtn('Share'); await wait(400);
+  const planCode = await js("return [...document.querySelectorAll('input[readonly]')].map(i=>i.value).find(v=>v.startsWith('HBB1.'))");
+  assert.ok(planCode, 'share code shown');
+  await typeIn('input[placeholder="Paste a plan code"]', planCode); await clickBtn('Import'); await wait(300);
+  assert.strictEqual(store.get('build').plans.length, 2);
+  assert.strictEqual(store.get('build').plans[1].items.length, 3);
+  step('build: materials, skip, steps, guide, share code');
+
+  // 6. settings: language + click-through + collapse
+  await clickTab(5);
   await js("[...document.querySelectorAll('.chip')].find(c=>c.textContent==='한국어').click()");
   await wait(600);
   assert.match(await js("return document.querySelector('.name').textContent"), /두근두근타운 버디/);
@@ -283,7 +327,7 @@ module.exports = async function e2e({ win, store, inputLog, reload, setClickThro
   await js("const s=document.querySelector('input[type=search]');s.value='E2E Test';s.dispatchEvent(new Event('input'))");
   await wait(300);
   assert.ok(await js("return document.body.textContent.includes('E2E Test Fish')"), 'remote data shows the new fish');
-  await clickTab(4);
+  await clickTab(5);
   assert.ok(await js("return document.body.textContent.includes('(remote)')"), 'settings says data came from remote');
   // offline next start still has it from the cache
   srv.close(); process.env.HB_DATA_URL = 'http://127.0.0.1:9';

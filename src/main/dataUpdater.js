@@ -14,12 +14,22 @@ function readCache(cacheDir) {
   } catch { return null; }
 }
 
+// Newer app builds may ship UI strings that remote data doesn't have yet: keep the bundled ones as a fallback.
+function withBundledStrings(bundle, bundled) {
+  const i18n = {};
+  for (const l of new Set([...Object.keys(bundled.i18n || {}), ...Object.keys(bundle.i18n || {})])) {
+    i18n[l] = { ...(bundled.i18n || {})[l], ...(bundle.i18n || {})[l] };
+  }
+  return { ...bundle, i18n };
+}
+
 // Never rejects. Returns { bundle, source: 'bundled'|'cache'|'remote', needsAppUpdate? }.
 async function loadData({ bundledDir, cacheDir, baseUrl, fetchImpl, timeoutMs = 4000 }) {
-  let best = { bundle: readBundleFromDir(bundledDir), source: 'bundled' };
+  const bundled = readBundleFromDir(bundledDir);
+  let best = { bundle: bundled, source: 'bundled' };
   const cached = cacheDir && readCache(cacheDir);
   if (cached && cached.manifest.dataVersion > best.bundle.manifest.dataVersion) {
-    best = { bundle: cached, source: 'cache' };
+    best = { bundle: withBundledStrings(cached, bundled), source: 'cache' };
   }
   if (!fetchImpl || !baseUrl) return best;
   try {
@@ -36,7 +46,7 @@ async function loadData({ bundledDir, cacheDir, baseUrl, fetchImpl, timeoutMs = 
       fs.mkdirSync(cacheDir, { recursive: true });
       fs.writeFileSync(path.join(cacheDir, 'bundle.json'), JSON.stringify(remote));
     }
-    return { bundle: remote, source: 'remote' };
+    return { bundle: withBundledStrings(remote, bundled), source: 'remote' };
   } catch {
     return best;
   }

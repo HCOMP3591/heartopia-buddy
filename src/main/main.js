@@ -42,9 +42,11 @@ function createWindow() {
   win.setAlwaysOnTop(true, 'screen-saver');
   win.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
   win.webContents.on('will-navigate', (e) => e.preventDefault());
-  win.setOpacity(store.get('opacity', 0.96));
+  if (!process.env.HB_OFFSCREEN) win.setOpacity(store.get('opacity', 0.96));
   win.loadFile(path.join(__dirname, '..', 'renderer', 'index.html'));
-  win.once('ready-to-show', () => { win.show(); });
+  // Dev/test runs: keep the window invisible and out of the way (screenshots still work).
+  if (process.env.HB_OFFSCREEN) win.once('ready-to-show', () => { win.setSkipTaskbar(true); win.setAlwaysOnTop(false); win.setIgnoreMouseEvents(true); win.setOpacity(0); win.showInactive(); });
+  else win.once('ready-to-show', () => { win.show(); });
   win.webContents.on('did-finish-load', () => {
     if (SMOKE) setTimeout(() => app.exit(0), 500);
   });
@@ -75,15 +77,18 @@ function registerShortcuts(keys) {
 const toPhysical = (p) => { try { return screen.dipToScreenPoint(p) || p; } catch { return p; } };
 const toDip = (p) => { try { return screen.screenToDipPoint(p) || p; } catch { return p; } };
 
+// HB_OFFSCREEN (tests/screenshots): helper windows still load but never appear on screen.
+const OFFSCREEN = !!process.env.HB_OFFSCREEN;
+
 function pickPoint(hint) {
   return new Promise((resolve) => {
     const d = screen.getDisplayNearestPoint(screen.getCursorScreenPoint());
     const w = new BrowserWindow({
       x: d.bounds.x, y: d.bounds.y, width: d.bounds.width, height: d.bounds.height,
-      frame: false, transparent: true, alwaysOnTop: true, skipTaskbar: true, hasShadow: false, resizable: false,
+      frame: false, transparent: true, alwaysOnTop: !OFFSCREEN, skipTaskbar: true, hasShadow: false, resizable: false, show: !OFFSCREEN,
       webPreferences: { sandbox: true, contextIsolation: true },
     });
-    w.setAlwaysOnTop(true, 'screen-saver');
+    if (!OFFSCREEN) w.setAlwaysOnTop(true, 'screen-saver');
     const safe = String(hint || '').replace(/[<>&]/g, '');
     const html = `<html><body style="margin:0;cursor:crosshair;background:rgba(255,240,230,.28);font-family:sans-serif">
       <div style="position:fixed;top:24px;left:50%;transform:translateX(-50%);background:#fff7ef;color:#6b4a3a;padding:12px 22px;border-radius:18px;font-size:18px;box-shadow:0 4px 18px rgba(0,0,0,.2)">${safe} (Esc)</div>
@@ -99,7 +104,7 @@ function pickPoint(hint) {
     });
     w.on('closed', () => finish(null));
     w.loadURL('data:text/html;charset=utf-8,' + encodeURIComponent(html));
-    w.focus();
+    if (!OFFSCREEN) w.focus();
   });
 }
 
@@ -109,10 +114,10 @@ function showGuide({ rect, dataUrl, opacity = 0.55 }) {
   const br = toDip({ x: rect.x1, y: rect.y1 });
   guideWin = new BrowserWindow({
     x: tl.x, y: tl.y, width: br.x - tl.x, height: br.y - tl.y,
-    frame: false, transparent: true, alwaysOnTop: true, skipTaskbar: true, focusable: false,
+    frame: false, transparent: true, alwaysOnTop: !OFFSCREEN, skipTaskbar: true, focusable: false, show: !OFFSCREEN,
     hasShadow: false, resizable: false, webPreferences: { sandbox: true },
   });
-  guideWin.setAlwaysOnTop(true, 'screen-saver');
+  if (!OFFSCREEN) guideWin.setAlwaysOnTop(true, 'screen-saver');
   guideWin.setIgnoreMouseEvents(true);
   const html = `<html><body style="margin:0;overflow:hidden;background:transparent">
     <img src="${dataUrl}" style="width:100vw;height:100vh;image-rendering:pixelated;opacity:${opacity}"></body></html>`;
@@ -143,7 +148,7 @@ function wireIpc() {
   });
   ipcMain.handle('app:openExternal', (_e, url) => { if (/^https:\/\//.test(url)) shell.openExternal(url); });
   ipcMain.handle('overlay:setClickThrough', (_e, on) => setClickThrough(on));
-  ipcMain.handle('overlay:setOpacity', (_e, v) => { const o = Math.min(1, Math.max(0.3, +v || 1)); store.set('opacity', o); if (win) win.setOpacity(o); });
+  ipcMain.handle('overlay:setOpacity', (_e, v) => { const o = Math.min(1, Math.max(0.3, +v || 1)); store.set('opacity', o); if (win && !process.env.HB_OFFSCREEN) win.setOpacity(o); });
   ipcMain.handle('overlay:setShortcuts', (_e, keys) => { store.set('shortcuts', keys); registerShortcuts(keys); });
   ipcMain.handle('overlay:collapse', (_e, on) => {
     if (!win) return;
@@ -237,6 +242,19 @@ app.whenReady().then(() => {
 
 
 // Developer-only: render every tab in every language to PNGs (used for visual checks).
+// Sample house plan for the build-tab screenshot.
+function shotPlan(lang) {
+  const N = {
+    en: ['Seaside cottage', 'Wooden chair', 'Rose lamp', 'Stone fountain', 'Blue wallpaper', 'Oak table'],
+    ko: ['바닷가 오두막', '나무 의자', '장미 램프', '돌 분수', '파란 벽지', '참나무 테이블'],
+    zh: ['海边小屋', '木椅', '玫瑰灯', '石喷泉', '蓝色壁纸', '橡木桌'],
+    ja: ['海辺のコテージ', '木の椅子', 'バラのランプ', '石の噴水', '青い壁紙', 'オークのテーブル'],
+  }[lang] || [];
+  const it = (id, i, qty, have, skip) => ({ id, name: N[i], qty, have, skip });
+  return { cur: 'p1', seg: 'items', plans: [{ id: 'p1', name: N[0], steps: [],
+    items: [it('a', 1, 4, 4, false), it('b', 2, 2, 1, false), it('d', 4, 6, 2, false), it('e', 5, 1, 1, false), it('c', 3, 1, 0, true)] }] };
+}
+
 async function runShots(dir) {
   const fs = require('fs');
   fs.mkdirSync(dir, { recursive: true });
@@ -245,11 +263,12 @@ async function runShots(dir) {
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   const reload = () => new Promise((r) => { wc.once('did-finish-load', () => setTimeout(r, 500)); wc.reload(); });
   const langs = (process.env.HB_SHOT_LANGS || 'en').split(',');
-  const tabs = (process.env.HB_SHOT_TABS || 'tasks,collection,piano,pixel,settings').split(',');
+  const tabs = (process.env.HB_SHOT_TABS || 'tasks,collection,piano,pixel,build,settings').split(',');
   win.setSize(440, 700);
   for (const lang of langs) {
     for (const tab of tabs) {
       store.set('lang', lang); store.set('tab', tab);
+      if (tab === 'build') store.set('build', shotPlan(lang));
       await reload();
       if (tab === 'pixel') {
         await wc.executeJavaScript(`(async () => {

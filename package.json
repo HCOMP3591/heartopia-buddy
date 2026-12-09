@@ -1,6 +1,6 @@
 {
   "name": "heartopia-buddy",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Unofficial cozy overlay helper for Heartopia: piano, pixel art, checklists.",
   "main": "src/main/main.js",
   "license": "MIT",

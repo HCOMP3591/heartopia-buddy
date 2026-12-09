@@ -38,7 +38,7 @@
 
   const TABS = [
     ['tasks', 'today', 'tab.tasks'], ['collection', 'book', 'tab.collection'],
-    ['piano', 'piano', 'tab.piano'], ['pixel', 'brush', 'tab.pixel'], ['settings', 'gear', 'tab.settings'],
+    ['piano', 'piano', 'tab.piano'], ['pixel', 'brush', 'tab.pixel'], ['build', 'house', 'tab.build'], ['settings', 'gear', 'tab.settings'],
   ];
   let current = (await ctx.get('tab', 'tasks'));
   let cleanup = null;
