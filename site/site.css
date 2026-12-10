@@ -171,3 +171,18 @@ footer p { max-width: 700px; margin: 6px auto; }
 .bp-step .no { width: 30px; height: 30px; flex: none; border-radius: 50%; background: var(--butter); display: grid; place-items: center; font-weight: 900; }
 .bp-step b { display: block; } .bp-step i { font-style: normal; display: inline-block; margin-top: 6px; background: var(--coral); color: #fff; font-weight: 900; font-size: 12.5px; padding: 3px 12px; border-radius: 999px; }
 @media (max-width: 860px) { .soon-wrap { grid-template-columns: 1fr; padding: 22px; } }
+
+/* v0.1.5 spotlight: auto-draw. Coral so the newest feature stands out above the mint build section. */
+.soon.px .soon-wrap { border-color: var(--coral); box-shadow: 0 8px 0 rgba(242,103,127,.22), 0 18px 36px rgba(176,108,84,.12); background: linear-gradient(180deg, #fff3f4, #fff); }
+.soon.px .soon-tag { background: var(--pink); color: #b23a55; }
+.soon.px .soon-list li::before { background: var(--coral); }
+.pxb { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; background: #fff; border: 2px solid var(--line); border-radius: 20px; padding: 14px; }
+.pxb i { aspect-ratio: 1; border-radius: 4px; background: #f6efe9; }
+.pxb i.p { background: #ef6e72; } .pxb i.r { background: #f5aca6; }
+.pxb i.fix { animation: pxfix 2.4s ease-in-out infinite; }
+@keyframes pxfix { 0%, 35% { background: #f6efe9; box-shadow: inset 0 0 0 2px var(--coral); } 55%, 100% { background: #ef6e72; box-shadow: none; } }
+@media (prefers-reduced-motion: reduce) { .pxb i.fix { animation: none; background: #ef6e72; box-shadow: inset 0 0 0 2px #fff; } }
+.pxp { background: #fff7f0; border: 2px solid var(--line); border-radius: 20px; padding: 12px 14px; display: grid; gap: 8px; }
+.pxp-top { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; } .pxp-top span { color: var(--ink-soft); font-weight: 700; }
+.pxp-bar { height: 10px; border-radius: 999px; background: #ffe6d9; overflow: hidden; } .pxp-bar i { display: block; width: 86%; height: 100%; background: linear-gradient(90deg, var(--coral), var(--peach-deep)); }
+.pxp-ok { justify-self: start; background: var(--mint); color: #3b7a58; font-weight: 900; font-size: 12.5px; padding: 3px 12px; border-radius: 999px; }

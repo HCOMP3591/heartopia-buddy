@@ -38,7 +38,7 @@ window.HB_TOUR = {
         ['👣', 'Paint along, one colour at a time', 'It shows the colour as "group N, shade M", how many cells to paint and highlights only those cells. Press Done for the next colour.'],
         ['📏', 'Easy-to-count grid', 'Row and column numbers, with lines every 5 and 10 cells so you never lose your place.'],
         ['🪟', 'Guide on your screen', 'Lay the pattern over the game canvas as a see-through guide.'],
-        ['🤖', 'Auto draw', 'Click the two canvas corners and the palette arrows and colour slots once, and it paints for you. F9 stops it any time.'],
+        ['🤖', 'Auto draw', 'Set up once with a picture for each step, and it paints for you from group 1. When it is done it checks the canvas and fills in missed cells. F9 stops it any time.'],
         ['📤', 'Save as PNG', 'Export the pattern to share or print.'],
       ] },
       { id: 'build', icon: '⌂', name: 'Build', img: 'build', items: [
@@ -96,7 +96,7 @@ window.HB_TOUR = {
         ['👣', '한 색씩 따라 칠하기', '"팔레트 N번 그룹의 M번째 색"과 칠할 칸 수를 알려 주고, 그 칸만 진하게 보여 줘요. [완료]를 누르면 다음 색으로!'],
         ['📏', '세기 쉬운 격자', '행·열 번호와 5칸, 10칸마다 선이 있어서 위치를 헷갈리지 않아요.'],
         ['🪟', '화면 위 도안', '게임 캔버스 위에 반투명 도안을 띄워서 보고 따라 그릴 수 있어요.'],
-        ['🤖', '자동 그리기', '캔버스 두 모서리와 팔레트 화살표·색 칸만 한 번 찍어 두면 알아서 칠해 줘요. F9로 언제든 정지.'],
+        ['🤖', '자동 그리기', '단계마다 그림을 보고 한 번만 설정하면 1번 그룹부터 알아서 칠해요. 다 그리면 캔버스를 확인해서 빠진 칸도 채워요. F9로 언제든 정지.'],
         ['📤', 'PNG 저장', '도안을 이미지로 저장해서 공유하거나 출력하세요.'],
       ] },
       { id: 'build', icon: '⌂', name: '건축', img: 'build', items: [
@@ -154,7 +154,7 @@ window.HB_TOUR = {
         ['👣', '一次一种颜色', '显示“第 N 组第 M 个颜色”和要涂的格数，只高亮这些格子。点“完成”进入下一色。'],
         ['📏', '好数的网格', '行列编号，每 5 格和 10 格都有线，不会数错位置。'],
         ['🪟', '屏幕参考图', '把图样以半透明方式叠在游戏画布上。'],
-        ['🤖', '自动绘画', '只需点一次画布两个角、调色板翻组箭头和色块，它就会帮你画。随时按 F9 停止。'],
+        ['🤖', '自动绘画', '按每一步的图示设置一次，它就会从第 1 组开始帮你画。画完后检查画布并补画漏格。随时按 F9 停止。'],
         ['📤', '保存 PNG', '导出图样，方便分享或打印。'],
       ] },
       { id: 'build', icon: '⌂', name: '建造', img: 'build', items: [
@@ -212,7 +212,7 @@ window.HB_TOUR = {
         ['👣', '1色ずつなぞって塗る', '「パレット N 番グループの M 番目」と塗るマス数を表示し、そのマスだけ強調。「完了」で次の色へ。'],
         ['📏', '数えやすいグリッド', '行と列の番号、5マス・10マスごとの線で場所を見失いません。'],
         ['🪟', '画面に図案を表示', 'ゲームのキャンバスの上に半透明の図案を重ねられます。'],
-        ['🤖', '自動お絵かき', 'キャンバスの2つの角、パレットの矢印と色マスを一度クリックするだけで自動で塗ります。F9 でいつでも停止。'],
+        ['🤖', '自動お絵かき', '各ステップの図を見ながら一度設定すれば、1番グループから自動で塗ります。描き終わるとキャンバスを確認して描き漏れも埋めます。F9 でいつでも停止。'],
         ['📤', 'PNG で保存', '図案を画像で書き出して、共有や印刷に。'],
       ] },
       { id: 'build', icon: '⌂', name: '建築', img: 'build', items: [
