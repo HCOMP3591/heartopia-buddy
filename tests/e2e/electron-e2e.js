@@ -169,17 +169,60 @@ module.exports = async function e2e({ win, store, inputLog, reload: reloadPage, 
   // finished setup: canvas, < > arrows (y=780), ten colour slots (y=850); the game palette is on group 1
   const slots = {}; for (let k = 1; k <= 10; k++) slots[k] = { x: 900 + k * 20, y: 850 };
   store.set('calib3', { rect: { x0: 100, y0: 100, x1: 400, y1: 400 }, next: { x: 950, y: 780 }, prev: { x: 900, y: 780 }, slots });
-  store.set('pixelPalGroup', 1);
+  store.set('pixelPalGroup', 7); // wrong on purpose: drawing must not trust it
   await reload(); await clickTab(3);
   assert.ok(await js("return document.body.textContent.includes('Setup complete')"), 'setup shows complete');
   await js(img); await waitFor("document.querySelectorAll('.swatch').length>=2");
   const codes = await js("return [...document.querySelectorAll('.swatch')].map(s=>s.textContent.split(' · ')[0])");
   const usedGroups = codes.map((c) => +c.split('-')[0]);
+  // A tiny stand-in for the game: replays the clicks onto a 6x6 canvas and drops the very last cell press,
+  // so the fill-in pass has exactly one cell to redraw.
+  const palData = require('../../data/palette.json')[0];
+  const simulate = () => {
+    let x = 0, y = 0, group = 1, color = null; const cells = {}; let last = null;
+    for (const e of inputLog()) {
+      if (e.t === 'move') { x = e.x; y = e.y; continue; }
+      if (e.t !== 'btn' || e.up) continue;
+      if (y === 780) group = Math.max(1, Math.min(13, group + (x === 950 ? 1 : -1))); // group 1 is the far left
+      else if (y === 850) color = palData.groups[group - 1].shades[(x - 900) / 20 - 1];
+      else if (x >= 100 && x < 400 && y >= 100 && y < 400) { const k = Math.floor((y - 100) / 50) * 6 + Math.floor((x - 100) / 50); last = { k, prev: cells[k] }; cells[k] = color; }
+    }
+    // Right after the first pass (no fill-in presses yet) the game "missed" that pass's last cell.
+    if (last && inputLog().filter((e) => e.t === 'btn' && !e.up).length === globalThis.__hbFirstRunDowns) {
+      if (last.prev) cells[last.k] = last.prev; else delete cells[last.k];
+    }
+    return cells;
+  };
+  globalThis.__hbFakeCapture = () => {
+    const cells = simulate(), w = 60, h = 60, data = Buffer.alloc(w * h * 4);
+    for (let py = 0; py < h; py++) for (let px = 0; px < w; px++) {
+      const hex = cells[Math.floor(py / 10) * 6 + Math.floor(px / 10)] || '#FFFFFF';
+      const [r, g, b] = [1, 3, 5].map((i) => Math.round(parseInt(hex.slice(i, i + 2), 16) * 0.92));
+      data.set([b, g, r, 255], (py * w + px) * 4);
+    }
+    return { w, h, data, bgra: true };
+  };
   await waitFor("[...document.querySelectorAll('.btn.primary')].some(b=>b.textContent==='Auto-draw')");
   await js("[...document.querySelectorAll('.btn.primary')].find(b=>b.textContent==='Auto-draw').click()");
+  // the pre-draw checklist must be ticked before drawing starts
+  await waitFor("document.querySelector('.modal .btn.primary')");
+  assert.ok(await js("return document.querySelector('.modal .btn.primary').disabled"), 'start stays disabled until every box is ticked');
+  await js("document.querySelectorAll('.modal input[type=checkbox]').forEach((c)=>{c.checked=true;c.dispatchEvent(new Event('change'))})");
+  await js("document.querySelector('.modal .btn.primary').click()");
   await waitFor("document.body.textContent.includes('Starting in')", 3000);
   await waitFor("!document.body.textContent.includes('Starting in')", 6000);
-  await waitFor("[...document.querySelectorAll('.btn.primary')].some(b=>b.textContent==='Auto-draw')", 15000);
+  await waitFor("document.body.textContent.includes('cells') && document.body.textContent.includes('left')", 4000);
+  // first pass ends: remember its press count so the stand-in drops that pass's last cell only
+  for (let i = 0; i < 150 && !globalThis.__hbFirstRunDowns; i++) {
+    if (await js("return document.body.textContent.includes('Checking the canvas')")) globalThis.__hbFirstRunDowns = inputLog().filter((e) => e.t === 'btn' && !e.up).length;
+    else await wait(100);
+  }
+  assert.ok(globalThis.__hbFirstRunDowns, 'drawing finished and the canvas check started');
+  await waitFor("document.body.textContent.includes('No missed cells')", 15000);
+  await waitFor("[...document.querySelectorAll('.btn.primary')].some(b=>b.textContent==='Auto-draw')", 5000);
+  const fillDowns = inputLog().filter((e) => e.t === 'btn' && !e.up).length - globalThis.__hbFirstRunDowns;
+  assert.strictEqual(fillDowns, 2, 'fill-in pass picked the colour slot and redrew the one dropped cell');
+  delete globalThis.__hbFakeCapture;
   const log = inputLog();
   const downs = log.filter((e) => e.t === 'btn' && !e.up).length;
   const ups = log.filter((e) => e.t === 'btn' && e.up).length;
@@ -188,9 +231,11 @@ module.exports = async function e2e({ win, store, inputLog, reload: reloadPage, 
   const rights = moves.filter((m) => m.x === 950 && m.y === 780).length;
   const lastGroup = Math.max(...usedGroups);
   assert.strictEqual(rights, lastGroup - 1, `paged right from group 1 to ${lastGroup}`);
-  assert.strictEqual(moves.filter((m) => m.x === 900 && m.y === 780).length, 0, 'no left paging needed');
-  assert.ok(downs >= 36 + nSwatch + rights, `pixels drawn: ${downs} presses`);
-  assert.ok(moves.every((m) => (m.x >= 100 && m.x <= 400 && m.y >= 100 && m.y <= 400) || m.y === 780 || m.y === 850), 'moves stay inside canvas or palette');
+  const lefts = moves.map((m, i) => (m.x === 900 && m.y === 780 ? i : -1)).filter((i) => i >= 0);
+  assert.strictEqual(lefts.length, 12, 'pages left 12 times first so the palette is on group 1');
+  assert.ok(lefts[11] < moves.findIndex((m) => m.x === 950 && m.y === 780), 'returns to group 1 before paging right');
+  assert.ok(downs >= 36 + nSwatch + rights + 12, `pixels drawn: ${downs} presses`);
+  assert.ok(moves.every((m) => (m.x >= 100 && m.x <= 400 && m.y >= 100 && m.y <= 400) || m.y === 780 || m.y === 850 || (m.x === 76 && m.y === 76)), 'moves stay inside canvas or palette (or park just outside the corner)');
   assert.strictEqual(store.get('pixelPalGroup'), lastGroup, 'remembers the group the game palette ended on');
   step(`pixel: image → ${nSwatch} colours → follow mode → auto-draw sent ${downs} balanced clicks (${rights} page arrows + slots + cells), setup resumes`);
 

@@ -152,3 +152,18 @@ img.thumb { display: block; max-width: 120px; max-height: 80px; border-radius: 1
 .guide { display: grid; gap: 8px; margin-top: 10px; background: #fff7f0; border: 2px solid var(--line); border-radius: var(--radius); padding: 12px; }
 .guide .gtext { font-size: 17px; font-weight: 800; line-height: 1.35; }
 .guide img.shot { width: 100%; border-radius: 12px; border: 2px solid var(--line); }
+
+/* pixel: auto-draw dialogs, speed mark, progress */
+.modal { position: fixed; inset: 0; background: rgba(90, 60, 50, .35); display: flex; align-items: center; justify-content: center; padding: 14px; z-index: 50; }
+.modal .sheet { width: 100%; max-height: 100%; overflow: auto; }
+.guide-list { margin: 0; padding-left: 20px; font-size: 13px; line-height: 1.5; }
+.guide-list li { margin-bottom: 6px; }
+.ready { display: flex; flex-direction: column; gap: 8px; font-size: 13px; }
+.ready .check { align-items: flex-start; flex-wrap: nowrap; background: #fff7f0; border-radius: 12px; padding: 6px 8px; cursor: pointer; }
+.ready .check input { flex: none; margin-top: 1px; }
+.speedwrap { position: relative; padding-bottom: 16px; display: flex; align-items: center; }
+.speedwrap input { width: 100%; }
+.speedwrap .rec { position: absolute; top: 14px; transform: translateX(-50%); border: 0; background: none; padding: 0 2px; font: inherit; font-size: 10.5px; font-weight: 800; color: var(--coral-deep); cursor: pointer; white-space: nowrap; }
+.speedwrap .rec::before { content: ''; position: absolute; left: 50%; top: -6px; width: 2px; height: 6px; background: var(--coral); }
+.est { margin-top: 2px; }
+.drawprog { margin-top: 8px; display: flex; flex-direction: column; gap: 4px; }

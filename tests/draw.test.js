@@ -38,7 +38,7 @@ test('missing colour position throws with the colour index', () => {
 });
 
 test('empty input gives empty sequence', () => {
-  assert.deepStrictEqual(buildDrawSequence([], rect, {}, {}), []);
+  assert.strictEqual(buildDrawSequence([], rect, {}, {}).length, 0);
 });
 
 test('palette paging: arrow clicks move from the start group to each colour group', () => {
@@ -58,4 +58,14 @@ test('palette paging: arrow clicks move from the start group to each colour grou
 
 test('palette paging without a group for a colour throws', () => {
   assert.throws(() => buildDrawSequence(groups, rect, colorPos, { nav: { next: { x: 1, y: 1 }, prev: { x: 2, y: 2 }, groupOf: { 0: 1 } } }), /group for colour 2/);
+});
+
+test('home: pages left to group 1 before drawing, whatever the start group', () => {
+  const next = { x: 900, y: 50 }, prev = { x: 800, y: 50 };
+  const gs = [{ color: 0, cells: [{ col: 0, row: 0 }] }];
+  const items = buildDrawSequence(gs, rect, { 0: { x: 500, y: 500 } }, { stepMs: 50, nav: { next, prev, start: 9, home: 12, groupOf: { 0: 3 } } });
+  check(items);
+  const clicks = items.filter((i) => i.action === 'move').map((m) => (m.x === 900 ? '>' : m.x === 800 ? '<' : m.y < 100 ? 'cell' : 'slot'));
+  assert.deepStrictEqual(clicks, [...Array(12).fill('<'), '>', '>', 'slot', 'cell']);
+  assert.strictEqual(items.endGroup, 3);
 });

@@ -80,19 +80,138 @@ const toDip = (p) => { try { return screen.screenToDipPoint(p) || p; } catch { r
 // HB_OFFSCREEN (tests/screenshots): helper windows still load but never appear on screen.
 const OFFSCREEN = !!process.env.HB_OFFSCREEN;
 
-function pickPoint(hint) {
+// Physical-pixel bounds of a display (Windows scales DIPs per monitor).
+function physBounds(d) {
+  try { const r = screen.dipToScreenRect(null, d.bounds); if (r && r.width) return r; } catch { /* not Windows */ }
+  const s = d.scaleFactor || 1;
+  return { x: d.bounds.x * s, y: d.bounds.y * s, width: d.bounds.width * s, height: d.bounds.height * s };
+}
+
+// Screenshot of one display at full physical resolution, or null.
+async function grabDisplay(d) {
+  const { desktopCapturer } = require('electron');
+  const pb = physBounds(d);
+  const sources = await desktopCapturer.getSources({ types: ['screen'], thumbnailSize: { width: pb.width, height: pb.height } });
+  const src = sources.find((s) => String(s.display_id) === String(d.id)) || (sources.length === 1 ? sources[0] : null);
+  if (!src || src.thumbnail.isEmpty()) return null;
+  return { img: src.thumbnail, pb };
+}
+
+// Hide our own windows for a moment so a capture shows only the game.
+async function withOverlaysHidden(fn) {
+  const wins = [win, guideWin].filter((w) => w && !w.isDestroyed() && w.isVisible());
+  const prev = wins.map((w) => w.getOpacity());
+  wins.forEach((w) => w.setOpacity(0));
+  await new Promise((r) => setTimeout(r, 180));
+  try { return await fn(); } finally { wins.forEach((w, i) => { if (!w.isDestroyed()) w.setOpacity(prev[i]); }); }
+}
+
+// Pixels of a screen rect (physical px) as BGRA, for checking the drawing against the pattern.
+async function captureRect(rect) {
+  if (process.env.HB_E2E_SCRIPT && globalThis.__hbFakeCapture) return globalThis.__hbFakeCapture(rect);
+  if (OFFSCREEN) return null;
+  const c = toDip({ x: (rect.x0 + rect.x1) / 2, y: (rect.y0 + rect.y1) / 2 });
+  const d = screen.getDisplayNearestPoint(c);
+  return withOverlaysHidden(async () => {
+    const g = await grabDisplay(d);
+    if (!g) return null;
+    const size = g.img.getSize(), k = size.width / g.pb.width;
+    const x = Math.round((rect.x0 - g.pb.x) * k), y = Math.round((rect.y0 - g.pb.y) * k);
+    const w = Math.round((rect.x1 - rect.x0) * k), h = Math.round((rect.y1 - rect.y0) * k);
+    if (w < 2 || h < 2 || x < 0 || y < 0 || x + w > size.width || y + h > size.height) return null;
+    const part = g.img.crop({ x, y, width: w, height: h });
+    const s = part.getSize();
+    return { w: s.width, h: s.height, data: part.toBitmap(), bgra: true };
+  });
+}
+
+// Small schematic pictures for each setup step (no game art).
+function stepDiagram(kind, slot, L = {}) {
+  const esc = (s) => String(s || '').replace(/[<>&"]/g, '');
+  const pulse = '<animate attributeName="stroke-opacity" values="1;.25;1" dur="1.1s" repeatCount="indefinite"/>';
+  if (kind === 'corner1' || kind === 'corner2') {
+    const tl = kind === 'corner1';
+    const cx = tl ? 40 : 220, cy = tl ? 22 : 118;
+    return `<svg width="260" height="140" viewBox="0 0 260 140"><rect x="22" y="6" width="216" height="128" rx="10" fill="#b98b6e"/>
+      <rect x="40" y="22" width="180" height="96" fill="#fff" stroke="#e7d5d4"/>
+      <text x="130" y="76" text-anchor="middle" font-size="13" fill="#a78672">${esc(L.white)}</text>
+      <circle cx="${cx}" cy="${cy}" r="9" fill="none" stroke="#ff3d77" stroke-width="3">${pulse}</circle>
+      <circle cx="${cx}" cy="${cy}" r="2.5" fill="#ff3d77"/></svg>`;
+  }
+  if (kind === 'next' || kind === 'prev') {
+    // The game's group strip: one wide block per colour group, current group in the middle.
+    const cols = (L.colors && L.colors.length >= 4 ? L.colors : ['#051616', '#EF6E72', '#F98358', '#FEAE3B']).map(esc);
+    const target = kind === 'next' ? 2 : 0;
+    const names = [L.prev, L.cur, L.next];
+    let out = '';
+    for (let i = 0; i < 4; i++) {
+      const x = 14 + i * 78;
+      out += `<rect x="${x}" y="46" width="78" height="64" fill="${cols[i]}"/>`;
+      if (i < 3) {
+        const on = i === target, c = on ? '#ff3d77' : '#6b4a3a', cx = x + 39;
+        out += `<text x="${cx}" y="16" text-anchor="middle" font-size="13" font-weight="${on ? 800 : 600}" fill="${c}">${esc(names[i])}</text>
+          <path d="M${cx},22 L${cx},38 M${cx - 5},33 L${cx},39 L${cx + 5},33" fill="none" stroke="${c}" stroke-width="2.5" stroke-linecap="round"/>`;
+      }
+    }
+    const tx = 14 + target * 78;
+    out += `<rect x="${tx + 2}" y="48" width="74" height="60" fill="none" stroke="#ff3d77" stroke-width="4" stroke-dasharray="8 5">${pulse}</rect>`;
+    return `<svg width="340" height="120" viewBox="0 0 340 120">${out}</svg>`;
+  }
+  if (kind === 'slot') {
+    let cells = '';
+    for (let s = 1; s <= 10; s++) {
+      const x = 20 + ((s - 1) % 2) * 44, y = 10 + Math.floor((s - 1) / 2) * 30;
+      const on = s === slot;
+      cells += `<rect x="${x}" y="${y}" width="36" height="24" rx="7" fill="${on ? '#ffd6e2' : '#fff'}" stroke="${on ? '#ff3d77' : '#d9c3b3'}" stroke-width="${on ? 3 : 1.5}">${on ? pulse : ''}</rect>
+        <text x="${x + 18}" y="${y + 16}" text-anchor="middle" font-size="12" font-weight="800" fill="${on ? '#d0144d' : '#b9a193'}">${s}</text>`;
+    }
+    return `<svg width="128" height="164" viewBox="0 0 128 164">${cells}</svg>`;
+  }
+  return '';
+}
+
+// opts: { step, total, kind, slot, from: {x,y} physical, labels }
+async function pickPoint(hint, opts = {}) {
+  const d = screen.getDisplayNearestPoint(screen.getCursorScreenPoint());
+  // A still of the screen feeds the magnifier, so corners can be hit to the pixel.
+  let shot = null;
+  if (!OFFSCREEN) {
+    try {
+      const g = await withOverlaysHidden(() => grabDisplay(d));
+      if (g) shot = 'data:image/jpeg;base64,' + g.img.toJPEG(88).toString('base64');
+    } catch { /* magnifier is optional */ }
+  }
   return new Promise((resolve) => {
-    const d = screen.getDisplayNearestPoint(screen.getCursorScreenPoint());
     const w = new BrowserWindow({
       x: d.bounds.x, y: d.bounds.y, width: d.bounds.width, height: d.bounds.height,
       frame: false, transparent: true, alwaysOnTop: !OFFSCREEN, skipTaskbar: true, hasShadow: false, resizable: false, show: !OFFSCREEN,
       webPreferences: { sandbox: true, contextIsolation: true },
     });
     if (!OFFSCREEN) w.setAlwaysOnTop(true, 'screen-saver');
-    const safe = String(hint || '').replace(/[<>&]/g, '');
-    const html = `<html><body style="margin:0;cursor:crosshair;background:rgba(255,240,230,.28);font-family:sans-serif">
-      <div style="position:fixed;top:24px;left:50%;transform:translateX(-50%);background:#fff7ef;color:#6b4a3a;padding:12px 22px;border-radius:18px;font-size:18px;box-shadow:0 4px 18px rgba(0,0,0,.2)">${safe} (Esc)</div>
-      <script>addEventListener('click',e=>{document.title='PICK:'+e.screenX+','+e.screenY});
+    const html = `<html><head><style>
+      body{margin:0;cursor:crosshair;background:rgba(255,240,230,.12);font-family:'Segoe UI',sans-serif;overflow:hidden;user-select:none}
+      .ln{position:fixed;background:#ff3d77;box-shadow:0 0 0 1px rgba(255,255,255,.85);pointer-events:none}
+      #vx{top:0;bottom:0;width:1px} #hy{left:0;right:0;height:1px}
+      #box{position:fixed;border:2px dashed #ff3d77;background:rgba(255,61,119,.06);display:none;pointer-events:none}
+      #lp{position:fixed;width:168px;height:168px;border-radius:50%;border:3px solid #fff;box-shadow:0 4px 16px rgba(0,0,0,.35);display:none;pointer-events:none;image-rendering:pixelated}
+      #tip{position:fixed;left:50%;transform:translateX(-50%);top:22px;background:#fff7ef;color:#6b4a3a;padding:12px 20px 14px;border-radius:18px;box-shadow:0 4px 18px rgba(0,0,0,.22);text-align:center;max-width:560px;pointer-events:none}
+      #tip.low{top:auto;bottom:22px} #st{font-size:12px;font-weight:800;color:#e0607e} #tx{font-size:18px;font-weight:700;margin:2px 0 6px}
+      #es{font-size:11px;color:#a78672}
+    </style></head><body><div id="vx" class="ln"></div><div id="hy" class="ln"></div><div id="box"></div><canvas id="lp" width="168" height="168"></canvas>
+      <div id="tip"><div id="st"></div><div id="tx"></div><div id="dg"></div><div id="es">Esc</div></div>
+      <script>
+      let img=null,from=null;const $=(i)=>document.getElementById(i);
+      window.init=(p)=>{$('tx').textContent=p.hint;$('st').textContent=p.step||'';$('dg').innerHTML=p.svg||'';from=p.from;
+        if(p.shot){const im=new Image();im.onload=()=>{img=im};im.src=p.shot}};
+      addEventListener('mousemove',e=>{const x=e.clientX,y=e.clientY;
+        $('vx').style.left=x+'px';$('hy').style.top=y+'px';
+        const tb=$('tip').getBoundingClientRect();if(!$('tip').classList.contains('low')&&y<tb.bottom+60)$('tip').classList.add('low');else if($('tip').classList.contains('low')&&y>innerHeight-tb.height-80)$('tip').classList.remove('low');
+        if(from){const b=$('box');b.style.display='block';b.style.left=Math.min(x,from.x)+'px';b.style.top=Math.min(y,from.y)+'px';b.style.width=Math.abs(x-from.x)+'px';b.style.height=Math.abs(y-from.y)+'px'}
+        if(img){const c=$('lp'),g=c.getContext('2d'),k=img.width/innerWidth,z=10,n=168/z;g.imageSmoothingEnabled=false;
+          g.fillStyle='#000';g.fillRect(0,0,168,168);g.drawImage(img,x*k-n/2,y*k-n/2,n,n,0,0,168,168);
+          g.strokeStyle='#ff3d77';g.lineWidth=1;g.beginPath();g.moveTo(84.5,0);g.lineTo(84.5,168);g.moveTo(0,84.5);g.lineTo(168,84.5);g.stroke();
+          c.style.display='block';c.style.left=(x+190>innerWidth?x-198:x+30)+'px';c.style.top=(y+190>innerHeight?y-198:y+30)+'px'}});
+      addEventListener('click',e=>{document.title='PICK:'+e.screenX+','+e.screenY});
       addEventListener('keydown',e=>{if(e.key==='Escape')document.title='CANCEL'})</script></body></html>`;
     let done = false;
     const finish = (v) => { if (done) return; done = true; if (!w.isDestroyed()) w.destroy(); resolve(v); };
@@ -103,6 +222,15 @@ function pickPoint(hint) {
       } else if (title === 'CANCEL') finish(null);
     });
     w.on('closed', () => finish(null));
+    w.webContents.once('did-finish-load', () => {
+      const f = opts.from ? toDip(opts.from) : null;
+      const payload = {
+        hint: String(hint || ''), step: opts.step ? `${opts.step} / ${opts.total}` : '',
+        svg: stepDiagram(opts.kind, opts.slot, opts.labels), shot,
+        from: f ? { x: f.x - d.bounds.x, y: f.y - d.bounds.y } : null,
+      };
+      w.webContents.executeJavaScript(`init(${JSON.stringify(payload)})`).catch(() => {});
+    });
     w.loadURL('data:text/html;charset=utf-8,' + encodeURIComponent(html));
     if (!OFFSCREEN) w.focus();
   });
@@ -180,7 +308,8 @@ function wireIpc() {
     return res;
   });
   ipcMain.handle('input:stop', () => { if (sequencer) sequencer.stop(); });
-  ipcMain.handle('screen:pickPoint', (_e, hint) => pickPoint(hint));
+  ipcMain.handle('screen:pickPoint', (_e, hint, opts) => pickPoint(hint, opts || {}));
+  ipcMain.handle('screen:captureRect', (_e, rect) => captureRect(rect).catch(() => null));
   ipcMain.handle('guide:show', (_e, payload) => showGuide(payload));
   ipcMain.handle('guide:hide', () => hideGuide());
   let transcribing = false;

@@ -12,7 +12,11 @@ HBUI.views.pixel = async function pixel(el, ctx) {
   let canvasId = await ctx.get('pixelCanvas', 'b-1x1-m');
   let cols = await ctx.get('pixelCols', 50), rows = await ctx.get('pixelRows', 50);
   let fit = await ctx.get('pixelFit', 'contain');
-  let dither = await ctx.get('pixelDither', false), stepMs = await ctx.get('pixelStep', 80);
+  let dither = await ctx.get('pixelDither', false);
+  // Speed: ms per cell. 40 is the fastest the game reliably keeps up with; the mark sits at 4/5.
+  const SLOW = 300, FAST = 40, REC = Math.round(SLOW - (SLOW - FAST) * 0.8);
+  let stepMs = Math.min(SLOW, Math.max(FAST, await ctx.get('pixelStep', REC)));
+  let autoFix = await ctx.get('pixelAutoFix', true);
   // Palette setup: canvas corners, the < > group arrows, and the 10 colour slots (row by row, left to right).
   const SLOTS = 10;
   let calib = await ctx.get('calib3', null);
@@ -75,7 +79,8 @@ HBUI.views.pixel = async function pixel(el, ctx) {
     order = result.counts.map((n, i) => [i, n]).filter(([, n]) => n > 0).map(([i]) => i)
       .sort((a, b) => (pal().colors[a].group - pal().colors[b].group) || (pal().colors[a].shade - pal().colors[b].shade));
     cur = Math.min(cur, Math.max(0, order.length - 1));
-    drawPreview(); drawNow(); refreshGuide();
+    baseline = null;
+    drawPreview(); drawNow(); refreshGuide(); showEstimate();
   }
 
   function paint(canvas, cell, only, labels) {
@@ -147,6 +152,22 @@ HBUI.views.pixel = async function pixel(el, ctx) {
     showGuide(); guideOn = true; guideBtn.textContent = t('pixel.hideGuide');
   }
 
+  // ----- small in-app dialog -----
+  function dialog(title, body, okText, { needAll } = {}) {
+    return new Promise((resolve) => {
+      const ok = h('button', { class: 'btn primary', onclick: () => close(true) }, okText);
+      const checks = [...body.querySelectorAll('input[type=checkbox]')];
+      const sync = () => { if (needAll) ok.disabled = !checks.every((c) => c.checked); };
+      checks.forEach((c) => c.addEventListener('change', sync)); sync();
+      const box = h('div', { class: 'modal' }, h('div', { class: 'card sheet' }, h('h3', null, title), body,
+        h('div', { class: 'row between', style: 'margin-top:12px' },
+          h('button', { class: 'btn small', onclick: () => close(false) }, t('common.cancel')), ok)));
+      const close = (v) => { box.remove(); resolve(v); };
+      document.body.append(box);
+    });
+  }
+  const numbered = (keys) => h('ol', { class: 'guide-list' }, keys.map((k) => h('li', null, t(k))));
+
   // ----- calibration: every click is saved at once, so Esc keeps progress and the next run resumes -----
   const saveCalib = () => { ctx.set('calib3', calib); calibInfo(); };
   const calibTotal = 2 + 2 + SLOTS;
@@ -157,21 +178,30 @@ HBUI.views.pixel = async function pixel(el, ctx) {
     calibStatus.textContent = calibReady() ? t('pixel.calibReady') : t('pixel.calibProgress', { n: calibDoneN(), total: calibTotal });
     if (calibBtn) calibBtn.textContent = calibDoneN() > 0 && !calibReady() ? t('pixel.calibResume') : t('pixel.calibrate');
   }
+  const labels = () => ({ white: t('pixel.dgWhite'), prev: t('pixel.dgPrev'), cur: t('pixel.dgCur'), next: t('pixel.dgNext'),
+    colors: (pal().groups || []).slice(0, 4).map((g) => g.main || g.shades[0]) });
+  const pick = (key, vars, step, kind, extra) => hb.pickPoint(t(key, vars), { step, total: calibTotal, kind, labels: labels(), ...extra });
   async function pickCanvas() {
-    const a = await hb.pickPoint(t('pixel.calibTL')); if (!a) return false;
-    const b = await hb.pickPoint(t('pixel.calibBR')); if (!b) return false;
+    const a = await pick('pixel.calibTL', {}, 1, 'corner1'); if (!a) return false;
+    const b = await pick('pixel.calibBR', {}, 2, 'corner2', { from: a }); if (!b) return false;
     calib.rect = { x0: Math.min(a.x, b.x), y0: Math.min(a.y, b.y), x1: Math.max(a.x, b.x), y1: Math.max(a.y, b.y) };
+    baseline = null;
     saveCalib(); return true;
   }
   async function calibrate() {
+    if (calibDoneN() === 0 || calibReady()) {
+      const go = await dialog(t('pixel.prepTitle'), numbered(['pixel.prep1', 'pixel.prep2', 'pixel.prep3', 'pixel.prep4']), t('pixel.prepGo'));
+      if (!go) return false;
+      if (calibReady()) calib = { rect: null, next: null, prev: null, slots: {} };
+    }
     const paused = () => { ctx.toast(t('pixel.calibPaused')); return false; };
     if (!calib.rect && !(await pickCanvas())) return paused();
-    if (!calib.next) { const p = await hb.pickPoint(t('pixel.calibNext')); if (!p) return paused(); calib.next = p; saveCalib(); }
-    if (!calib.prev) { const p = await hb.pickPoint(t('pixel.calibPrev')); if (!p) return paused(); calib.prev = p; saveCalib(); }
+    if (!calib.next) { const p = await pick('pixel.calibNext', {}, 3, 'next'); if (!p) return paused(); calib.next = p; saveCalib(); }
+    if (!calib.prev) { const p = await pick('pixel.calibPrev', {}, 4, 'prev'); if (!p) return paused(); calib.prev = p; saveCalib(); }
     for (let s = 1; s <= SLOTS; s++) {
       if (calib.slots[s]) continue;
       const row = Math.ceil(s / 2), side = t(s % 2 ? 'pixel.left' : 'pixel.right');
-      const p = await hb.pickPoint(t('pixel.calibSlot', { s, row, side })); if (!p) return paused();
+      const p = await pick('pixel.calibSlot', { s, row, side }, 4 + s, 'slot', { slot: s }); if (!p) return paused();
       calib.slots[s] = p; saveCalib();
     }
     ctx.toast(t('pixel.calibDone'));
@@ -180,29 +210,113 @@ HBUI.views.pixel = async function pixel(el, ctx) {
   async function redoCanvas() { if (await pickCanvas()) ctx.toast('✓'); }
   function resetCalib() { calib = { rect: null, next: null, prev: null, slots: {} }; saveCalib(); ctx.toast('✓'); }
 
-  function autoDraw() {
-    if (drawing) { hb.stopSequence(); return; }
+  // ----- auto-draw -----
+  let baseline = null, abort = false;
+  const progBar = h('div'), progText = h('div', { class: 'muted' }), progBox = h('div', { class: 'drawprog', style: 'display:none' }, h('div', { class: 'progress' }, progBar), progText);
+  const estText = h('div', { class: 'muted est' });
+  const fmt = (ms) => { const s = Math.max(0, Math.round(ms / 1000)), hh = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), ss = String(s % 60).padStart(2, '0'); return hh ? `${hh}:${String(m).padStart(2, '0')}:${ss}` : `${m}:${ss}`; };
+
+  function plan(groups, start, home) {
+    const pos = {}, groupOf = {};
+    for (const g of groups) { const c = pal().colors[g.color]; pos[g.color] = calib.slots[c.shade] || { x: 0, y: 0 }; groupOf[g.color] = c.group; }
+    const r = calib.rect || { x0: 0, y0: 0, x1: cols, y1: rows };
+    const park = { x: Math.round(r.x0 - 24), y: Math.round(r.y0 - 24) };
+    return HB.buildDrawSequence(groups, { ...r, cols, rows }, pos,
+      { stepMs, drag: dragMode, park, nav: { next: calib.next || { x: 0, y: 0 }, prev: calib.prev || { x: 0, y: 0 }, start, groupOf, home: home ? nGroups - 1 : 0 } });
+  }
+  const fullGroups = () => HB.drawOrder(result.indices, cols, rows).sort((a, b) => order.indexOf(a.color) - order.indexOf(b.color));
+  let estRaf = 0;
+  function showEstimate() {
+    cancelAnimationFrame(estRaf);
+    estRaf = requestAnimationFrame(() => {
+      if (!result || !order.length) { estText.textContent = ''; return; }
+      estText.textContent = t('pixel.estimate', { t: fmt(plan(fullGroups(), 1, true).durationMs) });
+    });
+  }
+
+  async function snapshot() {
+    const cap = await hb.captureRect(calib.rect);
+    if (!cap || !cap.data) return null;
+    return HB.sampleCells({ ...cap, data: new Uint8Array(cap.data) }, cols, rows);
+  }
+
+  // One run of the sequencer with a live progress line. Resolves to true when it finished.
+  function runPass(groups, label, home) {
+    const items = plan(groups, palGroup, home);
+    const total = items.durationMs || 1, cellsN = items.cells;
+    const t0 = performance.now();
+    progBox.style.display = '';
+    const tick = () => {
+      const el = performance.now() - t0, k = Math.min(0.99, el / total);
+      progBar.style.width = `${Math.round(k * 100)}%`;
+      progText.textContent = `${label} · ${Math.round(k * 100)}% · ${t('pixel.cellsOf', { n: Math.round(cellsN * k), total: cellsN })} · ${t('pixel.elapsed', { t: fmt(el) })} · ${t('pixel.left2', { t: fmt(total - el) })}`;
+    };
+    tick();
+    const iv = setInterval(tick, 500);
+    return hb.runSequence(items, {}).then((res) => {
+      clearInterval(iv);
+      const okRun = !(res && res.stopped);
+      // The game's palette now sits on the last group used; remember it so the next run pages from there.
+      if (okRun) { palGroup = items.endGroup; ctx.set('pixelPalGroup', palGroup); progBar.style.width = '100%'; }
+      return okRun;
+    });
+  }
+
+  // Compare the screen with the pattern and redraw what's missing, until nothing is left.
+  async function fixLoop(home) {
+    let last = Infinity, stuck = 0;
+    for (let pass = 1; pass <= 8 && !abort; pass++) {
+      progText.textContent = t('pixel.checking');
+      await new Promise((r) => setTimeout(r, 700));
+      const obs = await snapshot();
+      if (!obs) { ctx.toast(t('pixel.fixNoCapture'), 4000); return; }
+      const r = HB.findMistakes({ indices: result.indices, cols, rows, obs, palette: pal().colors.map((c) => rgb(c.hex)), baseline });
+      if (r.suspect) { ctx.toast(t('pixel.fixSuspect'), 6000); return; }
+      if (!r.mistakes.length) { progText.textContent = t('pixel.fixClean'); ctx.toast(t('pixel.fixClean')); return; }
+      stuck = r.mistakes.length >= last ? stuck + 1 : 0;
+      if (stuck >= 2) { progText.textContent = t('pixel.fixLeft', { n: r.mistakes.length }); ctx.toast(t('pixel.fixLeft', { n: r.mistakes.length }), 5000); return; }
+      last = r.mistakes.length;
+      if (!(await runPass(HB.groupMistakes(r.mistakes, order), t('pixel.fixPass', { k: pass, n: r.mistakes.length }), home && pass === 1))) return;
+    }
+  }
+
+  async function readyCheck() {
+    const chk = (key) => h('label', { class: 'row check' }, h('input', { type: 'checkbox' }), h('span', { class: 'grow' }, t(key)));
+    const body = h('div', { class: 'ready' }, h('div', { class: 'muted' }, t('pixel.readyHome')), chk('pixel.ready2'), chk('pixel.ready3'), chk('pixel.ready4'));
+    return dialog(t('pixel.readyTitle'), body, t('pixel.readyGo'), { needAll: true });
+  }
+
+  async function countdown() {
+    for (let n = 3; n > 0; n--) {
+      if (abort) return false;
+      status.textContent = t('piano.countdown', { n });
+      await new Promise((r) => { timer = setTimeout(r, 1000); });
+    }
+    status.textContent = t('pixel.stopHint', { key: 'F9' });
+    return !abort;
+  }
+
+  async function start(fixOnly) {
+    if (drawing) { abort = true; hb.stopSequence(); return; }
     if (!result) { ctx.toast(t('pixel.needImage')); return; }
     if (!calibReady()) { ctx.toast(t('pixel.needCalib')); return; }
-    const pos = {}, groupOf = {};
-    order.forEach((i) => { const c = pal().colors[i]; pos[i] = calib.slots[c.shade]; groupOf[i] = c.group; });
-    const groupsOrder = HB.drawOrder(result.indices, cols, rows).sort((a, b) => order.indexOf(a.color) - order.indexOf(b.color));
-    const items = HB.buildDrawSequence(groupsOrder, { ...calib.rect, cols, rows }, pos,
-      { stepMs, drag: dragMode, nav: { next: calib.next, prev: calib.prev, start: palGroup, groupOf } });
-    const endGroup = items.endGroup;
-    drawing = true; drawBtn.textContent = t('common.stop');
-    let n = 3; status.textContent = t('piano.countdown', { n });
-    timer = setInterval(() => {
-      n--; if (n > 0) { status.textContent = t('piano.countdown', { n }); return; }
-      clearInterval(timer); timer = 0; status.textContent = t('pixel.stopHint', { key: 'F9' });
-      hb.runSequence(items, {}).then((res) => {
-        drawing = false; drawBtn.textContent = t('pixel.autodraw'); status.textContent = '';
-        // The game's palette now sits on the last group used; remember it so the next run pages from there.
-        if (res && res.stopped) ctx.toast(t('pixel.checkGroup'));
-        else { palGroup = endGroup; ctx.set('pixelPalGroup', palGroup); groupSel.value = String(palGroup); }
-      });
-    }, 1000);
+    if (!fixOnly && !(await readyCheck())) return;
+    drawing = true; abort = false;
+    drawBtn.textContent = t('common.stop'); fixBtn.disabled = true;
+    try {
+      if (!fixOnly) baseline = await snapshot().catch(() => null);
+      if (!(await countdown())) return;
+      if (fixOnly) { await fixLoop(true); return; }
+      const done1 = await runPass(fullGroups(), t('pixel.drawing'), true);
+      if (!done1) { ctx.toast(t('pixel.checkGroup')); return; }
+      if (autoFix) await fixLoop();
+      else progText.textContent = t('pixel.drawn');
+    } finally {
+      drawing = false; clearTimeout(timer); timer = 0;
+      drawBtn.textContent = t('pixel.autodraw'); fixBtn.disabled = false; status.textContent = '';
+    }
   }
+  const autoDraw = () => start(false);
 
   function exportPng() {
     if (!result) return;
@@ -213,9 +327,13 @@ HBUI.views.pixel = async function pixel(el, ctx) {
   const guideBtn = h('button', { class: 'btn sky', onclick: toggleGuide }, t('pixel.guide'));
   const calibBtn = h('button', { class: 'btn mint', onclick: calibrate }, t('pixel.calibrate'));
   const nGroups = Math.max(...pal().colors.map((c) => c.group));
-  const groupSel = h('select', { onchange: (e) => { palGroup = +e.target.value; ctx.set('pixelPalGroup', palGroup); } },
-    Array.from({ length: nGroups }, (_, k) => h('option', { value: k + 1, selected: k + 1 === palGroup }, String(k + 1))));
   const drawBtn = h('button', { class: 'btn primary', onclick: autoDraw }, t('pixel.autodraw'));
+  const fixBtn = h('button', { class: 'btn small', title: t('pixel.fixTip'), onclick: () => start(true) }, t('pixel.fixNow'));
+  const speed = h('input', { type: 'range', min: FAST, max: SLOW, step: 4, value: SLOW + FAST - stepMs, class: 'grow',
+    oninput: (e) => { stepMs = SLOW + FAST - +e.target.value; ctx.set('pixelStep', stepMs); showEstimate(); } });
+  const recPct = ((SLOW + FAST - REC - FAST) / (SLOW - FAST)) * 100;
+  const recMark = h('button', { class: 'rec', style: `left:${recPct}%`, title: t('pixel.recommended'),
+    onclick: () => { stepMs = REC; speed.value = SLOW + FAST - REC; ctx.set('pixelStep', stepMs); showEstimate(); } }, t('pixel.recommended'));
   const canvasSel = h('select', { class: 'grow', onchange: (e) => setCanvas(e.target.value) },
     canv.groups.map((g) => h('optgroup', { label: ctx.name(g.names) }, g.items.map((it) =>
       h('option', { value: it.id, selected: it.id === canvasId }, `${ctx.name(it.names)} — ${it.w}×${it.h}`)))));
@@ -245,14 +363,16 @@ HBUI.views.pixel = async function pixel(el, ctx) {
         h('button', { class: 'btn small', onclick: redoCanvas }, t('pixel.calibCanvas')),
         h('button', { class: 'btn small', onclick: resetCalib }, t('pixel.calibReset'))),
       calibStatus,
-      h('div', { class: 'row', style: 'margin-top:8px' }, h('span', { class: 'muted grow' }, t('pixel.startGroup')), groupSel),
       h('label', { class: 'row', style: 'margin-top:8px' }, h('input', { type: 'checkbox', checked: dragMode, onchange: (e) => { dragMode = e.target.checked; ctx.set('pixelDrag', dragMode); } }), t('pixel.drag')),
       h('div', { class: 'row', style: 'margin-top:10px' }, h('span', { class: 'muted' }, t('pixel.speed')),
         h('span', { class: 'muted' }, t('pixel.slow')),
-        h('input', { type: 'range', min: 30, max: 400, step: 10, value: 430 - stepMs, class: 'grow', oninput: (e) => { stepMs = 430 - +e.target.value; ctx.set('pixelStep', stepMs); } }),
+        h('div', { class: 'speedwrap grow' }, speed, recMark),
         h('span', { class: 'muted' }, t('pixel.fast'))),
-      h('div', { class: 'row between', style: 'margin-top:10px' }, status, drawBtn),
+      estText,
+      h('label', { class: 'row', style: 'margin-top:8px' }, h('input', { type: 'checkbox', checked: autoFix, onchange: (e) => { autoFix = e.target.checked; ctx.set('pixelAutoFix', autoFix); } }), t('pixel.autoFix')),
+      h('div', { class: 'row between', style: 'margin-top:10px' }, status, h('div', { class: 'row' }, fixBtn, drawBtn)),
+      progBox,
       h('div', { class: 'hint', style: 'margin-top:8px' }, t('pixel.calibHint'))));
   setCanvas(canvasId); calibInfo();
-  return () => { if (guideOn) hb.hideGuide(); if (drawing) hb.stopSequence(); clearInterval(timer); };
+  return () => { if (guideOn) hb.hideGuide(); if (drawing) { abort = true; hb.stopSequence(); } clearTimeout(timer); document.querySelectorAll('.modal').forEach((m) => m.remove()); };
 };
