@@ -109,9 +109,16 @@ module.exports = async function e2e({ win, store, inputLog, reload: reloadPage, 
   assert.strictEqual(opts.length, 2, 'two parts: ' + opts.join(' | '));
   assert.ok(opts[1].includes('Bass') && opts[1].includes('2 notes'), opts[1]);
   await js("const s=[...document.querySelectorAll('select')].find(x=>[...x.options].some(o=>o.textContent.includes('notes')));s.value=s.options[1].value;s.dispatchEvent(new Event('change'))");
+  // my key setting is the ensemble key: it shows in the info line and goes into the code I share
+  const keySlider = "[...document.querySelectorAll('input[type=range]')].find(x=>x.min==='-12')";
+  await js(`const s=${keySlider};s.value=-6;s.dispatchEvent(new Event('input'))`);
+  assert.ok(await js("return document.body.textContent.includes('shared key -6')"), 'ensemble uses my key setting');
+  await js("[...document.querySelectorAll('.btn')].find(b=>b.textContent==='In 30 s').click()");
+  await waitFor("[...document.querySelectorAll('input[readonly]')].some(i=>/^HB1\\.[0-9a-z]{5}\\.-6\\./.test(i.value))", 3000);
   const code = await js("const now=await window.hb.clockNow();const p=document.querySelector('.muted').textContent;const fp=[...document.body.querySelectorAll('.muted')].map(e=>e.textContent).find(x=>/^Song /.test(x)).slice(5,10);return HB.makeCode({fp,transpose:0,startAt:Math.ceil((now+6000)/1000)*1000})");
   await js(`const i=[...document.querySelectorAll('input')].find(x=>x.placeholder==="Paste a friend's code");i.value=${JSON.stringify(code)};[...document.querySelectorAll('.btn')].find(b=>b.textContent==='Join').click()`);
   await waitFor("/Starts in/.test(document.body.textContent)", 3000);
+  assert.strictEqual(await js(`return ${keySlider}.value`), '0', 'joining a code takes its key');
   const startAt = require('../../src/core/ensemble').parseCode(code).startAt;
   await waitFor(playBtn); await js(playBtn + '.click()');
   await waitFor("document.body.textContent.includes('Waiting for the start')", 3000);

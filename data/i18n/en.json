@@ -257,5 +257,6 @@
   "pixel.dgPrev": "Previous",
   "pixel.dgCur": "Current",
   "pixel.dgNext": "Next",
-  "pixel.readyHome": "It pages the palette back to group 1 first, then draws."
+  "pixel.readyHome": "It pages the palette back to group 1 first, then draws.",
+  "ens.useAuto": "Suggested {k}"
 }

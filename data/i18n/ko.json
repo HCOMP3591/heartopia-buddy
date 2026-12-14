@@ -150,7 +150,7 @@
   "ens.role.harmony": "화음",
   "ens.role.bass": "베이스",
   "ens.notes": "{n}음",
-  "ens.info": "곡 {fp} · 공통 조옮김 {tr} · 파트 {parts}개",
+  "ens.info": "곡 {fp} · 공통 키 이동 {tr} · 파트 {parts}개",
   "ens.fit": "이 악기 음역 {p}%",
   "ens.needSong": "MIDI나 MP3를 먼저 넣어 주세요",
   "ens.start": "시작",
@@ -257,5 +257,6 @@
   "pixel.dgPrev": "이전 색",
   "pixel.dgCur": "현재 색",
   "pixel.dgNext": "다음 색",
-  "pixel.readyHome": "시작하면 팔레트를 1번 그룹으로 먼저 넘긴 뒤 그려요."
+  "pixel.readyHome": "시작하면 팔레트를 1번 그룹으로 먼저 넘긴 뒤 그려요.",
+  "ens.useAuto": "추천 {k}"
 }

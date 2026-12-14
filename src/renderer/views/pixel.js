@@ -264,21 +264,25 @@ HBUI.views.pixel = async function pixel(el, ctx) {
 
   // Compare the screen with the pattern and redraw what's missing, until nothing is left.
   async function fixLoop(home) {
-    let last = Infinity, stuck = 0;
-    for (let pass = 1; pass <= 8 && !abort; pass++) {
+    // A cell that still looks wrong after 3 redraws is left alone, so the passes keep going to the
+    // cells that are really empty instead of repainting the same spots over and over.
+    const tries = new Map();
+    for (let pass = 1; pass <= 10 && !abort; pass++) {
       progText.textContent = t('pixel.checking');
       await new Promise((r) => setTimeout(r, 700));
       const obs = await snapshot();
       if (!obs) { ctx.toast(t('pixel.fixNoCapture'), 4000); return; }
       const r = HB.findMistakes({ indices: result.indices, cols, rows, obs, palette: pal().colors.map((c) => rgb(c.hex)), baseline });
       if (r.suspect) { ctx.toast(t('pixel.fixSuspect'), 6000); return; }
+      const key = (m) => m.row * cols + m.col;
+      const todo = r.mistakes.filter((m) => (tries.get(key(m)) || 0) < 3);
       if (!r.mistakes.length) { progText.textContent = t('pixel.fixClean'); ctx.toast(t('pixel.fixClean')); return; }
-      stuck = r.mistakes.length >= last ? stuck + 1 : 0;
-      if (stuck >= 2) { progText.textContent = t('pixel.fixLeft', { n: r.mistakes.length }); ctx.toast(t('pixel.fixLeft', { n: r.mistakes.length }), 5000); return; }
-      last = r.mistakes.length;
-      if (!(await runPass(HB.groupMistakes(r.mistakes, order), t('pixel.fixPass', { k: pass, n: r.mistakes.length }), home && pass === 1))) return;
+      if (!todo.length) { progText.textContent = t('pixel.fixLeft', { n: r.mistakes.length }); ctx.toast(t('pixel.fixLeft', { n: r.mistakes.length }), 5000); return; }
+      todo.forEach((m) => tries.set(key(m), (tries.get(key(m)) || 0) + 1));
+      if (!(await runPass(HB.groupMistakes(todo, order), t('pixel.fixPass', { k: pass, n: todo.length }), home && pass === 1))) return;
     }
   }
+
 
   async function readyCheck() {
     const chk = (key) => h('label', { class: 'row check' }, h('input', { type: 'checkbox' }), h('span', { class: 'grow' }, t(key)));

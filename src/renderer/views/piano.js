@@ -9,7 +9,7 @@ HBUI.views.piano = async function piano(el, ctx) {
   let playing = false, raf = 0, countdownTimer = 0, converting = false;
   // ----- ensemble state -----
   const ens = await ctx.get('ensemble', { on: false, roles: false, partId: null, offsetMs: 0 });
-  let parts = [], fp = '', ensTranspose = 0, startAt = 0, clock = null, ensTick = 0;
+  let parts = [], fp = '', autoKey = 0, startAt = 0, clock = null, ensTick = 0;
   const saveEns = () => ctx.set('ensemble', ens);
 
   const NAMES = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
@@ -148,7 +148,8 @@ HBUI.views.piano = async function piano(el, ctx) {
     if (ens.on) {
       const part = parts.find((p) => p.id === ens.partId) || parts[0];
       if (!part) return { events: [], folded: 0 };
-      const { notes } = HB.partNotes(part, layout(), ensTranspose);
+      // The player's own key setting is the shared key: everyone gets it from the ensemble code.
+      const { notes } = HB.partNotes(part, layout(), transpose);
       return HB.mapToLayout(notes, layout(), { transpose: 0 });
     }
     const notes = song.tracks.flatMap((tr, i) => (trackIdx < 0 || trackIdx === i ? tr.notes : []));
@@ -158,10 +159,12 @@ HBUI.views.piano = async function piano(el, ctx) {
   // ----- ensemble: parts, shared transpose, code, synced start -----
   const GM = ['piano', 'chromatic', 'organ', 'guitar', 'bass', 'strings', 'ensemble', 'brass', 'reed', 'pipe', 'lead', 'pad', 'fx', 'ethnic', 'percussive', 'sfx'];
   const partSel = h('select', { class: 'grow', onchange: (e) => { ens.partId = e.target.value; saveEns(); drawEns(); } });
+  const autoBtn = h('button', { class: 'btn small', style: 'display:none', onclick: () => setTranspose(autoKey) });
   const ensInfo = h('div', { class: 'muted' }), ensClock = h('div', { class: 'muted' }), ensCount = h('b');
   const codeOut = h('input', { type: 'text', readonly: true, class: 'grow', placeholder: '—', onclick: (e) => e.target.select() });
   const codeIn = h('input', { type: 'text', class: 'grow', placeholder: t('ens.pastePh') });
   const ensBody = h('div');
+  const signed = (n) => (n > 0 ? '+' : '') + n;
   const range = (p) => `${noteName(p.lo)}–${noteName(p.hi)}`;
   const partLabel = (p) => (p.kind === 'role' ? t('ens.role.' + p.role) : `${p.name || t('piano.track') + ' ' + (p.track + 1)} · ${t('ens.gm.' + GM[Math.floor((p.prog || 0) / 8)])}`)
     + ` · ${t('ens.notes', { n: p.notes.length })} · ${range(p)}`;
@@ -172,7 +175,7 @@ HBUI.views.piano = async function piano(el, ctx) {
     const byTrack = HB.partsFromSong(song);
     parts = ens.roles || byTrack.length < 2 ? HB.splitRoles(all) : byTrack;
     fp = HB.fingerprint(song);
-    ensTranspose = HB.sharedTranspose(all).transpose;
+    autoKey = HB.sharedTranspose(all).transpose;
     startAt = 0;
     if (!parts.some((p) => p.id === ens.partId)) ens.partId = parts[0] ? parts[0].id : null;
     drawEns();
@@ -183,10 +186,12 @@ HBUI.views.piano = async function piano(el, ctx) {
     clear(partSel).append(...parts.map((p) => h('option', { value: p.id, selected: p.id === ens.partId }, partLabel(p))));
     if (!song) { ensInfo.textContent = t('ens.needSong'); codeOut.value = ''; return; }
     const part = parts.find((p) => p.id === ens.partId);
-    const fit = part ? HB.octaveFit(part.notes, layout(), ensTranspose) : null;
-    ensInfo.textContent = t('ens.info', { fp, tr: (ensTranspose > 0 ? '+' : '') + ensTranspose, parts: parts.length })
+    const fit = part ? HB.octaveFit(part.notes, layout(), transpose) : null;
+    ensInfo.textContent = t('ens.info', { fp, tr: signed(transpose), parts: parts.length })
       + (fit ? ' · ' + t('ens.fit', { p: Math.round((fit.inside / Math.max(1, fit.total)) * 100) }) : '');
-    codeOut.value = startAt ? HB.makeCode({ fp, transpose: ensTranspose, startAt }) : '';
+    autoBtn.textContent = t('ens.useAuto', { k: signed(autoKey) });
+    autoBtn.style.display = autoKey !== transpose ? '' : 'none';
+    codeOut.value = startAt ? HB.makeCode({ fp, transpose, startAt }) : '';
   }
 
   async function syncClock() {
@@ -203,7 +208,7 @@ HBUI.views.piano = async function piano(el, ctx) {
     const c = HB.parseCode(codeIn.value);
     if (!c) { ctx.toast(t('ens.badCode')); return; }
     if (song && c.fp !== fp) ctx.toast(t('ens.otherSong'), 5000);
-    ensTranspose = c.transpose; startAt = c.startAt; codeIn.value = ''; drawEns(); tickEns();
+    setTranspose(c.transpose); startAt = c.startAt; codeIn.value = ''; drawEns(); tickEns();
   }
   async function tickEns() {
     if (!startAt) { ensCount.textContent = ''; return; }
@@ -265,6 +270,8 @@ HBUI.views.piano = async function piano(el, ctx) {
   const offStop = hb.onEvent((ev) => { if (ev === 'stopped' && playing) { finish(); status.textContent = ''; } });
 
   const tv = h('b', null, String(transpose)), sv = h('b', null, '1.00×');
+  const trSlider = h('input', { type: 'range', min: -12, max: 12, step: 1, value: transpose, class: 'grow', oninput: (e) => setTranspose(+e.target.value) });
+  function setTranspose(v) { transpose = Math.max(-12, Math.min(12, v | 0)); trSlider.value = transpose; tv.textContent = transpose; ctx.set('pianoTranspose', transpose); drawEns(); }
   el.append(
     h('div', { class: 'card' }, h('h3', null, t('piano.title')), drop, fileIn, convBox,
       h('div', { class: 'hint', style: 'margin-top:8px' }, t('piano.convHint')),
@@ -280,8 +287,7 @@ HBUI.views.piano = async function piano(el, ctx) {
       h('details', { style: 'margin-top:8px' }, h('summary', { class: 'muted' }, t('piano.keys')), editor)),
     h('div', { class: 'card' },
       h('div', { class: 'row' }, h('span', { class: 'muted', style: 'width:78px' }, t('piano.transpose')),
-        h('input', { type: 'range', min: -12, max: 12, step: 1, value: transpose, class: 'grow', oninput: (e) => { transpose = +e.target.value; tv.textContent = transpose; ctx.set('pianoTranspose', transpose); } }),
-        tv),
+        trSlider, tv),
       h('div', { class: 'row' }, h('span', { class: 'muted', style: 'width:78px' }, t('piano.speed')),
         h('input', { type: 'range', min: 0.5, max: 1.5, step: 0.05, value: 1, class: 'grow', oninput: (e) => { speed = +e.target.value; sv.textContent = speed.toFixed(2) + '×'; } }),
         sv),
@@ -296,7 +302,7 @@ HBUI.views.piano = async function piano(el, ctx) {
   ensBody.append(
     h('div', { class: 'row', style: 'margin-top:8px' }, h('span', { class: 'muted' }, t('ens.part')), partSel),
     h('label', { class: 'row', style: 'margin-top:6px' }, h('input', { type: 'checkbox', checked: ens.roles, onchange: (e) => { ens.roles = e.target.checked; saveEns(); refreshParts(); } }), h('span', null, t('ens.roles'))),
-    h('div', { style: 'margin-top:6px' }, ensInfo),
+    h('div', { class: 'row', style: 'margin-top:6px' }, h('div', { class: 'grow' }, ensInfo), autoBtn),
     h('div', { class: 'row', style: 'margin-top:10px' }, h('span', { class: 'muted' }, t('ens.start')),
       h('button', { class: 'btn small', onclick: () => setStartIn(30) }, t('ens.in30')),
       h('button', { class: 'btn small', onclick: () => setStartIn(60) }, t('ens.in60')), ensCount),

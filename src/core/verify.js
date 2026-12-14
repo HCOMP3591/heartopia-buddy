@@ -38,12 +38,28 @@
     for (let c = 0; c < 3; c++) {
       let sw = 0, sx = 0, sy = 0, sxx = 0, sxy = 0;
       for (const { pal, seen, w } of pairs) { sw += w; sx += w * pal[c]; sy += w * seen[c]; sxx += w * pal[c] * pal[c]; sxy += w * pal[c] * seen[c]; }
+      if (pairs.length < 3) { // too few colours for a line: a plain gain, led by the biggest colour
+        const g = sx > 0 ? sy / sx : 1;
+        fit.push({ a: Math.min(1.5, Math.max(0.5, g)), b: 0 });
+        continue;
+      }
       const den = sw * sxx - sx * sx;
       const a = sw && Math.abs(den) > 1e-6 ? (sw * sxy - sx * sy) / den : 1;
       const k = a > 0.3 && a < 3 ? a : 1;
       fit.push({ a: k, b: sw ? (sy - k * sx) / sw : 0 });
     }
     return (p) => p.map((v, c) => Math.min(255, Math.max(0, fit[c].a * v + fit[c].b)));
+  }
+  // Same fit, refitted without colours that sit far off the line (a colour that is mostly missing,
+  // or very dark colours the game lifts), so they can't drag the guess for every other colour.
+  function fitRobust(pairs) {
+    let f = fitChannels(pairs);
+    for (let round = 0; round < 2; round++) {
+      const keep = pairs.filter(({ pal, seen }) => f(pal).every((v, c) => Math.abs(v - seen[c]) < 28));
+      if (keep.length < 2 || keep.length === pairs.length) break;
+      f = fitChannels(keep);
+    }
+    return f;
   }
 
   // indices: target palette index per cell (-1 = leave blank). obs: from sampleCells.
@@ -54,19 +70,32 @@
     const byColor = new Map();
     for (let i = 0; i < n; i++) { const k = indices[i]; if (k >= 0) { if (!byColor.has(k)) byColor.set(k, []); byColor.get(k).push(i); } }
 
-    // How each used colour looks on screen: the median of its cells (most are drawn right).
-    const seen = new Map();
+    const blankGlobal = (() => {
+      const empty = []; for (let i = 0; i < n; i++) if (indices[i] < 0) empty.push(i);
+      return empty.length >= 3 ? oklab(...[0, 1, 2].map((c) => median(empty.map((i) => obs[i * 3 + c])))) : null;
+    })();
+    const labOf = (i) => oklab(...rgbAt(obs, i));
+    const seenAll = new Map();
+    for (const [k, cells] of byColor) seenAll.set(k, [0, 1, 2].map((c) => median(cells.map((i) => obs[i * 3 + c]))));
+    const predict = fitRobust([...byColor].map(([k, cells]) => ({ pal: palette[k], seen: seenAll.get(k), w: cells.length })));
+    const blankAt = (i) => (baseline ? oklab(...rgbAt(baseline, i)) : blankGlobal || oklab(...predict([255, 255, 255])));
+
+    // How each used colour looks on screen: the median of its cells that are not blank. When most of a
+    // colour is missing (often a few scattered dark spots), the drawn cells still show its real look,
+    // while a guess from the palette can be far off for very dark or very light colours.
+    const ref = new Map(), trusted = new Map();
+    const guess = new Map([...byColor.keys()].map((k) => [k, oklab(...predict(palette[k]))]));
     for (const [k, cells] of byColor) {
-      seen.set(k, [0, 1, 2].map((c) => median(cells.map((i) => obs[i * 3 + c]))));
+      const g = guess.get(k);
+      const drawn = cells.filter((i) => dist(labOf(i), blankAt(i)) > tol || dist(g, blankAt(i)) <= tol);
+      const m = drawn.length ? oklab(...[0, 1, 2].map((c) => median(drawn.map((i) => obs[i * 3 + c])))) : null;
+      // If what is drawn looks more like another colour than this one, it was painted with the wrong colour.
+      // Same if it looks more like the empty canvas than this colour: then it is mostly missing.
+      const blankRef = blankAt(drawn.length ? drawn[0] : cells[0]);
+      const looksOther = m && ([...guess].some(([j, gj]) => j !== k && dist(m, gj) < dist(m, g))
+        || (dist(m, blankRef) < tol * 1.5 && dist(m, g) > 3 * dist(m, blankRef)));
+      if (m && !looksOther) { ref.set(k, m); trusted.set(k, drawn.length >= 6); } else { ref.set(k, g); trusted.set(k, false); }
     }
-    const predict = fitChannels([...byColor].map(([k, cells]) => ({ pal: palette[k], seen: seen.get(k), w: cells.length })));
-    // A colour with few cells may be mostly missing, so its median can't be trusted: use the fit instead.
-    const ref = new Map();
-    for (const [k, cells] of byColor) {
-      const m = oklab(...seen.get(k)), p = oklab(...predict(palette[k]));
-      ref.set(k, cells.length >= 6 && dist(m, p) < tol * 1.5 ? m : p);
-    }
-    const blankGlobal = oklab(...predict([255, 255, 255]));
     const keys = [...ref.keys()];
 
     const mistakes = [];
@@ -77,9 +106,9 @@
       const mine = ref.get(k);
       const d = dist(o, mine);
       if (d <= tol) continue;
-      let wrong = d > tol * 2.5;
+      let wrong = trusted.get(k) && d > tol * 2.5;
       if (!wrong) {
-        const blank = baseline ? oklab(...rgbAt(baseline, i)) : blankGlobal;
+        const blank = blankAt(i);
         if (dist(blank, mine) > tol && dist(o, blank) < d) wrong = true;
         for (const j of keys) {
           if (wrong) break;

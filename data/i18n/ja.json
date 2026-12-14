@@ -257,5 +257,6 @@
   "pixel.dgPrev": "前の色",
   "pixel.dgCur": "今の色",
   "pixel.dgNext": "次の色",
-  "pixel.readyHome": "開始するとパレットを1番グループに戻してから描きます。"
+  "pixel.readyHome": "開始するとパレットを1番グループに戻してから描きます。",
+  "ens.useAuto": "おすすめ {k}"
 }

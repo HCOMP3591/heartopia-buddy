@@ -92,3 +92,60 @@ test('dithering keeps a flat colour flat', () => {
   const r = quantize(data, 8, 8, pal, { dither: true });
   assert.ok(Array.from(r.indices).every((k) => k === 2));
 });
+
+// The game lifts dark colours (black shows as dark grey) and the lift is not a straight line,
+// so a palette-based guess for black is off. Small, scattered black spots must still be judged right.
+function liftedScene(pal, indices, missing, cols, rows, cell = 6, blur = 0) {
+  const lift = (p) => p.map((v) => 62 + 0.72 * 255 * (v / 255) ** 1.7);
+  const w = cols * cell, h = rows * cell, data = new Uint8ClampedArray(w * h * 4);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const c = Math.floor(y / cell) * cols + Math.floor(x / cell);
+    const rgb = lift(missing.has(c) || indices[c] < 0 ? [255, 255, 255] : pal[indices[c]]);
+    data.set([rgb[2], rgb[1], rgb[0], 255], (y * w + x) * 4);
+  }
+  // Small cells on a scaled screen get soft edges: an isolated dark cell picks up its light neighbours.
+  let img = data;
+  if (blur) {
+    img = new Uint8ClampedArray(data.length);
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) for (let c = 0; c < 4; c++) {
+      let sum = 0, n = 0;
+      for (let dy = -blur; dy <= blur; dy++) for (let dx = -blur; dx <= blur; dx++) {
+        const xx = Math.min(w - 1, Math.max(0, x + dx)), yy = Math.min(h - 1, Math.max(0, y + dy));
+        sum += data[(yy * w + xx) * 4 + c]; n++;
+      }
+      img[(y * w + x) * 4 + c] = sum / n;
+    }
+  }
+  return sampleCells({ w, h, data: img, bgra: true }, cols, rows);
+}
+
+for (const [label, blacks, missing] of [
+  ['8 black cells, 2 missing', [3, 14, 40, 41, 77, 90, 101, 118], [41, 101, 55]],
+  ['4 black cells, 1 missing', [3, 40, 77, 118], [77, 55]],
+  ['2 black cells, both drawn', [14, 90], [55]],
+  ['4 black cells, 3 missing', [3, 40, 77, 118], [3, 40, 118, 55]],
+  ['8 black cells, 5 missing', [3, 14, 40, 41, 77, 90, 101, 118], [3, 14, 41, 90, 118]],
+]) {
+  test(`scattered black: ${label} -> only missing cells are redrawn`, () => {
+    // many mid and bright colours fill most of the picture; black is only a few small spots
+    const pal = [[5, 22, 22], [239, 110, 114], [249, 131, 88], [254, 174, 59], [120, 190, 120], [110, 150, 230], [200, 160, 210], [254, 255, 255]];
+    const cols = 12, rows = 10;
+    const indices = Int16Array.from({ length: cols * rows }, (_, i) => 1 + (Math.floor(i / 3) % 6));
+    blacks.forEach((i) => { indices[i] = 0; });
+    for (const [cell, blur] of [[6, 0], [5, 2], [4, 2]]) {
+      const obs = liftedScene(pal, indices, new Set(missing), cols, rows, cell, blur);
+      const got = findMistakes({ indices, cols, rows, obs, palette: pal }).mistakes.map((m) => m.row * cols + m.col).sort((a, b) => a - b);
+      assert.deepStrictEqual(got, [...missing].sort((a, b) => a - b), `${cell}px cells, blur ${blur}`);
+    }
+  });
+}
+
+test('a pale colour drawn everywhere is not mistaken for empty canvas', () => {
+  const pal = [[245, 225, 228], [67, 97, 238], [254, 255, 255]];
+  const cols = 8, rows = 8;
+  const indices = Int16Array.from({ length: 64 }, (_, i) => (i % 8 < 4 ? 0 : 1));
+  const obs = liftedScene(pal, indices, new Set([2, 60]), cols, rows);
+  const got = findMistakes({ indices, cols, rows, obs, palette: pal }).mistakes.map((m) => m.row * cols + m.col);
+  assert.ok(!got.some((i) => i % 8 < 4 && i !== 2), 'drawn pale cells stay: ' + got);
+  assert.ok(got.includes(60), 'missing blue cell found');
+});

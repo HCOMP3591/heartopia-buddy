@@ -257,5 +257,6 @@
   "pixel.dgPrev": "上一个",
   "pixel.dgCur": "当前",
   "pixel.dgNext": "下一个",
-  "pixel.readyHome": "开始后会先把调色板翻回第 1 组，然后绘画。"
+  "pixel.readyHome": "开始后会先把调色板翻回第 1 组，然后绘画。",
+  "ens.useAuto": "推荐 {k}"
 }
