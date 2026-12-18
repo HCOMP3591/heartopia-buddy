@@ -186,3 +186,23 @@ footer p { max-width: 700px; margin: 6px auto; }
 .pxp-top { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; } .pxp-top span { color: var(--ink-soft); font-weight: 700; }
 .pxp-bar { height: 10px; border-radius: 999px; background: #ffe6d9; overflow: hidden; } .pxp-bar i { display: block; width: 86%; height: 100%; background: linear-gradient(90deg, var(--coral), var(--peach-deep)); }
 .pxp-ok { justify-self: start; background: var(--mint); color: #3b7a58; font-weight: 900; font-size: 12.5px; padding: 3px 12px; border-radius: 999px; }
+
+/* v0.1.7 spotlight: a mock screen with the slim tab bar and a panel sliding down */
+.soon.ov .soon-wrap { border-color: #9cc9ef; box-shadow: 0 8px 0 rgba(120,170,220,.25), 0 18px 36px rgba(176,108,84,.12); background: linear-gradient(180deg, #f1f8ff, #fff); }
+.soon.ov .soon-tag { background: var(--sky); color: #2d6aa0; }
+.soon.ov .soon-list li::before { background: #7fb6e6; }
+.ovs { position: relative; aspect-ratio: 16 / 10; border-radius: 20px; border: 2px solid var(--line); overflow: hidden;
+  background: linear-gradient(180deg, #cfe8ff 0%, #e8f4ff 52%, #c9ecc4 53%, #a8dca2 100%); }
+.ovs-bar { position: absolute; top: 6%; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 6px; padding: 5px 8px;
+  background: #fffaf2; border: 2px solid var(--peach); border-radius: 12px; box-shadow: 0 3px 8px rgba(176,108,84,.2); }
+.ovs-bar img { width: 18px; height: 18px; }
+.ovs-bar i { width: 16px; height: 12px; border-radius: 5px; background: #f3e4da; }
+.ovs-bar i.on { background: var(--coral); }
+.ovs-panel { position: absolute; top: calc(6% + 34px); left: 50%; width: 46%; transform: translateX(-50%); padding: 10px; display: grid; gap: 7px;
+  background: #fffaf2; border: 2px solid var(--peach); border-radius: 12px; box-shadow: 0 4px 10px rgba(176,108,84,.2); transform-origin: top;
+  animation: ovs-drop 4.5s cubic-bezier(.2,.8,.3,1) infinite; }
+.ovs-panel span { height: 9px; border-radius: 5px; background: #f6e7dc; }
+.ovs-panel span.s { width: 60%; }
+.ovs-pill { position: absolute; right: 5%; bottom: 7%; width: 15%; filter: drop-shadow(0 3px 5px rgba(176,108,84,.35)); }
+@keyframes ovs-drop { 0%, 12% { clip-path: inset(0 0 100% 0 round 12px); opacity: .4; } 24%, 78% { clip-path: inset(0 0 0 0 round 12px); opacity: 1; } 88%, 100% { clip-path: inset(0 0 100% 0 round 12px); opacity: .4; } }
+@media (prefers-reduced-motion: reduce) { .ovs-panel { animation: none; } }
