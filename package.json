@@ -1,6 +1,6 @@
 {
   "name": "heartopia-buddy",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Unofficial cozy overlay helper for Heartopia: piano, pixel art, checklists.",
   "main": "src/main/main.js",
   "license": "MIT",
@@ -29,6 +29,7 @@
       "data/**",
       "models/**",
       "build/icon.png",
+      "build/icon-256.png",
       "!node_modules/onnxruntime-node/bin/napi-v*/{darwin,linux}/**",
       "!node_modules/onnxruntime-node/bin/napi-v*/win32/arm64/**",
       "!node_modules/onnxruntime-node/bin/napi-v*/win32/x64/{DirectML,dxcompiler,dxil}.dll",

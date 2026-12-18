@@ -345,6 +345,31 @@ module.exports = async function e2e({ win, store, inputLog, reload: reloadPage, 
   assert.strictEqual(win.getBounds().width, before.width);
   step('click-through toggles, collapse/expand restores size');
 
+  // 6b. new overlay: top tab bar, a tab opens its panel, the same tab closes it, the icon brings it back
+  const cls = win.getBounds();
+  await js("[...document.querySelectorAll('.chip')].find(c=>c.textContent==='Top tab bar').click()");
+  await waitFor("document.querySelector('.dockpanel .card')");
+  assert.ok(await js("return document.querySelectorAll('.dtab').length===6 && document.querySelector('.dtab.active').textContent==='Settings'"));
+  await js("document.querySelector('.dtab.active').click()");
+  await waitFor("!document.querySelector('.dockpanel')"); await wait(200);
+  const barB = win.getBounds();
+  assert.ok(barB.height < 90 && barB.width > 400, 'closed tab bar is slim: ' + JSON.stringify(barB));
+  await js("document.querySelectorAll('.dtab')[0].click()");
+  await waitFor("document.querySelector('.dockpanel .card')"); await wait(200);
+  const openB = win.getBounds();
+  assert.ok(openB.height > 300 && openB.y === barB.y && Math.abs(openB.x + openB.width / 2 - (barB.x + barB.width / 2)) <= 1, 'panel opens below the bar');
+  await js("document.querySelector('.dockbar .icon-btn').click()"); await wait(300);
+  assert.ok(win.getBounds().width <= 76, 'hidden to the icon');
+  assert.strictEqual(await js("return document.querySelector('.pill img').getAttribute('draggable')"), 'false');
+  await js("const p=document.querySelector('.pill');p.dispatchEvent(new PointerEvent('pointerdown',{button:0,pointerId:1,bubbles:true}));await new Promise(r=>setTimeout(r,60));p.dispatchEvent(new PointerEvent('pointerup',{button:0,pointerId:1,bubbles:true}))");
+  await waitFor("document.querySelector('.dockpanel .card')"); await wait(200);
+  assert.ok(win.getBounds().height > 300, 'icon click brings the panel back');
+  await js("document.querySelectorAll('.dtab')[5].click()"); await waitFor("[...document.querySelectorAll('.chip')].some(c=>c.textContent==='Classic')");
+  await js("[...document.querySelectorAll('.chip')].find(c=>c.textContent==='Classic').click()");
+  await waitFor("document.querySelector('.titlebar')"); await wait(200);
+  assert.deepStrictEqual([win.getBounds().width, win.getBounds().height], [cls.width, cls.height], 'classic size comes back');
+  step('top tab bar overlay: slim bar, panel opens below, icon hides and restores, back to classic');
+
   // mouse wheel scrolls the content to the bottom even though no scrollbar is drawn
   await clickTab(1);
   await wait(300);

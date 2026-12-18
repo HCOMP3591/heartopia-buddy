@@ -14,7 +14,7 @@
   "common.start": "시작",
   "common.stop": "정지",
   "common.reset": "초기화",
-  "common.collapse": "접기",
+  "common.collapse": "숨기기",
   "common.empty": "아직 아무것도 없어요",
   "tasks.daily": "오늘의 할 일",
   "tasks.weekly": "이번 주 할 일",
@@ -258,5 +258,12 @@
   "pixel.dgCur": "현재 색",
   "pixel.dgNext": "다음 색",
   "pixel.readyHome": "시작하면 팔레트를 1번 그룹으로 먼저 넘긴 뒤 그려요.",
-  "ens.useAuto": "추천 {k}"
+  "ens.useAuto": "추천 {k}",
+  "common.open": "열기",
+  "common.move": "끌어서 이동",
+  "common.quit": "종료",
+  "common.close": "닫기",
+  "settings.style": "오버레이 모양",
+  "settings.styleClassic": "기존",
+  "settings.styleDock": "상단 탭바"
 }

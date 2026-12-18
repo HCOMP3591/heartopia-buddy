@@ -41,37 +41,119 @@
     ['piano', 'piano', 'tab.piano'], ['pixel', 'brush', 'tab.pixel'], ['build', 'house', 'tab.build'], ['settings', 'gear', 'tab.settings'],
   ];
   let current = (await ctx.get('tab', 'tasks'));
-  let cleanup = null;
+  let style = await ctx.get('overlayStyle', 'classic');
+  let panelOpen = false, hidden = false, panelH = await ctx.get('dockPanelH', 520);
+  let cleanup = null, barArea = 0, animateIn = false;
 
-  async function render() {
-    if (cleanup) { try { cleanup(); } catch { /* ignore */ } cleanup = null; }
-    document.documentElement.lang = i18n.lang === 'zh' ? 'zh-CN' : i18n.lang;
-    const content = h('div', { class: 'content' });
-    const app = h('div', { id: 'app' },
-      h('div', { class: 'titlebar' },
-        h('img', { class: 'logo', src: '../../build/icon.png', alt: '' }),
-        h('div', null, h('div', { class: 'name' }, ctx.t('app.title')), h('div', { class: 'tag' }, ctx.t('app.tagline'))),
-        h('div', { class: 'spacer' }),
-        h('button', { class: 'icon-btn', title: ctx.t('common.collapse'), html: ICON.min, onclick: () => collapse(true) }),
-        h('button', { class: 'icon-btn', html: ICON.close, onclick: () => window.close() })),
-      h('div', { class: 'tabs' }, TABS.map(([id, icon, label]) =>
-        h('button', { class: 'tab' + (id === current ? ' active' : ''), onclick: () => { current = id; ctx.set('tab', id); render(); } },
-          h('span', { html: ICON[icon] }), ctx.t(label)))),
-      content);
-    const pill = h('div', { class: 'pill' }, h('img', { src: '../../build/icon.png', alt: 'open', onclick: () => collapse(false) }));
-    clear(root).append(app, pill);
+  // Drag the window by an element; a click without movement runs onClick.
+  function dragHandle(el, onClick) {
+    el.addEventListener('dragstart', (e) => e.preventDefault());
+    el.addEventListener('pointerdown', (e) => {
+      if (e.button !== 0) return;
+      el.setPointerCapture(e.pointerId);
+      hb.dragStart();
+      const end = async () => {
+        el.removeEventListener('pointerup', end); el.removeEventListener('lostpointercapture', end);
+        const moved = await hb.dragEnd();
+        if (!moved && onClick) onClick();
+      };
+      el.addEventListener('pointerup', end); el.addEventListener('lostpointercapture', end);
+    });
+    return el;
+  }
+
+  const pill = () => dragHandle(h('div', { class: 'pill', title: ctx.t('common.open') },
+    h('img', { src: '../../build/icon-256.png', alt: '', draggable: 'false' })), () => setHidden(false));
+
+  async function mountView(content) {
     const view = HBUI.views[current];
     const res = await view(content, ctx);
     if (typeof res === 'function') cleanup = res;
   }
 
-  function collapse(on) {
-    document.body.classList.toggle('collapsed', on);
-    hb.collapse(on);
+  async function render() {
+    if (cleanup) { try { cleanup(); } catch { /* ignore */ } cleanup = null; }
+    document.documentElement.lang = i18n.lang === 'zh' ? 'zh-CN' : i18n.lang;
+    document.body.classList.toggle('dock', style === 'dock');
+    document.body.classList.toggle('collapsed', hidden);
+    return style === 'dock' ? renderDock() : renderClassic();
   }
+
+  async function renderClassic() {
+    const content = h('div', { class: 'content' });
+    const app = h('div', { id: 'app' },
+      h('div', { class: 'titlebar' },
+        h('img', { class: 'logo', src: '../../build/icon-256.png', alt: '', draggable: 'false' }),
+        h('div', null, h('div', { class: 'name' }, ctx.t('app.title')), h('div', { class: 'tag' }, ctx.t('app.tagline'))),
+        h('div', { class: 'spacer' }),
+        h('button', { class: 'icon-btn', title: ctx.t('common.collapse'), html: ICON.min, onclick: () => setHidden(true) }),
+        h('button', { class: 'icon-btn', html: ICON.close, onclick: () => window.close() })),
+      h('div', { class: 'tabs' }, TABS.map(([id, icon, label]) =>
+        h('button', { class: 'tab' + (id === current ? ' active' : ''), onclick: () => { current = id; ctx.set('tab', id); render(); } },
+          h('span', { html: ICON[icon] }), ctx.t(label)))),
+      content);
+    clear(root).append(app, pill());
+    await mountView(content);
+  }
+
+  // New overlay: a slim tab bar at the top edge; a tab opens its panel right below it.
+  async function renderDock() {
+    const content = h('div', { class: 'content' });
+    const bar = h('div', { class: 'dockbar' },
+      dragHandle(h('div', { class: 'grip', title: ctx.t('common.move') }, h('img', { src: '../../build/icon-256.png', alt: '', draggable: 'false' }))),
+      TABS.map(([id, icon, label]) =>
+        h('button', { class: 'dtab' + (panelOpen && id === current ? ' active' : ''), onclick: () => openTab(id) },
+          h('span', { html: ICON[icon] }), h('small', null, ctx.t(label)))),
+      h('div', { class: 'dsep' }),
+      h('button', { class: 'icon-btn', title: ctx.t('common.collapse'), html: ICON.min, onclick: () => setHidden(true) }),
+      h('button', { class: 'icon-btn', title: ctx.t('common.quit'), html: ICON.close, onclick: () => window.close() }));
+    const panel = panelOpen && h('div', { class: 'dockpanel' + (animateIn ? ' drop' : '') }, content);
+    animateIn = false; // clicking the active tab again closes it
+    const dock = h('div', { id: 'dock' }, bar, panel);
+    clear(root).append(dock, pill());
+    if (!hidden) await fitDock(bar);
+    if (panelOpen) await mountView(content);
+  }
+
+  async function fitDock(bar) {
+    const M = 8; // room for the soft shadow
+    const width = Math.ceil(Math.max(bar.offsetWidth, 420)) + M * 2;
+    barArea = bar.offsetHeight + M + 6;
+    const height = panelOpen ? barArea + panelH + M : bar.offsetHeight + M * 2;
+    await hb.setShape(panelOpen ? 'panel' : 'bar', { width, height });
+  }
+
+  async function openTab(id) {
+    if (panelOpen && id === current) {
+      const p = document.querySelector('.dockpanel');
+      if (p && !matchMedia('(prefers-reduced-motion: reduce)').matches) { p.classList.add('lift'); await new Promise((r) => setTimeout(r, 170)); }
+      panelOpen = false;
+    } else { animateIn = !panelOpen; current = id; panelOpen = true; ctx.set('tab', id); }
+    render();
+  }
+
+  async function setHidden(on) {
+    hidden = on;
+    if (on) { await hb.setShape('pill'); document.body.classList.add('collapsed'); return; }
+    document.body.classList.remove('collapsed');
+    if (style === 'classic') await hb.setShape('classic');
+    animateIn = panelOpen;
+    render();
+  }
+
+  ctx.overlayStyle = () => style;
+  ctx.setOverlayStyle = async (next) => {
+    style = next; ctx.set('overlayStyle', next);
+    if (next === 'classic') await hb.setShape('classic');
+    else { panelOpen = true; current = 'settings'; }
+    render();
+  };
 
   hb.onEvent((name, payload) => {
     if (name === 'clickThrough') document.body.classList.toggle('clickthrough', !!payload);
+    if (name === 'panelResized' && style === 'dock' && panelOpen && barArea) {
+      panelH = Math.max(200, payload - barArea - 8); ctx.set('dockPanelH', panelH);
+    }
   });
 
   // update banner (non-blocking)

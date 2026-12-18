@@ -14,7 +14,7 @@
   "common.start": "スタート",
   "common.stop": "ストップ",
   "common.reset": "リセット",
-  "common.collapse": "たたむ",
+  "common.collapse": "隠す",
   "common.empty": "まだ何もありません",
   "tasks.daily": "デイリーやること",
   "tasks.weekly": "ウィークリーやること",
@@ -258,5 +258,12 @@
   "pixel.dgCur": "今の色",
   "pixel.dgNext": "次の色",
   "pixel.readyHome": "開始するとパレットを1番グループに戻してから描きます。",
-  "ens.useAuto": "おすすめ {k}"
+  "ens.useAuto": "おすすめ {k}",
+  "common.open": "開く",
+  "common.move": "ドラッグで移動",
+  "common.quit": "終了",
+  "common.close": "閉じる",
+  "settings.style": "オーバーレイの形",
+  "settings.styleClassic": "従来",
+  "settings.styleDock": "上部タブバー"
 }

@@ -16,6 +16,9 @@ HBUI.views.settings = async function settings(el, ctx) {
       h('div', { class: 'chips' }, Object.entries(langNames).map(([code, name]) =>
         h('button', { class: 'chip' + (ctx.i18n.lang === code ? ' active' : ''), onclick: () => { ctx.i18n.setLang(code); ctx.set('lang', code); ctx.rerender(); } }, name)))),
     h('div', { class: 'card' },
+      h('div', { class: 'row', style: 'margin-bottom:10px' }, h('span', { class: 'grow' }, t('settings.style')),
+        h('div', { class: 'chips' }, [['classic', 'settings.styleClassic'], ['dock', 'settings.styleDock']].map(([id, k]) =>
+          h('button', { class: 'chip' + (ctx.overlayStyle() === id ? ' active' : ''), onclick: () => ctx.setOverlayStyle(id) }, t(k))))),
       h('div', { class: 'row' }, h('span', { class: 'grow' }, t('settings.opacity')),
         h('input', { type: 'range', min: 0.4, max: 1, step: 0.02, value: opacity, oninput: (e) => hb.setOpacity(+e.target.value) })),
       h('div', { style: 'margin-top:10px' }, keyIn('toggle', t('settings.hotkey')), keyIn('stop', t('settings.stopKey')), keyIn('click', t('settings.clickThrough'))),

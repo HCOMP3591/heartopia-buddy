@@ -18,6 +18,8 @@ if (!process.env.HB_E2E_SCRIPT && !app.requestSingleInstanceLock()) app.quit();
 
 let win = null, guideWin = null, tray = null, store = null, input = null;
 let sequencer = null, collapsedPrev = null, clickThrough = false;
+// Window shape: 'classic' (one big panel), 'bar' / 'panel' (top tab bar, closed / open) or 'pill' (hidden to an icon).
+let shape = 'classic', drag = null;
 
 const DEFAULT_KEYS = { toggle: 'F8', stop: 'F9', click: 'F10' };
 
@@ -25,15 +27,65 @@ function emit(name, payload) {
   if (win && !win.isDestroyed()) win.webContents.send('hb:event', name, payload);
 }
 
+const PILL = 76; // room around the icon for its shadow, so nothing is cut off
+function workAreaAt(x, y) { return screen.getDisplayNearestPoint({ x: Math.round(x), y: Math.round(y) }).workArea; }
+function clampToArea(r) {
+  const a = workAreaAt(r.x + r.width / 2, r.y + Math.min(r.height, 40) / 2);
+  const width = Math.min(r.width, a.width), height = Math.min(r.height, a.height);
+  return { width, height, x: Math.round(Math.min(Math.max(r.x, a.x), a.x + a.width - width)), y: Math.round(Math.min(Math.max(r.y, a.y), a.y + a.height - height)) };
+}
+// The tab bar is anchored by its top-centre point, so it stays put while the panel opens and closes.
+function dockAnchor() {
+  const a = screen.getPrimaryDisplay().workArea;
+  return store.get('dockAnchor', { cx: a.x + a.width / 2, top: a.y + 6 });
+}
+
+function setShape(next, size = {}) {
+  if (!win) return;
+  const cur = win.getBounds();
+  const curCentre = { cx: cur.x + cur.width / 2, top: cur.y };
+  let r;
+  if (next === 'pill') {
+    if (shape === 'classic') collapsedPrev = cur;
+    r = shape === 'classic' ? { x: cur.x, y: cur.y, width: PILL, height: PILL } : { x: curCentre.cx - PILL / 2, y: cur.y, width: PILL, height: PILL };
+    win.setResizable(false);
+  } else if (next === 'classic') {
+    const b = collapsedPrev || store.get('bounds', { width: 440, height: 660 });
+    r = shape === 'pill' ? { ...b, x: cur.x, y: cur.y } : { ...b, x: b.x ?? cur.x, y: b.y ?? cur.y };
+    collapsedPrev = null;
+    win.setResizable(true);
+  } else {
+    const an = shape === 'bar' || shape === 'panel' || shape === 'pill' ? curCentre : dockAnchor();
+    const width = Math.round(size.width || cur.width), height = Math.round(size.height || cur.height);
+    r = { x: an.cx - width / 2, y: an.top, width, height };
+    win.setResizable(next === 'panel');
+  }
+  const prev = shape;
+  shape = next;
+  win.setMinimumSize(1, 1);
+  win.setMaximumSize(10000, 10000);
+  r = clampToArea(r);
+  win.setBounds(r);
+  if (next === 'classic') win.setMinimumSize(360, 420);
+  if (next === 'panel') { win.setMinimumSize(r.width, 220); win.setMaximumSize(r.width, 10000); }
+  if (next === 'bar' || next === 'panel') store.set('dockAnchor', { cx: r.x + r.width / 2, top: r.y });
+  return { prev, bounds: r };
+}
+
 function createWindow() {
-  const b = store.get('bounds', { width: 440, height: 660 });
+  let b = store.get('bounds', { width: 440, height: 660 });
+  if (store.get('overlayStyle', 'classic') === 'dock') { // start as the slim bar, no flash of the big panel
+    const an = dockAnchor();
+    b = { width: 500, height: 72, x: Math.round(an.cx - 250), y: Math.round(an.top) };
+    shape = 'bar';
+  }
   win = new BrowserWindow({
     width: b.width, height: b.height, x: b.x, y: b.y,
-    minWidth: 360, minHeight: 420,
+    minWidth: shape === 'bar' ? 1 : 360, minHeight: shape === 'bar' ? 1 : 420,
     frame: false, transparent: true, hasShadow: false,
     alwaysOnTop: true, skipTaskbar: false, show: false, resizable: true,
     backgroundColor: '#00000000',
-    icon: path.join(__dirname, '..', '..', 'build', 'icon.png'),
+    icon: path.join(__dirname, '..', '..', 'build', 'icon-256.png'),
     webPreferences: {
       preload: path.join(__dirname, '..', 'preload.js'),
       contextIsolation: true, nodeIntegration: false, sandbox: true,
@@ -50,7 +102,13 @@ function createWindow() {
   win.webContents.on('did-finish-load', () => {
     if (SMOKE) setTimeout(() => app.exit(0), 500);
   });
-  const saveBounds = () => { if (!collapsedPrev && !win.isDestroyed()) store.set('bounds', win.getBounds()); };
+  const saveBounds = () => {
+    if (win.isDestroyed() || drag) return;
+    const r = win.getBounds();
+    if (shape === 'classic') store.set('bounds', r);
+    else if (shape === 'bar' || shape === 'panel') store.set('dockAnchor', { cx: r.x + r.width / 2, top: r.y });
+    if (shape === 'panel') emit('panelResized', r.height);
+  };
   win.on('moved', saveBounds); win.on('resized', saveBounds);
   win.on('closed', () => { win = null; });
 }
@@ -278,10 +336,39 @@ function wireIpc() {
   ipcMain.handle('overlay:setClickThrough', (_e, on) => setClickThrough(on));
   ipcMain.handle('overlay:setOpacity', (_e, v) => { const o = Math.min(1, Math.max(0.3, +v || 1)); store.set('opacity', o); if (win && !process.env.HB_OFFSCREEN) win.setOpacity(o); });
   ipcMain.handle('overlay:setShortcuts', (_e, keys) => { store.set('shortcuts', keys); registerShortcuts(keys); });
-  ipcMain.handle('overlay:collapse', (_e, on) => {
+  ipcMain.handle('overlay:collapse', (_e, on) => setShape(on ? 'pill' : 'classic'));
+  ipcMain.handle('overlay:shape', (_e, next, size) => setShape(next, size));
+  ipcMain.handle('overlay:bounds', () => (win ? win.getBounds() : null));
+  // Moving the window by dragging an element (the icon, the bar's grip). Done here, following the
+  // cursor, so it keeps up when the mouse leaves the small window and an image is never dragged out as a file.
+  ipcMain.handle('overlay:dragStart', () => {
     if (!win) return;
-    if (on && !collapsedPrev) { collapsedPrev = win.getBounds(); win.setMinimumSize(1, 1); win.setBounds({ ...collapsedPrev, width: 76, height: 76 }); }
-    else if (!on && collapsedPrev) { win.setMinimumSize(360, 420); win.setBounds(collapsedPrev); collapsedPrev = null; }
+    const c = screen.getCursorScreenPoint(), b = win.getBounds();
+    if (drag) clearInterval(drag.timer);
+    drag = { dx: c.x - b.x, dy: c.y - b.y, start: c, moved: false, size: { width: b.width, height: b.height } };
+    drag.timer = setInterval(() => {
+      if (!win || win.isDestroyed()) return;
+      const p = screen.getCursorScreenPoint();
+      if (Math.abs(p.x - drag.start.x) + Math.abs(p.y - drag.start.y) > 4) drag.moved = true;
+      if (!drag.moved) return;
+      const a = workAreaAt(p.x, p.y);
+      let y = p.y - drag.dy;
+      if ((shape === 'bar' || shape === 'panel') && Math.abs(y - a.y) < 24) y = a.y; // snap to the top edge
+      win.setBounds({ x: p.x - drag.dx, y, ...drag.size });
+    }, 16);
+  });
+  ipcMain.handle('overlay:dragEnd', () => {
+    if (!drag) return false;
+    clearInterval(drag.timer);
+    const moved = drag.moved;
+    drag = null;
+    if (moved && win) {
+      const r = clampToArea(win.getBounds());
+      win.setBounds(r);
+      if (shape === 'bar' || shape === 'panel') store.set('dockAnchor', { cx: r.x + r.width / 2, top: r.y });
+      if (shape === 'pill' && collapsedPrev) collapsedPrev = { ...collapsedPrev, x: r.x, y: r.y };
+    }
+    return moved;
   });
   let clockOffset = 0;
   ipcMain.handle('clock:sync', async () => {
@@ -343,7 +430,7 @@ app.whenReady().then(() => {
   createWindow();
   registerShortcuts(store.get('shortcuts', DEFAULT_KEYS));
   try {
-    const icon = nativeImage.createFromPath(path.join(__dirname, '..', '..', 'build', 'icon.png')).resize({ width: 16, height: 16 });
+    const icon = nativeImage.createFromPath(path.join(__dirname, '..', '..', 'build', 'icon-256.png')).resize({ width: 16, height: 16 });
     tray = new Tray(icon);
     tray.setToolTip('Heartopia Buddy');
     tray.setContextMenu(Menu.buildFromTemplate([

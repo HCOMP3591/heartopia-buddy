@@ -14,7 +14,7 @@
   "common.start": "Start",
   "common.stop": "Stop",
   "common.reset": "Reset",
-  "common.collapse": "Collapse",
+  "common.collapse": "Hide",
   "common.empty": "Nothing here yet",
   "tasks.daily": "Daily to-dos",
   "tasks.weekly": "Weekly to-dos",
@@ -258,5 +258,12 @@
   "pixel.dgCur": "Current",
   "pixel.dgNext": "Next",
   "pixel.readyHome": "It pages the palette back to group 1 first, then draws.",
-  "ens.useAuto": "Suggested {k}"
+  "ens.useAuto": "Suggested {k}",
+  "common.open": "Open",
+  "common.move": "Drag to move",
+  "common.quit": "Quit",
+  "common.close": "Close",
+  "settings.style": "Overlay style",
+  "settings.styleClassic": "Classic",
+  "settings.styleDock": "Top tab bar"
 }

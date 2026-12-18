@@ -132,9 +132,11 @@ canvas.preview { max-width: 100%; border-radius: 14px; border: 2px solid var(--l
   border-radius: 999px; font-weight: 700; box-shadow: var(--shadow); z-index: 20; max-width: 90%; text-align: center;
 }
 .pill { display: none; }
-body.collapsed #app { display: none; }
-body.collapsed .pill { display: grid; place-items: center; width: 70px; height: 70px; border: 0; background: transparent; -webkit-app-region: drag; }
-body.collapsed .pill img { width: 66px; height: 66px; -webkit-app-region: no-drag; cursor: pointer; filter: drop-shadow(0 4px 8px rgba(176,108,84,.4)); }
+body.collapsed #app, body.collapsed #dock { display: none; }
+body.collapsed .pill { display: grid; place-items: center; width: 76px; height: 76px; cursor: grab; touch-action: none; }
+body.collapsed .pill:active { cursor: grabbing; }
+.pill img { width: 66px; height: 66px; pointer-events: none; filter: drop-shadow(0 2px 4px rgba(176,108,84,.4)); }
+img { -webkit-user-drag: none; }
 body.clickthrough #app { border-color: var(--mint-deep); }
 
 input[type=range] { -webkit-appearance: none; appearance: none; height: 10px; border-radius: 999px; background: #ffe6d9; outline: none; }
@@ -167,3 +169,43 @@ img.thumb { display: block; max-width: 120px; max-height: 80px; border-radius: 1
 .speedwrap .rec::before { content: ''; position: absolute; left: 50%; top: -6px; width: 2px; height: 6px; background: var(--coral); }
 .est { margin-top: 2px; }
 .drawprog { margin-top: 8px; display: flex; flex-direction: column; gap: 4px; }
+
+/* New overlay: a slim tab bar on the top edge, its panel opens below it. */
+body.dock #root { padding: 8px; }
+body.collapsed #root { padding: 0; }
+#dock { height: 100%; display: flex; flex-direction: column; align-items: stretch; gap: 6px; }
+.dockbar {
+  align-self: center; width: max-content; min-width: 100%; display: flex; align-items: center; gap: 2px; padding: 4px 6px;
+  background: rgba(255, 250, 242, .97); border: 2px solid var(--peach); border-radius: 18px; box-shadow: 0 3px 10px rgba(176, 108, 84, .22);
+}
+.dockbar .grip { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 12px; cursor: grab; touch-action: none; flex: none; }
+.dockbar .grip:hover { background: #fff; }
+.dockbar .grip:active { cursor: grabbing; }
+.dockbar .grip img { width: 26px; height: 26px; pointer-events: none; }
+.dtab {
+  border: 0; background: transparent; border-radius: 12px; padding: 4px 8px 3px; min-width: 52px; flex: 1;
+  display: flex; flex-direction: column; align-items: center; gap: 1px; color: var(--ink-soft); font-weight: 800; white-space: nowrap;
+}
+.dtab svg { width: 18px; height: 18px; display: block; }
+.dtab small { font-size: 10.5px; line-height: 1.1; }
+.dtab:hover { background: #fff; color: var(--ink); }
+.dtab.active { background: var(--coral); color: #fff; box-shadow: 0 2px 0 var(--coral-deep); }
+.dsep { width: 2px; height: 26px; margin: 0 4px; border-radius: 2px; background: var(--line); flex: none; }
+.dockbar .icon-btn { width: 28px; height: 28px; border-radius: 10px; background: transparent; flex: none; }
+.dockbar .icon-btn:hover { background: #fff; }
+.dockbar .icon-btn svg { width: 16px; height: 16px; }
+.dockpanel {
+  flex: 1; min-height: 0; display: flex; flex-direction: column; overflow: hidden; position: relative;
+  background: linear-gradient(180deg, #fffaf2 0%, #fff3e6 100%); border: 2px solid var(--peach); border-radius: 20px; box-shadow: 0 4px 14px rgba(176, 108, 84, .22);
+}
+.dockhead { display: flex; align-items: center; justify-content: space-between; padding: 6px 8px 4px 14px; font-size: 13.5px; border-bottom: 2px dashed var(--line); }
+.dockhead .icon-btn { width: 26px; height: 26px; border-radius: 9px; }
+.dockpanel::after { content: ''; position: absolute; left: 2px; right: 2px; bottom: 2px; height: 16px; border-radius: 0 0 18px 18px; pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 243, 230, 0), #fff3e6); }
+/* The panel slides down from the bar when it opens and back up when it closes. */
+@keyframes panel-drop { from { clip-path: inset(0 0 100% 0 round 20px); transform: translateY(-10px); opacity: .5; } to { clip-path: inset(0 0 0 0 round 20px); transform: none; opacity: 1; } }
+@keyframes panel-lift { from { clip-path: inset(0 0 0 0 round 20px); } to { clip-path: inset(0 0 100% 0 round 20px); transform: translateY(-10px); opacity: .4; } }
+.dockpanel.drop { animation: panel-drop .24s cubic-bezier(.2, .8, .3, 1); }
+.dockpanel.lift { animation: panel-lift .17s ease-in forwards; }
+@media (prefers-reduced-motion: reduce) { .dockpanel.drop, .dockpanel.lift { animation: none; } }
+body.dock.clickthrough .dockbar, body.dock.clickthrough .dockpanel { border-color: var(--mint-deep); }
